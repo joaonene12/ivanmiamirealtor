@@ -172,6 +172,7 @@
     .btn-neon:hover::after { opacity: 1; }
     .btn-neon:active { transform: scale(.98); }
     .btn-neon:focus-visible { outline: 3px solid var(--neonteal); outline-offset: 4px; }
+    #contact form .btn-neon { background: var(--neonpink); color: var(--night); }
     .btn[disabled] { opacity: .6; pointer-events: none; }
 
     /* ── Nav ── */
@@ -607,6 +608,8 @@
 
 
     @media (max-width: 540px) {
+      html { scroll-padding-bottom: var(--s9); }
+      footer { padding-bottom: calc(var(--s7) + var(--s9)); }
       .cta-bar { gap: var(--s3); }
       .cta-bar .btn-gold { padding: var(--s3) var(--s4); }
       .toasts { right: var(--s4); width: calc(100vw - 32px); }
@@ -920,7 +923,7 @@
         </div>
 
         <div class="form-box">
-          <form onsubmit="handleSubmit(event)">
+          <form onsubmit="handleSubmit(event)" novalidate>
             <div class="form-stack">
               <div>
                 <label class="label" for="f-name" data-en="Full Name" data-es="Nombre Completo" data-it="Nome Completo">Full Name</label>
@@ -928,7 +931,7 @@
               </div>
               <div>
                 <label class="label" for="f-email" data-en="Email Address" data-es="Correo Electrónico" data-it="Indirizzo Email">Email Address</label>
-                <input id="f-email" class="field" type="email" name="email" placeholder="john@example.com" required>
+                <input id="f-email" class="field" type="email" name="email" placeholder="john@example.com">
               </div>
               <div>
                 <label class="label" for="f-phone" data-en="Phone Number" data-es="Número de Teléfono" data-it="Numero di Telefono">Phone Number</label>
@@ -958,7 +961,9 @@
           </form>
           <div id="form-msg" role="status"
             data-en-ok="Message sent. Ivan will be in touch soon." data-es-ok="Mensaje enviado. Ivan te contactará pronto." data-it-ok="Messaggio inviato. Ivan ti contatterà presto."
-            data-en-err="Something went wrong. Please try again or email directly." data-es-err="Algo salió mal. Por favor intenta de nuevo o escribe directamente." data-it-err="Qualcosa è andato storto. Riprova o scrivi direttamente."></div>
+            data-en-err="Something went wrong. Please try again or email directly." data-es-err="Algo salió mal. Por favor intenta de nuevo o escribe directamente." data-it-err="Qualcosa è andato storto. Riprova o scrivi direttamente."
+            data-en-contact="Please enter an email or a phone number so Ivan can reach you." data-es-contact="Introduce un correo electrónico o un número de teléfono para que Ivan pueda contactarte." data-it-contact="Inserisci un'email o un numero di telefono così Ivan può contattarti."
+            data-en-emailfmt="Please enter a valid email address." data-es-emailfmt="Introduce un correo electrónico válido." data-it-emailfmt="Inserisci un indirizzo email valido."></div>
         </div>
       </div>
     </div>
@@ -1009,7 +1014,7 @@
 
 <!-- E. Contextual CTA bar -->
 <div class="cta-bar" id="cta-bar" inert>
-  <a href="#contact" class="btn btn-gold" data-en="Book a showing" data-es="Agenda una visita" data-it="Prenota una visita">Book a showing</a>
+  <a href="#contact" class="btn btn-gold" id="cta-book" data-en="Book a showing" data-es="Agenda una visita" data-it="Prenota una visita">Book a showing</a>
   <a href="tel:+17864820342" class="ring-btn" aria-label="Call +1 786.482.0342"><span class="ring tile-warm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="ring-label" data-en="Call" data-es="Llamar" data-it="Chiama">Call</span></a>
   <a href="https://wa.me/17864820342" target="_blank" rel="noopener" class="ring-btn" aria-label="WhatsApp"><span class="ring tile-cool"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span><span class="ring-label">WhatsApp</span></a>
 </div>
@@ -1057,7 +1062,21 @@ function setLang(lang, announce) {
     const btn = document.getElementById(id);
     if (btn) btn.classList.toggle('active', id.endsWith('-' + lang));
   });
+  updateWhatsApp(lang);
   if (announce) announceLang(lang);
+}
+const WA_TEXT = {
+  en: "Hi Ivan, I found you through your website and I'd like more information.",
+  es: 'Hola Ivan, te encontré a través de tu página web y me gustaría más información.',
+  it: 'Ciao Ivan, ti ho trovato tramite il tuo sito web e vorrei maggiori informazioni.'
+};
+function updateWhatsApp(lang) {
+  const text = encodeURIComponent(WA_TEXT[lang] || WA_TEXT.en);
+  document.querySelectorAll('a[href*="wa.me/"]').forEach(a => {
+    const url = new URL(a.href);
+    url.searchParams.delete('text');
+    a.href = url.origin + url.pathname + '?text=' + text;
+  });
 }
 
 // ── Mobile menu ────────────────────────────────────────────────
@@ -1099,9 +1118,22 @@ const interestLabels = { buy: 'Buying a Property', sell: 'Selling a Property', r
 function handleSubmit(e) {
   e.preventDefault();
   const f = e.target;
+  if (!f.name.value.trim()) { f.name.reportValidity(); return; }
   const btn = f.querySelector('[type="submit"]');
   const msg = document.getElementById('form-msg');
   const lang = localStorage.getItem('ir_lang') || 'en';
+  const email = f.email.value.trim(), phone = f.phone.value.trim();
+  f.email.removeAttribute('aria-invalid'); f.phone.removeAttribute('aria-invalid');
+  if (!email && !phone) {
+    f.email.setAttribute('aria-invalid', 'true'); f.phone.setAttribute('aria-invalid', 'true');
+    showFormMsg(msg, 'contact', lang); f.email.focus({ preventScroll: true }); msg.scrollIntoView({ block: 'nearest' });
+    return;
+  }
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    f.email.setAttribute('aria-invalid', 'true');
+    showFormMsg(msg, 'emailfmt', lang); f.email.focus({ preventScroll: true }); msg.scrollIntoView({ block: 'nearest' });
+    return;
+  }
   btn.disabled = true;
   msg.style.display = 'none';
   emailjs.send('service_hcvmm8k', 'template_96diqys', {
@@ -1245,11 +1277,21 @@ if (ctaBar) {
   }, { threshold: 0 });
   watched.forEach(el => ctaObs.observe(el));
 }
+document.getElementById('cta-book')?.addEventListener('click', e => {
+  e.preventDefault();
+  const form = document.querySelector('#contact form');
+  const interest = document.getElementById('f-interest');
+  if (!interest.value) interest.value = 'buy';
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const top = form.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 24;
+  window.scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' });
+  document.getElementById('f-name').focus({ preventScroll: true });
+});
 
 
 // ── Init ───────────────────────────────────────────────────────
 const savedLang = localStorage.getItem('ir_lang') || 'en';
-if (savedLang !== 'en') setLang(savedLang);
+if (savedLang !== 'en') setLang(savedLang); else updateWhatsApp('en');
 </script>
 
 </body>
