@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ivan Resciniti | Real Estate Specialist · KW Capital</title>
+  <link rel="icon" type="image/png" href="brand/logotransparent.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Abril+Fatface&family=Archivo+Black&family=Montserrat:wght@700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+  tailwind.config = {
+    corePlugins: { preflight: false },
+    theme: {
+      extend: {
+        colors: {
+          cobalt:'#1B2A8F', violet:'#5B2BB5', magenta:'#C2188F', hotpink:'#FF3D8B',
+          orange:'#FF7A3D', gold:'#FFB547', teal:'#19C3C3', sand:'#FFF3E6', 'sand-2':'#FFE6CF',
+          ink:'#0B0B12', muted:'#6B6478', neonpink:'#FF6EC7', neonmag:'#E0218A', neonteal:'#00CED1',
+          night:'#0D0A1F', 'night-2':'#241146', 'night-3':'#3B1E6B', linen:'#F7F3EE',
+          'muted-night':'#A99FC4', peach:'#FFC8A8', mint:'#A8F0D8'
+        },
+        fontFamily: {
+          display:['"Archivo Black"','sans-serif'],
+          serif:['"Abril Fatface"','serif'],
+          script:['Yellowtail','cursive'],
+          label:['Montserrat','sans-serif'],
+          sans:['Inter','system-ui','sans-serif']
+        },
+        spacing: { 's1':'4px','s2':'8px','s3':'12px','s4':'16px','s5':'24px','s6':'32px','s7':'48px','s8':'64px','s9':'96px','s10':'128px' },
+        borderRadius: { card:'12px', pill:'999px' },
+        transitionTimingFunction: { spring:'cubic-bezier(.34,1.56,.64,1)', out:'cubic-bezier(.22,1,.36,1)' },
+        boxShadow: {
+          'hard':     '6px 6px 0 #0B0B12, 0 18px 40px -12px rgba(194,24,143,.28)',
+          'hard-sm':  '3px 3px 0 #0B0B12, 0 10px 24px -10px rgba(194,24,143,.22)',
+          'elev-1':   '0 1px 2px rgba(11,11,18,.06), 0 8px 24px -8px rgba(91,43,181,.14)',
+          'elev-2':   '0 2px 4px rgba(11,11,18,.08), 0 24px 48px -16px rgba(194,24,143,.22)',
+          'float':    '0 4px 8px rgba(11,11,18,.10), 0 40px 80px -24px rgba(27,42,143,.30)',
+          'glow-pink':'0 0 6px rgba(255,110,199,.9), 0 0 18px rgba(255,110,199,.6), 0 0 42px rgba(224,33,138,.45)',
+          'glow-teal':'0 0 6px rgba(0,206,209,.9), 0 0 18px rgba(0,206,209,.55), 0 0 42px rgba(0,206,209,.35)'
+        }
+      }
+    }
+  }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>emailjs.init('Q-qTr0xHZnNgTigKZ');</script>
+  <style>
+    :root {
+      --cobalt:#1B2A8F; --violet:#5B2BB5; --magenta:#C2188F; --hotpink:#FF3D8B;
+      --orange:#FF7A3D; --gold:#FFB547; --teal:#19C3C3; --sand:#FFF3E6; --sand-2:#FFE6CF;
+      --ink:#0B0B12; --muted:#6B6478; --neonpink:#FF6EC7; --neonmag:#E0218A; --neonteal:#00CED1;
+      --night:#0D0A1F; --night-2:#241146; --night-3:#3B1E6B; --linen:#F7F3EE; --muted-night:#A99FC4;
+
+      --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px; --s9:96px; --s10:128px;
+
+      --spring: cubic-bezier(.34,1.56,.64,1);
+      --out: cubic-bezier(.22,1,.36,1);
+
+      --hard:    6px 6px 0 #0B0B12, 0 18px 40px -12px rgba(194,24,143,.28);
+      --hard-sm: 3px 3px 0 #0B0B12, 0 10px 24px -10px rgba(194,24,143,.22);
+      --elev-1:  0 1px 2px rgba(11,11,18,.06), 0 8px 24px -8px rgba(91,43,181,.14);
+      --elev-2:  0 2px 4px rgba(11,11,18,.08), 0 24px 48px -16px rgba(194,24,143,.22);
+      --float:   0 4px 8px rgba(11,11,18,.10), 0 40px 80px -24px rgba(27,42,143,.30);
+      --glow-pink: 0 0 6px rgba(255,110,199,.9), 0 0 18px rgba(255,110,199,.6), 0 0 42px rgba(224,33,138,.45);
+      --glow-teal: 0 0 6px rgba(0,206,209,.9), 0 0 18px rgba(0,206,209,.55), 0 0 42px rgba(0,206,209,.35);
+      --nav-h: 72px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 1rem; line-height: 1.7;
+      background: var(--sand); color: var(--ink);
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button { font: inherit; }
+
+    /* Focus: teal by day, neonteal by night */
+    :focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+    .night :focus-visible { outline-color: var(--neonteal); }
+
+    /* ── Shared ── */
+    .container { max-width: 1320px; margin: 0 auto; padding: 0 var(--s5); }
+    @media (min-width: 900px) { .container { padding: 0 var(--s8); } }
+    .section { padding: var(--s9) 0; position: relative; }
+    @media (min-width: 900px) { .section { padding: var(--s10) 0; } }
+
+    .grain { position:absolute; inset:0; pointer-events:none; opacity:.12; mix-blend-mode:overlay; z-index:1;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+    .sky {
+      background:
+        radial-gradient(60% 45% at 70% 92%, rgba(255,181,71,.85) 0%, rgba(255,122,61,0) 70%),
+        radial-gradient(80% 60% at 15% 20%, rgba(91,43,181,.55) 0%, rgba(91,43,181,0) 70%),
+        radial-gradient(70% 50% at 50% 60%, rgba(255,61,139,.45) 0%, rgba(255,61,139,0) 70%),
+        linear-gradient(180deg,#1B2A8F 0%,#5B2BB5 25%,#C2188F 50%,#FF3D8B 68%,#FF7A3D 88%,#FFB547 100%);
+    }
+    .dusk {
+      background:
+        radial-gradient(50% 40% at 50% 35%, rgba(255,122,61,.5) 0%, rgba(255,122,61,0) 70%),
+        radial-gradient(70% 50% at 50% 80%, rgba(224,33,138,.35) 0%, rgba(224,33,138,0) 70%),
+        linear-gradient(180deg,#FFF3E6 0%,#FF7A3D 25%,#C2188F 55%,#241146 85%,#0D0A1F 100%);
+    }
+    .nightsky {
+      background:
+        radial-gradient(40% 30% at 85% 10%, rgba(255,110,199,.18) 0%, rgba(255,110,199,0) 70%),
+        radial-gradient(50% 40% at 10% 90%, rgba(0,206,209,.14) 0%, rgba(0,206,209,0) 70%),
+        linear-gradient(180deg,#0D0A1F 0%,#241146 100%);
+    }
+
+    /* Typography */
+    .h1 {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(2.75rem, 8.4vw, 6rem); letter-spacing: -0.03em; line-height: .95;
+      color: #fff;
+      -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill;
+      text-shadow: 6px 6px 0 var(--ink);
+    }
+    .h2 {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: -0.03em; line-height: 1;
+    }
+    .h3 {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 1.75rem; letter-spacing: -0.03em; line-height: 1.05;
+    }
+    .label {
+      font-family: 'Montserrat', sans-serif; font-weight: 700; text-transform: uppercase;
+      font-size: 0.75rem; letter-spacing: .2em; line-height: 1;
+    }
+    .tag { display: inline-block; background: var(--ink); color: #fff; padding: var(--s2) var(--s3); }
+    .night .label { color: var(--neonteal); }
+    .script {
+      font-family: 'Yellowtail', cursive; font-weight: 400;
+      font-size: clamp(3.5rem, 10vw, 8rem); line-height: 1;
+      color: var(--neonpink);
+      text-shadow: 0 0 6px rgba(255,110,199,.9), 0 0 18px rgba(255,110,199,.6), 0 0 42px rgba(224,33,138,.45);
+    }
+    .body-muted { color: var(--muted); }
+    .stat-num { font-family: 'Archivo Black', sans-serif; font-size: clamp(1.75rem, 3.6vw, 3rem); letter-spacing: -0.03em; line-height: 1; }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: var(--s2);
+      font-family: 'Inter', sans-serif; font-weight: 800; font-size: 0.8125rem; letter-spacing: .1em;
+      text-transform: uppercase; text-decoration: none; cursor: pointer;
+      padding: var(--s4) var(--s5); position: relative;
+      transition: transform .45s var(--spring), opacity .3s var(--out);
+    }
+    .btn-gold { background: var(--gold); color: var(--ink); border: 3px solid var(--ink); box-shadow: var(--hard); }
+    .btn-gold:hover { transform: translate(3px,3px); box-shadow: var(--hard-sm); }
+    .btn-gold:active { transform: translate(6px,6px); box-shadow: none; }
+    .btn-ghost { background: transparent; color: #fff; border: 3px solid #fff; }
+    .btn-ghost::before { content:''; position:absolute; inset:0; background: rgba(255,255,255,.1); opacity:0; transition: opacity .3s var(--out); }
+    .btn-ghost:hover { transform: translateY(-2px); }
+    .btn-ghost:hover::before { opacity: 1; }
+    .btn-ghost:active { transform: translate(0,0); }
+    .btn-neon {
+      background: transparent; color: var(--neonpink); border: 2px solid var(--neonpink);
+      border-radius: 999px; padding: var(--s4) var(--s6);
+    }
+    .btn-neon::after {
+      content:''; position:absolute; inset:-2px; border-radius: inherit; pointer-events:none;
+      box-shadow: var(--glow-pink); opacity: .6; transition: opacity .3s var(--out);
+    }
+    .btn-neon:hover { transform: scale(1.03); }
+    .btn-neon:hover::after { opacity: 1; }
+    .btn-neon:active { transform: scale(.98); }
+    .btn-neon:focus-visible { outline: 3px solid var(--neonteal); outline-offset: 4px; }
+    .btn[disabled] { opacity: .6; pointer-events: none; }
+
+    /* ── Nav ── */
+    #nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      height: var(--nav-h);
+      display: flex; align-items: center; justify-content: space-between; gap: var(--s5);
+      padding: 0 var(--s5);
+      color: #fff;
+    }
+    @media (min-width: 900px) { #nav { padding: 0 var(--s7); } }
+    #nav::before, #nav::after { content:''; position:absolute; inset:0; z-index:-1; transition: opacity .6s var(--out); }
+    #nav::before { background: var(--ink); box-shadow: var(--float); }
+    #nav::after  { background: var(--night-3); box-shadow: 0 1px 0 rgba(255,110,199,.55), 0 0 18px rgba(255,110,199,.35), 0 0 42px rgba(224,33,138,.25); opacity: 0; }
+    #nav.is-night::before { opacity: 0; }
+    #nav.is-night::after { opacity: 1; }
+
+    .brand { display: flex; align-items: center; gap: var(--s3); text-decoration: none; }
+    .brand img { height: 44px; width: 44px; }
+    .wordmark { position: relative; display: grid; font-family: 'Archivo Black', sans-serif; font-size: 1.125rem; letter-spacing: -0.03em; line-height: 1; }
+    .wordmark span { grid-area: 1/1; transition: opacity .6s var(--out); white-space: nowrap; }
+    .wm-night { opacity: 0; color: var(--neonpink); text-shadow: 0 0 6px rgba(255,110,199,.9), 0 0 18px rgba(255,110,199,.6); }
+    #nav.is-night .wm-day { opacity: 0; }
+    #nav.is-night .wm-night { opacity: 1; }
+    .nav-left { display: flex; align-items: center; gap: var(--s4); }
+    .nav-kw { display: flex; align-items: center; padding-left: var(--s4); border-left: 1px solid rgba(255,255,255,.2); }
+    .nav-kw img { height: 30px; width: auto; }
+    @media (max-width: 540px) { .nav-left { gap: var(--s3); } .nav-kw { padding-left: var(--s3); } .nav-kw img { height: 24px; } }
+    .brand:hover .wordmark { transform: translateY(-1px); }
+    .brand .wordmark { transition: transform .45s var(--spring); }
+    .brand:active .wordmark { transform: translateY(0); }
+
+    .nav-links { display: none; align-items: center; gap: var(--s6); }
+    @media (min-width: 1024px) { .nav-links { display: flex; } }
+    .nav-link {
+      position: relative; text-decoration: none; color: #fff;
+      font-family: 'Inter', sans-serif; font-weight: 800; font-size: 0.8125rem; letter-spacing: .1em; text-transform: uppercase;
+      padding: var(--s2) 0;
+      transition: opacity .3s var(--out);
+    }
+    .nav-link::after {
+      content:''; position:absolute; left:0; right:0; bottom:2px; height:3px; background: var(--hotpink);
+      transform: scaleX(0); transform-origin: left; transition: transform .45s var(--spring);
+    }
+    #nav.is-night .nav-link::after { background: var(--neonpink); }
+    .nav-link:hover::after { transform: scaleX(1); }
+    .nav-link:active { opacity: .7; }
+    .nav-cta { padding: var(--s3) var(--s4); box-shadow: 3px 3px 0 #fff; border-color: var(--ink); }
+    .nav-cta:hover { box-shadow: none; }
+
+    .lang { display: flex; align-items: center; gap: var(--s1); }
+    .lang-btn {
+      background: none; border: none; cursor: pointer; color: rgba(255,255,255,.5);
+      font-family: 'Inter', sans-serif; font-weight: 800; font-size: 0.75rem; letter-spacing: .1em;
+      padding: var(--s1) var(--s2);
+      transition: transform .45s var(--spring), opacity .3s var(--out);
+    }
+    .lang-btn:hover { color: #fff; transform: translateY(-1px); }
+    .lang-btn:active { transform: translateY(0); }
+    .lang-btn.active { color: var(--gold); }
+    #nav.is-night .lang-btn.active, .night .lang-btn.active { color: var(--neonpink); }
+    .lang-sep { color: rgba(255,255,255,.25); font-size: 0.75rem; }
+
+    .hamburger { display: inline-flex; background: none; border: none; cursor: pointer; color: #fff; padding: var(--s2); margin-left: var(--s2); transition: transform .45s var(--spring); }
+    .hamburger:hover { transform: scale(1.08); }
+    .hamburger:active { transform: scale(.94); }
+    @media (min-width: 1024px) { .hamburger { display: none; } }
+
+    #mobile-menu {
+      position: fixed; inset: 0; z-index: 99; background: var(--ink);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--s5);
+      opacity: 0; pointer-events: none; transition: opacity .35s var(--out);
+    }
+    #mobile-menu.open { opacity: 1; pointer-events: auto; }
+    #mobile-menu a {
+      font-family: 'Archivo Black', sans-serif; letter-spacing: -0.03em;
+      font-size: 2.5rem; line-height: 1; color: #fff; text-decoration: none;
+      transition: transform .45s var(--spring);
+    }
+    #mobile-menu a:hover { transform: translateX(6px); color: var(--gold); }
+    #mobile-menu a:active { transform: translateX(0); }
+    .menu-close { position: absolute; top: var(--s5); right: var(--s5); background: none; border: none; color: #fff; cursor: pointer; padding: var(--s2); transition: transform .45s var(--spring); }
+    .menu-close:hover { transform: rotate(90deg); }
+    .menu-close:active { transform: scale(.9); }
+
+    /* ── Hero ── */
+    #hero { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden; display: flex; flex-direction: column; padding-top: var(--nav-h); }
+    #hero { background: var(--ink) url('brand/ReferenceImage.png') center 30% / cover; }
+    .hero-video-wrap { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; opacity: 1; transition: opacity .9s var(--out); }
+    .hero-video-wrap.fading { opacity: 0; }
+    .hero-tint { position: absolute; inset: 0; z-index: 0; opacity: .5; pointer-events: none; }
+    .hero-video-wrap iframe {
+      position: absolute; top: 50%; left: 50%;
+      width: 100vw; height: 56.25vw; min-height: 100vh; min-width: 177.78vh;
+      /* zoomed so the video's burned-in subtitle band sits behind the solid stats bar */
+      transform: translate(-50%, -50%) scale(1.38); border: 0; pointer-events: none;
+    }
+    .hero-mark {
+      position: absolute; z-index: 0; right: -2vw; bottom: var(--s6);
+      font-family: 'Abril Fatface', serif; font-size: min(40vw, 27.5rem); line-height: .8; letter-spacing: -0.03em;
+      color: rgba(255,255,255,.2); user-select: none; pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 2; flex: 1; display: flex; align-items: center; }
+    .hero-content { position: relative; z-index: 1; padding: var(--s8) 0 var(--s7); max-width: 900px; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: var(--s3); color: #fff; font-size: 0.8125rem; text-shadow: 0 1px 10px rgba(11,11,18,.55), 0 0 24px rgba(11,11,18,.35); }
+    .hero-eyebrow::before { content: ''; width: 40px; height: 3px; background: var(--gold); box-shadow: 2px 2px 0 var(--ink); }
+    .hero-sub { color: #fff; font-size: 1.125rem; font-weight: 600; margin: var(--s5) 0 var(--s6); max-width: 520px; text-shadow: 0 1px 12px rgba(11,11,18,.35); }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: var(--s4); }
+
+    .hero-stats { position: relative; z-index: 2; border-top: 3px solid var(--gold); background: var(--ink); box-shadow: var(--float); }
+    .hero-stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); }
+    @media (min-width: 900px) { .hero-stats-grid { grid-template-columns: repeat(4, 1fr); } }
+    .hero-stat { padding: var(--s5) var(--s4); color: #fff; border-right: 1px solid rgba(255,255,255,.14); }
+    .hero-stat:nth-child(2n) { border-right: none; }
+    @media (min-width: 900px) { .hero-stat:nth-child(2n) { border-right: 1px solid rgba(255,255,255,.14); } .hero-stat:last-child { border-right: none; } }
+    @media (max-width: 899px) { .hero-stat:nth-child(-n+2) { border-bottom: 1px solid rgba(255,255,255,.14); } }
+    .hero-stat .label { display: block; margin-top: var(--s2); font-size: 0.6875rem; color: rgba(255,255,255,.7); }
+    .hero-stat .stat-num { color: var(--gold); }
+    .stat-num.small { font-size: clamp(1.25rem, 2.2vw, 1.75rem); padding-top: var(--s2); }
+
+    /* ── Services ── */
+    .section-head { margin-bottom: var(--s7); }
+    .section-head .tag { margin-bottom: var(--s4); }
+    .svc-grid { display: grid; grid-template-columns: 1fr; border: 4px solid var(--ink); background: var(--ink); gap: 4px; box-shadow: var(--hard); }
+    @media (min-width: 900px) { .svc-grid { grid-template-columns: repeat(3, 1fr); } .svc-photo { height: 380px !important; } }
+    .svc { background: var(--sand-2); position: relative; display: flex; flex-direction: column; transition: transform .45s var(--spring); }
+    .svc:hover { transform: translateY(-4px); }
+    .svc-photo { position: relative; height: 280px; overflow: hidden; border-bottom: 4px solid var(--ink); }
+    .svc-photo .img { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform .6s var(--out); }
+    .svc:hover .svc-photo .img { transform: scale(1.05); }
+    .svc-body { padding: var(--s5); position: relative; flex: 1; }
+    .svc-icon {
+      width: 56px; height: 56px; display: flex; align-items: center; justify-content: center;
+      border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
+      margin-top: calc(-1 * (var(--s5) + 32px)); margin-bottom: var(--s4); position: relative; z-index: 2;
+      transition: transform .45s var(--spring);
+    }
+    .svc:hover .svc-icon { transform: rotate(-3deg); }
+    .tile-cool   { background: linear-gradient(135deg, var(--teal), var(--cobalt)); }
+    .tile-warm   { background: linear-gradient(135deg, var(--gold), var(--orange) 45%, var(--hotpink)); }
+    .tile-violet { background: linear-gradient(135deg, var(--hotpink), var(--magenta) 40%, var(--violet)); }
+    .svc .h3 { margin-bottom: var(--s3); }
+
+    /* Image overlays (brand: gradient + color treatment) */
+    .ov-grad { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.6), rgba(0,0,0,0) 65%); pointer-events: none; }
+    .ov-cool { position: absolute; inset: 0; background: linear-gradient(135deg, var(--teal), var(--cobalt)); opacity: .35; mix-blend-mode: multiply; pointer-events: none; }
+    .ov-warm { position: absolute; inset: 0; background: linear-gradient(135deg, var(--hotpink), var(--orange)); opacity: .35; mix-blend-mode: multiply; pointer-events: none; }
+
+    .cta-row { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s5); margin-top: var(--s8); }
+    .cta-note { color: var(--muted); font-size: 0.9375rem; }
+
+    .partners { margin-top: var(--s9); text-align: center; }
+    .chips { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: center; margin-top: var(--s5); }
+    .chip {
+      display: inline-flex; align-items: center; gap: var(--s2);
+      background: var(--sand-2); border: 2px solid var(--ink); border-radius: 999px;
+      padding: var(--s2) var(--s4); font-weight: 600; font-size: 0.875rem; line-height: 1.4;
+      transition: transform .45s var(--spring);
+    }
+    .chip:hover { transform: translateY(-2px); }
+    .chip svg { flex-shrink: 0; }
+
+    /* ── Listings ── */
+    #listings { background: var(--sand-2); border-top: 4px solid var(--ink); }
+    .listings-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s5); flex-wrap: wrap; margin-bottom: var(--s7); }
+    .carousel-viewport { position: relative; overflow: hidden; }
+    .carousel-viewport::before, .carousel-viewport::after { content:''; position:absolute; top:0; bottom:0; width: 120px; z-index: 3; pointer-events: none; }
+    .carousel-viewport::before { left: 0; background: linear-gradient(to right, var(--sand-2), rgba(255,230,207,0)); }
+    .carousel-viewport::after { right: 0; background: linear-gradient(to left, var(--sand-2), rgba(255,230,207,0)); }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .carousel-track { display: flex; gap: var(--s5); width: max-content; padding: var(--s2) var(--s8) var(--s4); animation: marquee 900s linear infinite; will-change: transform; }
+
+    .listing-card {
+      width: 320px; flex-shrink: 0; display: flex; flex-direction: column; text-decoration: none; color: var(--ink);
+      background: var(--sand); border: 3px solid var(--ink); border-radius: 12px; overflow: hidden;
+      position: relative; box-shadow: var(--elev-1);
+      transition: transform .45s var(--spring);
+    }
+    .listing-card::after { content:''; position:absolute; inset:0; border-radius: inherit; box-shadow: var(--elev-2); opacity: 0; transition: opacity .3s var(--out); pointer-events: none; }
+    .listing-card:hover { transform: translateY(-4px); }
+    .listing-card:hover::after { opacity: 1; }
+    .listing-card:active { transform: translateY(0); }
+    .listing-photo { position: relative; height: 210px; overflow: hidden; border-bottom: 3px solid var(--ink); }
+    .listing-photo .img { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform .6s var(--out); }
+    .listing-card:hover .listing-photo .img { transform: scale(1.05); }
+    .listing-price { position: absolute; left: var(--s4); bottom: var(--s3); z-index: 2; color: #fff; font-family: 'Archivo Black', sans-serif; font-size: 1.75rem; letter-spacing: -0.03em; line-height: 1; text-shadow: 3px 3px 0 var(--ink); }
+    .listing-info { padding: var(--s4); background: var(--sand-2); flex: 1; }
+    .listing-badge { display: inline-block; margin-bottom: var(--s2); font-size: 0.6875rem; padding: var(--s1) var(--s2); }
+    .badge-res { background: var(--ink); color: #fff; }
+    .badge-rent { background: var(--teal); color: var(--ink); }
+    .listing-address { font-size: 0.875rem; line-height: 1.5; color: var(--ink); }
+
+    /* ── Dusk / Why Miami ── */
+    #miami { overflow: hidden; padding-bottom: 0 !important; }
+    .miami-card {
+      position: relative; z-index: 2;
+      background: rgba(255,230,207,.9); border: 3px solid var(--ink); box-shadow: var(--elev-2);
+      display: grid; grid-template-columns: 1fr; overflow: hidden;
+    }
+    @media (min-width: 900px) { .miami-card { grid-template-columns: 7fr 5fr; } }
+    .miami-copy { padding: var(--s6) var(--s5); }
+    @media (min-width: 900px) { .miami-copy { padding: var(--s7); } }
+    .miami-copy .h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); margin: var(--s4) 0 var(--s5); }
+    .miami-copy p { margin-bottom: var(--s4); }
+    .miami-img { position: relative; min-height: 300px; border-top: 3px solid var(--ink); }
+    @media (min-width: 900px) { .miami-img { border-top: none; border-left: 3px solid var(--ink); } }
+    .miami-img .img { position: absolute; inset: 0; background: url('brand/ReferenceImage.png') center/cover; }
+    .miami-img-cap { position: absolute; left: var(--s5); bottom: var(--s5); z-index: 2; color: #fff; }
+    .miami-img-cap .label { font-size: 0.6875rem; opacity: .85; display: block; margin-bottom: var(--s2); }
+    .miami-img-cap p { font-family: 'Archivo Black', sans-serif; font-size: 1.5rem; letter-spacing: -0.03em; line-height: 1; }
+
+    .dusk-stats { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr; gap: var(--s6); margin: var(--s9) 0; text-align: center; }
+    @media (min-width: 700px) { .dusk-stats { grid-template-columns: repeat(3, 1fr); } }
+    .dusk-stats .stat-num { color: #fff; font-size: clamp(3.5rem, 7vw, 5.5rem); -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill; text-shadow: 5px 5px 0 var(--ink); }
+    .dusk-stats .tag { margin-top: var(--s4); font-size: 0.6875rem; }
+
+    .palms { position: relative; z-index: 2; display: block; width: 100%; height: auto; min-height: 160px; margin-bottom: -2px; }
+
+    /* ── Night: Contact ── */
+    .night { background: var(--night); color: var(--linen); }
+    #contact .h2 { color: var(--linen); max-width: 720px; margin: var(--s4) 0 var(--s8); }
+    .contact-grid { display: grid; grid-template-columns: 1fr; gap: var(--s7); position: relative; z-index: 2; }
+    @media (min-width: 900px) { .contact-grid { grid-template-columns: 5fr 6fr; gap: var(--s8); } }
+    .ci { display: flex; gap: var(--s4); align-items: flex-start; padding: var(--s5) 0; border-bottom: 1px solid var(--night-3); }
+    .ci:first-child { border-top: 1px solid var(--night-3); }
+    .ci-icon { width: 44px; height: 44px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; border: 1px solid var(--night-3); border-radius: 999px; background: var(--night-2); }
+    .ci .label { font-size: 0.6875rem; display: block; margin-bottom: var(--s2); }
+    .ci-val { font-size: 1.125rem; color: var(--linen); line-height: 1.5; }
+    .glow-link { position: relative; text-decoration: none; display: inline-block; transition: transform .45s var(--spring); }
+    .glow-link::after { content:''; position:absolute; left:0; right:0; bottom:-4px; height:2px; background: var(--neonpink); box-shadow: var(--glow-pink); opacity: 0; transition: opacity .3s var(--out); }
+    .glow-link:hover { transform: translateX(2px); }
+    .glow-link:hover::after { opacity: 1; }
+    .glow-link:active { transform: translateX(0); }
+    .kw-sig { margin-top: var(--s6); background: var(--night); padding: var(--s4); border: 1px solid var(--night-3); }
+    .kw-sig img { width: 100%; }
+
+    .form-box { background: var(--night-2); border: 1px solid var(--night-3); box-shadow: var(--float); border-radius: 12px; padding: var(--s6) var(--s5); }
+    @media (min-width: 900px) { .form-box { padding: var(--s7); } }
+    .form-box .label { color: var(--muted-night); font-size: 0.6875rem; display: block; margin-bottom: var(--s2); }
+    .field {
+      width: 100%; background: var(--night); color: var(--linen); border: 1px solid var(--night-3); border-radius: 8px;
+      padding: var(--s3) var(--s4); font-family: 'Inter', sans-serif; font-size: 1rem; line-height: 1.5;
+      appearance: none; -webkit-appearance: none; outline: none;
+    }
+    .field::placeholder { color: rgba(169,159,196,.55); }
+    .field:hover { border-color: var(--muted-night); }
+    .field:focus, .field:focus-visible { outline: 2px solid var(--neonteal); outline-offset: 0; border-color: transparent; }
+    .field option { background: var(--night); color: var(--linen); }
+    .form-stack { display: flex; flex-direction: column; gap: var(--s5); }
+    #form-msg { display: none; margin-top: var(--s4); padding: var(--s3) var(--s4); border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-align: center; }
+
+    /* ── Footer ── */
+    footer { position: relative; overflow: hidden; padding: var(--s9) 0 var(--s7); background: linear-gradient(180deg, var(--night-2) 0%, var(--night) 45%) !important; }
+    .signoff { text-align: center; margin-bottom: var(--s8); }
+    .signoff .script { font-size: clamp(3.5rem, 9vw, 7rem); opacity: .08; }
+    .signoff.lit .script { animation: flicker 1.6s steps(1, end) forwards; }
+    @keyframes flicker {
+      0% { opacity: .08 } 8% { opacity: 1 } 12% { opacity: .2 } 18% { opacity: 1 } 22% { opacity: .35 }
+      30% { opacity: 1 } 44% { opacity: .6 } 48% { opacity: 1 } 100% { opacity: 1 }
+    }
+    .footer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s5); padding-bottom: var(--s6); border-bottom: 1px solid var(--night-3); }
+    .footer-brand { display: flex; align-items: center; gap: var(--s4); }
+    .footer-brand img { height: 52px; width: 52px; }
+    .footer-name { font-family: 'Archivo Black', sans-serif; font-size: 1.375rem; letter-spacing: -0.03em; line-height: 1.1; }
+    .footer-title { color: var(--muted-night); font-size: 0.8125rem; }
+    .footer-nav { display: flex; flex-wrap: wrap; gap: var(--s5); justify-content: center; padding: var(--s6) 0; }
+    .footer-nav a { color: var(--muted-night); text-decoration: none; font-weight: 800; font-size: 0.75rem; letter-spacing: .1em; text-transform: uppercase; position: relative; transition: transform .45s var(--spring); }
+    .footer-nav a::after { content:''; position:absolute; left:0; right:0; bottom:-4px; height:2px; background: var(--neonpink); transform: scaleX(0); transform-origin: left; transition: transform .45s var(--spring); }
+    .footer-nav a:hover { color: var(--linen); }
+    .footer-nav a:hover::after { transform: scaleX(1); }
+    .footer-nav a:active { transform: translateY(1px); }
+    .footer-nav a.hl { color: var(--neonteal); }
+    .legal { display: flex; flex-direction: column; align-items: center; gap: var(--s3); text-align: center; color: var(--muted-night); font-size: 0.8125rem; line-height: 1.6; padding-top: var(--s6); border-top: 1px solid var(--night-3); }
+    .kw-foot { background: var(--night); padding: var(--s4) var(--s5); margin-top: var(--s4); }
+    .kw-foot img { height: 36px; width: auto; }
+
+    /* ── Reveal ── */
+    .fi { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--out), transform .8s var(--out); }
+    .fi.vis { opacity: 1; transform: translateY(0); }
+    .carousel-viewport.fi { transform: none !important; }
+
+    /* ── Mobile carousel ── */
+    @media (max-width: 800px) {
+      .carousel-viewport { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; scrollbar-width: none; }
+      .carousel-viewport::-webkit-scrollbar { display: none; }
+      .carousel-viewport::before, .carousel-viewport::after { display: none; }
+      .carousel-track { animation: none; padding: var(--s2) var(--s5) var(--s6); }
+      .listing-card { width: 272px; scroll-snap-align: start; }
+      .listing-photo { height: 180px; }
+    }
+    @media (max-width: 540px) {
+      .hero-video-wrap iframe { width: 177.78vh; height: 100vh; min-height: 0; min-width: 0; transform: translate(-50%, -50%) scale(1.5); }
+      .h1 { -webkit-text-stroke-width: 2px; text-shadow: 4px 4px 0 var(--ink); }
+      .wordmark { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .fi { opacity: 1; transform: none; transition: none; }
+      .signoff .script { opacity: 1; }
+      .signoff.lit .script { animation: none; }
+      .carousel-track { animation: none; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+
+    /* ════════ v2 · Game-UI patterns (brand §10) ════════ */
+
+    /* §10.2 Colour semantics: teal = info / navigation, pink = action / selected */
+    .nav-link::after { background: var(--teal); }
+    #nav.is-night .nav-link::after { background: var(--neonteal); }
+    .nav-link[aria-current="page"]::after { background: var(--hotpink); transform: scaleX(1); }
+    #nav.is-night .nav-link[aria-current="page"]::after { background: var(--neonpink); }
+    .footer-nav a::after { background: var(--neonteal); }
+    .glow-link::after { background: var(--neonteal); box-shadow: var(--glow-teal); }
+
+    /* §10.5 Glowing night version of Ivan's logo (duplicate layer, crossfaded) */
+    .brand-logo { position: relative; width: 44px; height: 44px; flex-shrink: 0; }
+    .brand-logo img { position: absolute; inset: 0; transition: opacity .6s var(--out); }
+    .brand-logo .logo-night { opacity: 0; filter: drop-shadow(0 0 4px rgba(255,110,199,.9)) drop-shadow(0 0 12px rgba(224,33,138,.6)); }
+    #nav.is-night .logo-day { opacity: 0; }
+    #nav.is-night .logo-night { opacity: 1; }
+
+    /* B. Ring icon buttons */
+    .ring { position: relative; width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
+      display: inline-flex; align-items: center; justify-content: center; color: #fff;
+      transition: transform .45s var(--spring); }
+    .ring::after { content: ''; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--ink);
+      opacity: 0; transform: scale(.85); pointer-events: none;
+      transition: transform .45s var(--spring), opacity .3s var(--out); }
+    .night .ring::after, .cta-bar .ring::after { border-color: #fff; }
+    .ring-btn { position: relative; text-decoration: none; cursor: pointer; }
+    .ring-btn:hover .ring, .ring-btn:focus-visible .ring { transform: scale(1.06); }
+    .ring-btn:hover .ring::after, .ring-btn:focus-visible .ring::after { opacity: 1; transform: scale(1); }
+    .ring-btn:active .ring { transform: scale(.94); }
+    .ring-label {
+      position: absolute; left: 50%; bottom: calc(100% + 14px); pointer-events: none; white-space: nowrap;
+      background: var(--ink); color: #fff; border: 1px solid rgba(255,255,255,.15); border-radius: 6px; padding: var(--s1) var(--s2);
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.6875rem; letter-spacing: .2em; text-transform: uppercase;
+      opacity: 0; transform: translate(-50%, 4px); transition: transform .45s var(--spring), opacity .3s var(--out);
+    }
+    .ring-btn:hover .ring-label, .ring-btn:focus-visible .ring-label { opacity: 1; transform: translate(-50%, 0); }
+
+    /* Partner chips: white icons on gradient tiles (§10.4) */
+    .chip-tile { width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; color: #fff; }
+    .chip-tile svg { width: 14px; height: 14px; }
+
+    /* C. Location pills */
+    .loc-pills { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s3); }
+    .loc-pill { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 var(--s3); border-radius: 999px;
+      font-family: 'Inter', sans-serif; font-weight: 600; font-size: 0.75rem; line-height: 1;
+      background: rgba(11,11,18,.85); color: #fff; border: 1px solid var(--ink); }
+    .loc-pill svg { width: 14px; height: 14px; }
+    .night .loc-pill { background: var(--night-3); color: var(--neonteal); border-color: var(--night-3); }
+
+    /* G. Glass panels (night half only) */
+    .glass { background: rgba(36,17,70,.55); -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%);
+      border: 1px solid rgba(255,255,255,.08); border-radius: 12px; padding: 0 var(--s5); }
+    .glass .ci { border-color: rgba(255,255,255,.08); }
+    .glass .ci:first-child { border-top: none; }
+    .glass .ci:last-child { border-bottom: none; }
+    .ci-link { text-decoration: none; color: inherit; border-radius: 8px; }
+    .ci-link:hover .glow-link::after, .ci-link:focus-visible .glow-link::after { opacity: 1; }
+    .ci .ring { margin-top: 2px; }
+
+    /* A. Highlight-bar menu (mobile menu) */
+    #mobile-menu { gap: var(--s5); padding: var(--s9) var(--s5) var(--s7); }
+    .menu-list { width: 100%; max-width: 480px; display: flex; flex-direction: column; }
+    #mobile-menu a.menu-row {
+      position: relative; isolation: isolate; display: flex; align-items: center; gap: var(--s4);
+      height: 56px; padding: 0 var(--s4); color: #fff; text-decoration: none;
+      font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.125rem; line-height: 1; letter-spacing: 0; text-transform: none;
+      transition: transform .28s var(--spring);
+    }
+    #mobile-menu a.menu-row:hover { transform: none; color: #fff; }
+    .menu-row svg { width: 24px; height: 24px; flex-shrink: 0; }
+    .menu-row::before { content: ''; position: absolute; inset: 0; z-index: -1; background: #fff; opacity: .12;
+      transform: scaleX(0); transform-origin: left; transition: transform .28s var(--spring), opacity .2s var(--out); }
+    .menu-row::after { content: ''; position: absolute; left: 0; top: 8px; bottom: 8px; width: 4px; background: var(--hotpink);
+      transform: scaleY(0); transition: transform .45s var(--spring) .15s; }
+    .menu-label { transition: transform .28s var(--spring); }
+    .menu-row:hover::before, .menu-row:focus-visible::before, .menu-row[aria-current="page"]::before { transform: scaleX(1); }
+    .menu-row:hover .menu-label, .menu-row:focus-visible .menu-label { transform: translateX(6px); }
+    #mobile-menu a.menu-row:active { transform: scale(.99); }
+    .menu-row:active::before { opacity: .2; }
+    #mobile-menu.open .menu-row[aria-current="page"]::after { transform: scaleY(1); }
+
+    /* E. Contextual CTA bar */
+    .cta-bar {
+      position: fixed; left: 50%; bottom: var(--s5); z-index: 50;
+      display: flex; align-items: center; gap: var(--s4); padding: var(--s2) var(--s4) var(--s2) var(--s2);
+      background: var(--ink); border: 1px solid rgba(255,255,255,.12); border-radius: 999px; box-shadow: var(--float);
+      transform: translate(-50%, calc(120% + var(--s5))); transition: transform .55s var(--spring);
+    }
+    .cta-bar.show { transform: translate(-50%, 0); }
+    .cta-bar .btn-gold { border-radius: 999px; border-color: var(--gold); box-shadow: none; padding: var(--s3) var(--s5); white-space: nowrap; }
+    .cta-bar .btn-gold:hover { transform: translateY(-2px); box-shadow: none; }
+    .cta-bar .btn-gold:active { transform: scale(.97); }
+    .cta-bar .ring { width: 44px; height: 44px; }
+
+    /* D. Toasts */
+    .toasts { position: fixed; right: var(--s5); bottom: calc(var(--s5) + 84px); z-index: 120; width: min(320px, calc(100vw - 48px));
+      display: flex; flex-direction: column; gap: var(--s3); pointer-events: none; }
+    .toast { pointer-events: auto; display: flex; align-items: center; gap: var(--s3); padding: var(--s3);
+      background: var(--ink); color: #fff; border: 1px solid rgba(255,255,255,.1); border-radius: 12px; box-shadow: var(--float);
+      opacity: 0; transform: translateX(110%); transition: transform .45s var(--spring), opacity .45s var(--out); }
+    .toast.is-night { background: var(--night-2); border-color: var(--night-3); }
+    .toast.in { opacity: 1; transform: translateX(0); }
+    .toast.out { opacity: 0; transform: translateX(24px); transition: transform .25s var(--out), opacity .25s var(--out); }
+    .toast .ring { width: 40px; height: 40px; }
+    .toast-body { flex: 1; min-width: 0; }
+    .toast-title { font-family: 'Archivo Black', sans-serif; font-size: 1rem; letter-spacing: -0.03em; line-height: 1.1; }
+    .toast-text { font-size: 0.8125rem; line-height: 1.45; color: rgba(255,255,255,.75); margin-top: 2px; }
+    .toast-close { align-self: flex-start; background: none; border: none; color: rgba(255,255,255,.6); cursor: pointer; padding: var(--s1); border-radius: 6px;
+      transition: transform .45s var(--spring), opacity .3s var(--out); }
+    .toast-close:hover { color: #fff; transform: rotate(90deg); }
+    .toast-close:active { transform: scale(.9); }
+    .toast-close:focus-visible { outline: 3px solid var(--neonteal); outline-offset: 2px; }
+
+    /* I. Title card */
+    .title-card { position: fixed; inset: 0; z-index: 130; display: flex; align-items: center; justify-content: center; pointer-events: none; visibility: hidden; }
+    .title-card.on { visibility: visible; }
+    .title-band { position: absolute; left: 0; right: 0; top: 50%; height: 240px; margin-top: -120px; background: var(--night);
+      border-top: 1px solid var(--night-3); border-bottom: 1px solid var(--night-3);
+      transform: scaleY(0); transition: transform .35s var(--out), opacity .45s var(--out); }
+    .title-text { position: relative; padding: 0 var(--s5); text-align: center;
+      font-family: 'Archivo Black', sans-serif; font-size: clamp(3rem, 9vw, 7.5rem); letter-spacing: -0.03em; line-height: 1;
+      color: #fff; -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill; text-shadow: 6px 6px 0 var(--ink);
+      opacity: 0; transform: scale(1.15); transition: transform .5s var(--spring), opacity .45s var(--out); }
+    .title-card.band-in .title-band { transform: scaleY(1); }
+    .title-card.text-in .title-text { opacity: 1; transform: scale(1); }
+    .title-card.fade .title-band, .title-card.fade .title-text { opacity: 0; }
+
+
+
+    @media (max-width: 540px) {
+      .cta-bar { gap: var(--s3); }
+      .cta-bar .btn-gold { padding: var(--s3) var(--s4); }
+      .toasts { right: var(--s4); width: calc(100vw - 32px); }
+      .title-band { height: 160px; margin-top: -80px; }
+    }
+
+    /* Header bars: sunset cobalt → violet instead of ink */
+    #nav::before { background: linear-gradient(90deg, var(--cobalt) 0%, var(--violet) 100%); }
+    .hero-stats { background: linear-gradient(90deg, var(--cobalt) 0%, var(--violet) 100%); }
+    /* KW logo always sits on a solid night chip, never on the gradient (brand §0) */
+    .nav-kw { border-left: none; padding: 6px 10px; background: var(--night); border-radius: 6px; }
+    @media (max-width: 540px) { .nav-kw { padding: 4px 8px; } }
+  </style>
+</head>
+<body>
+
+<!-- ── Mobile Menu ── -->
+<div id="mobile-menu" aria-hidden="true">
+  <button class="menu-close" onclick="toggleMenu()" aria-label="Close menu">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <nav class="menu-list" aria-label="Mobile">
+    <a class="menu-row" href="#" onclick="toggleMenu()" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="menu-label" data-en="Home" data-es="Inicio" data-it="Home">Home</span></a>
+    <a class="menu-row" href="#services" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="menu-label" data-en="Services" data-es="Servicios" data-it="Servizi">Services</span></a>
+    <a class="menu-row" href="https://ivan-resciniti.kw.com/search/" onclick="toggleMenu()" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="menu-label" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</span></a>
+    <a class="menu-row" href="#miami" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="menu-label" data-en="Miami" data-es="Miami" data-it="Miami">Miami</span></a>
+    <a class="menu-row" href="about-sunset.html" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span class="menu-label" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</span></a>
+    <a class="menu-row" href="#contact" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span class="menu-label" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</span></a>
+  </nav>
+  <div class="lang" style="margin-top:var(--s4);">
+    <button class="lang-btn active" onclick="setLang('en', true);toggleMenu()" id="m-lang-en">EN</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" onclick="setLang('es', true);toggleMenu()" id="m-lang-es">ES</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" onclick="setLang('it', true);toggleMenu()" id="m-lang-it">IT</button>
+  </div>
+</div>
+
+<!-- ── Nav (floating) ── -->
+<nav id="nav">
+  <div class="nav-left">
+    <a href="#" class="brand" aria-label="Ivan Resciniti, home">
+      <span class="brand-logo" aria-hidden="true"><img class="logo-day" src="brand/logotransparent.png" alt=""><img class="logo-night" src="brand/logotransparent.png" alt=""></span>
+      <span class="wordmark" aria-hidden="true">
+        <span class="wm-day">Ivan Resciniti</span>
+        <span class="wm-night">Ivan Resciniti</span>
+      </span>
+    </a>
+    <div class="nav-kw"><img src="brand/kw-logo-rev.png" alt="Keller Williams Realty Capital"></div>
+  </div>
+
+  <div class="nav-links">
+    <a href="#" class="nav-link" aria-current="page" data-en="Home" data-es="Inicio" data-it="Home">Home</a>
+    <a href="#services" class="nav-link" data-en="Services" data-es="Servicios" data-it="Servizi">Services</a>
+    <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="nav-link" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
+    <a href="#miami" class="nav-link" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
+    <a href="about-sunset.html" class="nav-link" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
+    <a href="#contact" class="nav-link" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</a>
+  </div>
+
+  <div class="lang">
+    <button class="lang-btn active" onclick="setLang('en', true)" id="lang-en">EN</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" onclick="setLang('es', true)" id="lang-es">ES</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" onclick="setLang('it', true)" id="lang-it">IT</button>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+    </button>
+  </div>
+</nav>
+
+
+<!-- ════════════ ☀ DAY ════════════ -->
+
+<!-- ── Hero ── -->
+<section id="hero">
+  <div class="hero-video-wrap">
+    <iframe id="hero-yt-player"
+      src="https://www.youtube.com/embed/_jtkyWaFIEQ?autoplay=1&mute=1&controls=0&modestbranding=1&rel=0&playsinline=1&enablejsapi=1"
+      allow="autoplay; encrypted-media; picture-in-picture" frameborder="0" playsinline webkit-playsinline title="Miami background video" tabindex="-1"></iframe>
+  </div>
+  <div class="hero-tint sky"></div>
+  <div class="grain"></div>
+  <div class="hero-inner">
+    <div class="hero-mark" aria-hidden="true">IR</div>
+    <div class="container" style="width:100%;">
+      <div class="hero-content">
+        <div><span class="label hero-eyebrow" data-en="Real Estate Specialist" data-es="Especialista en Bienes Raíces" data-it="Specialista Immobiliare">Real Estate Specialist</span></div>
+        <h1 class="h1" style="margin-top:var(--s5);">Ivan<br>Resciniti</h1>
+        <p class="hero-sub" data-en="Keller Williams Realty Capital · Coral Gables, Miami" data-es="Keller Williams Realty Capital · Coral Gables, Miami" data-it="Keller Williams Realty Capital · Coral Gables, Miami">Keller Williams Realty Capital · Coral Gables, Miami</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-gold" data-en="Contact Me" data-es="Contáctame" data-it="Contattami">Contact Me</a>
+          <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="btn btn-ghost" data-en="View Listings" data-es="Ver Listados" data-it="Vedi Annunci">View Listings</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="container hero-stats-grid">
+      <div class="hero-stat">
+        <div class="stat-num">#1</div>
+        <span class="label" data-en="Brokerage Worldwide" data-es="Correduría Mundial" data-it="Agenzia Mondiale">Brokerage Worldwide</span>
+      </div>
+      <div class="hero-stat">
+        <div class="stat-num">150+</div>
+        <span class="label" data-en="Nationalities Served" data-es="Nacionalidades Atendidas" data-it="Nazionalità Servite">Nationalities Served</span>
+      </div>
+      <div class="hero-stat">
+        <div class="stat-num">Top</div>
+        <span class="label" data-en="Producer · Coral Gables" data-es="Productor · Coral Gables" data-it="Producer · Coral Gables">Producer · Coral Gables</span>
+      </div>
+      <div class="hero-stat">
+        <div class="stat-num small">EN · ES · IT</div>
+        <span class="label" data-en="Multilingual Service" data-es="Servicio Multilingüe" data-it="Servizio Multilingue">Multilingual Service</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── Services ── -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="section-head fi">
+      <span class="label tag" data-en="What I Do" data-es="Lo que Hago" data-it="Cosa Faccio">What I Do</span>
+      <h2 class="h2" data-en="Full-Spectrum Real Estate Services" data-es="Servicios Inmobiliarios Integrales" data-it="Servizi Immobiliari Completi">Full-Spectrum Real Estate Services</h2>
+    </div>
+
+    <div class="svc-grid fi" style="transition-delay:.1s;">
+      <article class="svc">
+        <div class="svc-photo"><div class="img" style="background-image:url('brand/Residential.png');"></div><div class="ov-grad"></div><div class="ov-warm"></div></div>
+        <div class="svc-body">
+          <div class="svc-icon tile-warm">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 class="h3" data-en="Residential" data-es="Residencial" data-it="Residenziale">Residential</h3>
+          <p data-en="Find your dream home in Miami's most prestigious neighborhoods — from Coral Gables to Brickell, Coconut Grove, and beyond."
+             data-es="Encuentre la casa de sus sueños en los barrios más prestigiosos de Miami — de Coral Gables a Brickell, Coconut Grove y más allá."
+             data-it="Trova la casa dei tuoi sogni nei quartieri più prestigiosi di Miami — da Coral Gables a Brickell, Coconut Grove e oltre.">Find your dream home in Miami's most prestigious neighborhoods — from Coral Gables to Brickell, Coconut Grove, and beyond.</p>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="svc-photo"><div class="img" style="background-image:url('brand/Commercial.png');"></div><div class="ov-grad"></div><div class="ov-cool"></div></div>
+        <div class="svc-body">
+          <div class="svc-icon tile-cool">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <h3 class="h3" data-en="Commercial" data-es="Comercial" data-it="Commerciale">Commercial</h3>
+          <p data-en="Strategic commercial investments with complete due diligence support, tailored to grow and maximize your portfolio's performance."
+             data-es="Inversiones comerciales estratégicas con soporte completo de debida diligencia, diseñadas para hacer crecer su cartera."
+             data-it="Investimenti commerciali strategici con supporto completo alla due diligence, pensati per far crescere il tuo portafoglio.">Strategic commercial investments with complete due diligence support, tailored to grow and maximize your portfolio's performance.</p>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="svc-photo"><div class="img" style="background-image:url('brand/Rental.png');"></div><div class="ov-grad"></div><div class="ov-warm"></div></div>
+        <div class="svc-body">
+          <div class="svc-icon tile-violet">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+          </div>
+          <h3 class="h3" data-en="Rentals" data-es="Alquileres" data-it="Affitti">Rentals</h3>
+          <p data-en="Short and long-term rentals managed with care — from finding the ideal tenant to full property management support."
+             data-es="Alquileres a corto y largo plazo gestionados con esmero — desde encontrar al inquilino ideal hasta el soporte completo de gestión."
+             data-it="Affitti a breve e lungo termine gestiti con cura — dalla ricerca dell'inquilino ideale al supporto completo alla gestione immobiliare.">Short and long-term rentals managed with care — from finding the ideal tenant to full property management support.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="cta-row fi" style="transition-delay:.15s;">
+      <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="btn btn-gold" data-en="Browse All Listings" data-es="Ver Todos los Listados" data-it="Sfoglia Tutti gli Annunci">Browse All Listings</a>
+      <span class="cta-note" data-en="Explore available properties on the KW platform →" data-es="Explora las propiedades disponibles en la plataforma KW →" data-it="Esplora gli immobili disponibili sulla piattaforma KW →">Explore available properties on the KW platform →</span>
+    </div>
+
+    <div class="partners fi" style="transition-delay:.2s;">
+      <span class="label tag" data-en="Our Partner Network" data-es="Nuestra Red de Socios" data-it="La Nostra Rete di Partner">Our Partner Network</span>
+      <div class="chips">
+        <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><span data-en="Lenders &amp; Banks" data-es="Prestamistas y Bancos" data-it="Istituti di Credito">Lenders &amp; Banks</span></span>
+        <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span><span data-en="Title Companies" data-es="Compañías de Títulos" data-it="Compagnie di Titoli">Title Companies</span></span>
+        <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span><span data-en="Inspection Companies" data-es="Empresas de Inspección" data-it="Società di Ispezione">Inspection Companies</span></span>
+        <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a8 8 0 0 1 16 0v3"/></svg></span><span data-en="General Contractors" data-es="Contratistas Generales" data-it="Appaltatori Generali">General Contractors</span></span>
+        <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"/><path d="m7.5 10.5 2 2"/><path d="m10.5 7.5 2 2"/><path d="m13.5 4.5 2 2"/></svg></span><span data-en="Architects &amp; Designers" data-es="Arquitectos y Diseñadores" data-it="Architetti e Designer">Architects &amp; Designers</span></span>
+        <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span><span data-en="Property Management" data-es="Gestión de Propiedades" data-it="Gestione Immobiliare">Property Management</span></span>
+        <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span data-en="Handymen &amp; Repairs" data-es="Mantenimiento y Reparaciones" data-it="Manutenzione e Riparazioni">Handymen &amp; Repairs</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── Featured Listings ── -->
+<section id="listings" class="section">
+  <div class="container">
+    <div class="listings-head fi">
+      <div>
+        <span class="label tag" style="margin-bottom:var(--s4);" data-en="Featured Listings" data-es="Listados Destacados" data-it="Annunci in Evidenza">Featured Listings</span>
+        <h2 class="h2" data-en="Current Properties" data-es="Propiedades Actuales" data-it="Proprietà Disponibili">Current Properties</h2>
+      </div>
+      <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="btn btn-gold" data-en="View All Listings" data-es="Ver Todos los Listados" data-it="Vedi Tutti gli Annunci">View All Listings</a>
+    </div>
+  </div>
+  <div class="carousel-viewport fi" style="transition-delay:.1s;">
+    <div class="carousel-track" id="carousel-track"></div>
+  </div>
+</section>
+
+
+<!-- ════════════ ◐ DUSK ════════════ -->
+<section id="miami" class="section dusk">
+  <div class="grain"></div>
+  <div class="container" style="position:relative;z-index:2;">
+
+    <div class="miami-card fi">
+      <div class="miami-copy">
+        <span class="label tag" data-en="Why Miami" data-es="Por qué Miami" data-it="Perché Miami">Why Miami</span>
+        <h2 class="h2" data-en="The World's Real Estate Destination" data-es="El Destino Inmobiliario del Mundo" data-it="La Destinazione Immobiliare del Mondo">The World's Real Estate Destination</h2>
+        <p data-en="Miami is one of the most desired cities on earth for buying your dream home or finalizing real estate investments with excellent returns. A constant flow of buyers and investors from every corner of the globe confirms its unmatched appeal."
+           data-es="Miami es una de las ciudades más deseadas del mundo para comprar la casa de sus sueños o finalizar inversiones inmobiliarias con excelentes retornos. Un flujo constante de compradores e inversores de todo el mundo confirma su atractivo incomparable."
+           data-it="Miami è una delle città più ambite al mondo per acquistare la casa dei sogni o finalizzare investimenti immobiliari con ottimi rendimenti. Un flusso costante di acquirenti e investitori da tutto il mondo ne conferma l'appeal senza pari.">Miami is one of the most desired cities on earth for buying your dream home or finalizing real estate investments with excellent returns. A constant flow of buyers and investors from every corner of the globe confirms its unmatched appeal.</p>
+        <p data-en="While many assume Miami is out of reach, Ivan's expertise consistently reveals surprising opportunities for affordable properties that generate strong, steady income — accessible to first-time buyers and seasoned investors alike."
+           data-es="Aunque muchos creen que Miami está fuera de su alcance, la experiencia de Ivan revela constantemente oportunidades de propiedades asequibles que generan ingresos sólidos, tanto para compradores primerizos como para inversores experimentados."
+           data-it="Sebbene molti ritengano Miami irraggiungibile, l'esperienza di Ivan rivela costantemente opportunità di immobili accessibili che generano reddito solido — a portata sia dei primi acquirenti che degli investitori esperti.">While many assume Miami is out of reach, Ivan's expertise consistently reveals surprising opportunities for affordable properties that generate strong, steady income — accessible to first-time buyers and seasoned investors alike.</p>
+      </div>
+      <div class="miami-img">
+        <div class="img"></div><div class="ov-grad"></div><div class="ov-warm"></div>
+        <div class="miami-img-cap">
+          <span class="label">Keller Williams Luxury International</span>
+          <p>Miami, Florida</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dusk-stats fi">
+      <div>
+        <div class="stat-num">#1</div>
+        <span class="label tag" data-en="Global Real Estate Market" data-es="Mercado Inmobiliario Global" data-it="Mercato Immobiliare Globale">Global Real Estate Market</span>
+      </div>
+      <div>
+        <div class="stat-num">150+</div>
+        <span class="label tag" data-en="Nationalities Investing" data-es="Nacionalidades Invirtiendo" data-it="Nazionalità che Investono">Nationalities Investing</span>
+      </div>
+      <div>
+        <div class="stat-num">∞</div>
+        <span class="label tag" data-en="Opportunities Await" data-es="Oportunidades Te Esperan" data-it="Opportunità Ti Aspettano">Opportunities Await</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Original palm silhouettes -->
+  <svg class="palms" viewBox="0 -90 1440 310" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <g id="palm">
+        <path d="M0 220 C 4 160, 14 100, 30 40 L 38 42 C 24 102, 16 160, 14 220 Z" fill="#0B0B12"/>
+        <g transform="translate(34 40)" fill="#0B0B12">
+          <path d="M0 0 C -30 -22, -70 -20, -100 6 C -66 -6, -34 -6, 0 4 Z"/>
+          <path d="M0 0 C -20 -36, -54 -52, -86 -44 C -52 -34, -26 -18, 0 2 Z"/>
+          <path d="M0 0 C 4 -34, -6 -66, -26 -84 C -12 -56, -6 -30, 0 2 Z"/>
+          <path d="M0 0 C 26 -30, 62 -40, 94 -26 C 60 -24, 30 -12, 2 4 Z"/>
+          <path d="M0 0 C 34 -10, 74 0, 100 28 C 68 10, 34 6, 2 4 Z"/>
+          <path d="M0 0 C 14 -36, 42 -60, 72 -66 C 46 -48, 24 -26, 2 2 Z"/>
+          <path d="M0 0 C -26 2, -54 20, -70 48 C -46 26, -22 14, 0 6 Z"/>
+        </g>
+      </g>
+    </defs>
+    <use href="#palm" transform="translate(80 10) scale(.9)"/>
+    <use href="#palm" transform="translate(190 50) scale(.7)"/>
+    <use href="#palm" transform="translate(1210 0) scale(1) translate(40 0) scale(-1 1)"/>
+    <use href="#palm" transform="translate(1330 60) scale(.65)"/>
+    <use href="#palm" transform="translate(640 120) scale(.45)"/>
+    <use href="#palm" transform="translate(470 30) scale(.85)"/>
+    <use href="#palm" transform="translate(960 20) translate(40 0) scale(-.9 .9)"/>
+    <use href="#palm" transform="translate(1040 90) scale(.55)"/>
+    <rect x="0" y="200" width="1440" height="20" fill="#0B0B12"/>
+  </svg>
+</section>
+
+
+<!-- ════════════ ☾ NIGHT ════════════ -->
+<div id="night-start" class="night">
+
+  <!-- ── Contact ── -->
+  <section id="contact" class="section nightsky">
+    <div class="grain"></div>
+    <div class="container" style="position:relative;z-index:2;">
+      <div class="fi">
+        <span class="label" data-en="Get in Touch" data-es="Contáctame" data-it="Contattami">Get in Touch</span>
+        <h2 class="h2" data-en="Let's Find Your Perfect Property" data-es="Encontremos Tu Propiedad Perfecta" data-it="Troviamo la Tua Proprietà Perfetta">Let's Find Your Perfect Property</h2>
+      </div>
+
+      <div class="contact-grid fi" style="transition-delay:.1s;">
+        <div>
+          <div class="glass">
+            <a class="ci ci-link ring-btn" href="tel:+17864820342">
+              <span class="ring tile-warm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div><span class="label" data-en="Phone" data-es="Teléfono" data-it="Telefono">Phone</span><span class="ci-val glow-link">+1 786.482.0342</span></div>
+            </a>
+            <a class="ci ci-link ring-btn" href="mailto:ivan.resciniti@kw.com">
+              <span class="ring tile-cool"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+              <div><span class="label" data-en="Email" data-es="Correo Electrónico" data-it="Email">Email</span><span class="ci-val glow-link">ivan.resciniti@kw.com</span></div>
+            </a>
+            <div class="ci">
+              <span class="ring tile-violet"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><span class="label" data-en="Office" data-es="Oficina" data-it="Ufficio">Office</span><p class="ci-val">550 Biltmore Way, PH2<br>Coral Gables, FL 33134</p></div>
+            </div>
+            <a class="ci ci-link ring-btn" href="http://www.ivanmiamirealtor.com" target="_blank" rel="noopener">
+              <span class="ring tile-cool"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
+              <div><span class="label" data-en="Website" data-es="Sitio Web" data-it="Sito Web">Website</span><span class="ci-val glow-link">ivanmiamirealtor.com</span></div>
+            </a>
+          </div>
+          <div class="kw-sig"><img src="brand/KWSignature.jpg" alt="Ivan Resciniti — KW Capital"></div>
+        </div>
+
+        <div class="form-box">
+          <form onsubmit="handleSubmit(event)">
+            <div class="form-stack">
+              <div>
+                <label class="label" for="f-name" data-en="Full Name" data-es="Nombre Completo" data-it="Nome Completo">Full Name</label>
+                <input id="f-name" class="field" type="text" name="name" placeholder="John Smith" required>
+              </div>
+              <div>
+                <label class="label" for="f-email" data-en="Email Address" data-es="Correo Electrónico" data-it="Indirizzo Email">Email Address</label>
+                <input id="f-email" class="field" type="email" name="email" placeholder="john@example.com" required>
+              </div>
+              <div>
+                <label class="label" for="f-phone" data-en="Phone Number" data-es="Número de Teléfono" data-it="Numero di Telefono">Phone Number</label>
+                <input id="f-phone" class="field" type="tel" name="phone" placeholder="+1 (000) 000-0000">
+              </div>
+              <div>
+                <label class="label" for="f-interest" data-en="I'm Interested In" data-es="Estoy Interesado En" data-it="Sono Interessato a">I'm Interested In</label>
+                <div style="position:relative;">
+                  <select id="f-interest" class="field" name="interest" style="cursor:pointer;">
+                    <option value="" data-en="Select an option" data-es="Seleccione una opción" data-it="Seleziona un'opzione">Select an option</option>
+                    <option value="buy" data-en="Buying a Property" data-es="Comprar una Propiedad" data-it="Acquistare un Immobile">Buying a Property</option>
+                    <option value="sell" data-en="Selling a Property" data-es="Vender una Propiedad" data-it="Vendere un Immobile">Selling a Property</option>
+                    <option value="rent" data-en="Renting" data-es="Alquilar" data-it="Affitto">Renting</option>
+                    <option value="invest" data-en="Investing" data-es="Invertir" data-it="Investire">Investing</option>
+                  </select>
+                  <svg style="position:absolute;right:var(--s4);top:50%;transform:translateY(-50%);pointer-events:none;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00CED1" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </div>
+              </div>
+              <div>
+                <label class="label" for="f-msg" data-en="Message" data-es="Mensaje" data-it="Messaggio">Message</label>
+                <textarea id="f-msg" class="field" name="message" rows="4" style="resize:none;"
+                  data-ph-en="Tell me about what you're looking for..." data-ph-es="Cuéntame lo que estás buscando..." data-ph-it="Dimmi cosa stai cercando..."
+                  placeholder="Tell me about what you're looking for..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-neon" style="width:100%;margin-top:var(--s2);" data-en="Send Message" data-es="Enviar Mensaje" data-it="Invia Messaggio">Send Message</button>
+            </div>
+          </form>
+          <div id="form-msg" role="status"
+            data-en-ok="Message sent. Ivan will be in touch soon." data-es-ok="Mensaje enviado. Ivan te contactará pronto." data-it-ok="Messaggio inviato. Ivan ti contatterà presto."
+            data-en-err="Something went wrong. Please try again or email directly." data-es-err="Algo salió mal. Por favor intenta de nuevo o escribe directamente." data-it-err="Qualcosa è andato storto. Riprova o scrivi direttamente."></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="night">
+    <div class="container" style="position:relative;z-index:2;">
+      <div class="signoff" id="signoff">
+        <span class="script" data-en="See you in Miami." data-es="Nos vemos en Miami." data-it="Ci vediamo a Miami.">See you in Miami.</span>
+      </div>
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="brand/logotransparent.png" alt="Ivan Resciniti logo">
+          <div>
+            <p class="footer-name">Ivan Resciniti</p>
+            <p class="footer-title" data-en="Real Estate Specialist · KW Capital" data-es="Especialista en Bienes Raíces · KW Capital" data-it="Specialista Immobiliare · KW Capital">Real Estate Specialist · KW Capital</p>
+          </div>
+        </div>
+        <div class="lang">
+          <button class="lang-btn active" onclick="setLang('en', true)" id="f-lang-en">EN</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" onclick="setLang('es', true)" id="f-lang-es">ES</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" onclick="setLang('it', true)" id="f-lang-it">IT</button>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#" data-en="Home" data-es="Inicio" data-it="Home">Home</a>
+        <a href="#services" data-en="Services" data-es="Servicios" data-it="Servizi">Services</a>
+        <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="hl" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
+        <a href="#miami" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
+        <a href="about-sunset.html" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
+        <a href="#contact" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</a>
+      </nav>
+
+      <div class="legal">
+        <p data-en="© 2025 Ivan Resciniti. All rights reserved. Licensed Real Estate Broker Associate · Keller Williams Capital." data-es="© 2025 Ivan Resciniti. Todos los derechos reservados. Broker Asociado Licenciado · Keller Williams Capital." data-it="© 2025 Ivan Resciniti. Tutti i diritti riservati. Broker Associate Abilitato · Keller Williams Capital.">© 2025 Ivan Resciniti. All rights reserved. Licensed Real Estate Broker Associate · Keller Williams Capital.</p>
+        <p>REALTOR® | Equal Housing Opportunity | 550 Biltmore Way, PH2, Coral Gables, FL 33134</p>
+        <div class="kw-foot"><img src="brand/kw-logo-rev.png" alt="Keller Williams Realty Capital"></div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- E. Contextual CTA bar -->
+<div class="cta-bar" id="cta-bar" inert>
+  <a href="#contact" class="btn btn-gold" data-en="Book a showing" data-es="Agenda una visita" data-it="Prenota una visita">Book a showing</a>
+  <a href="tel:+17864820342" class="ring-btn" aria-label="Call +1 786.482.0342"><span class="ring tile-warm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="ring-label" data-en="Call" data-es="Llamar" data-it="Chiama">Call</span></a>
+  <a href="https://wa.me/17864820342" target="_blank" rel="noopener" class="ring-btn" aria-label="WhatsApp"><span class="ring tile-cool"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span><span class="ring-label">WhatsApp</span></a>
+</div>
+<!-- D. Toasts -->
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="title-card" id="title-card" aria-hidden="true"><div class="title-band"></div><p class="title-text"></p></div>
+
+<script>
+// ── Hero video: 37-second fade loop ───────────────────────────
+var heroVideoWrap = document.querySelector('.hero-video-wrap');
+window.onYouTubeIframeAPIReady = function() {
+  new YT.Player('hero-yt-player', {
+    playerVars: { autoplay: 1, mute: 1, controls: 0, modestbranding: 1, rel: 0, playsinline: 1 },
+    events: { onReady: function(e) { e.target.mute(); e.target.playVideo(); watchLoop(e.target); } }
+  });
+};
+(function() { var s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s); })();
+function watchLoop(player) {
+  var timer = setInterval(function() {
+    if (typeof player.getCurrentTime !== 'function') return;
+    if (player.getCurrentTime() >= 37) {
+      clearInterval(timer);
+      heroVideoWrap.classList.add('fading');
+      setTimeout(function() {
+        player.seekTo(0); player.playVideo();
+        setTimeout(function() { heroVideoWrap.classList.remove('fading'); watchLoop(player); }, 200);
+      }, 900);
+    }
+  }, 200);
+}
+</script>
+
+<script>
+// ── Language switcher ──────────────────────────────────────────
+const LANG_IDS = ['lang-en','lang-es','lang-it','f-lang-en','f-lang-es','f-lang-it','m-lang-en','m-lang-es','m-lang-it'];
+function setLang(lang, announce) {
+  localStorage.setItem('ir_lang', lang);
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-en]').forEach(el => {
+    const val = el.getAttribute('data-' + lang);
+    if (val !== null) el.textContent = val;
+  });
+  document.querySelectorAll('[data-ph-' + lang + ']').forEach(el => { el.placeholder = el.getAttribute('data-ph-' + lang); });
+  LANG_IDS.forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.classList.toggle('active', id.endsWith('-' + lang));
+  });
+  if (announce) announceLang(lang);
+}
+
+// ── Mobile menu ────────────────────────────────────────────────
+function toggleMenu() {
+  const m = document.getElementById('mobile-menu');
+  const open = m.classList.toggle('open');
+  m.setAttribute('aria-hidden', open ? 'false' : 'true');
+}
+
+// ── Nav day → night crossfade (when the night half reaches the nav) ──
+const nav = document.getElementById('nav');
+const nightStart = document.getElementById('night-start');
+function setupNightObserver() {
+  const navH = nav.offsetHeight;
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => nav.classList.toggle('is-night', e.isIntersecting));
+  }, { rootMargin: `0px 0px -${Math.max(window.innerHeight - navH, 0)}px 0px`, threshold: 0 });
+  obs.observe(nightStart);
+  return obs;
+}
+let nightObs = setupNightObserver();
+window.addEventListener('resize', () => { nightObs.disconnect(); nightObs = setupNightObserver(); });
+
+// ── Scroll reveals ─────────────────────────────────────────────
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } });
+}, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
+document.querySelectorAll('.fi').forEach(el => io.observe(el));
+
+// ── Footer neon flicker (once) ─────────────────────────────────
+const signoff = document.getElementById('signoff');
+const flickerObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { signoff.classList.add('lit'); flickerObs.disconnect(); } });
+}, { threshold: 0.6 });
+flickerObs.observe(signoff);
+
+// ── Contact form (EmailJS) ─────────────────────────────────────
+const interestLabels = { buy: 'Buying a Property', sell: 'Selling a Property', rent: 'Renting', invest: 'Investing' };
+function handleSubmit(e) {
+  e.preventDefault();
+  const f = e.target;
+  const btn = f.querySelector('[type="submit"]');
+  const msg = document.getElementById('form-msg');
+  const lang = localStorage.getItem('ir_lang') || 'en';
+  btn.disabled = true;
+  msg.style.display = 'none';
+  emailjs.send('service_hcvmm8k', 'template_96diqys', {
+    to_email:  'ivan.resciniti@kw.com',
+    from_name: f.name.value,
+    reply_to:  f.email.value,
+    phone:     f.phone.value || '—',
+    interest:  interestLabels[f.interest.value] || f.interest.value || '—',
+    message:   f.message.value || '—',
+  })
+  .then(() => {
+    f.reset(); showFormMsg(msg, 'ok', lang);
+    const T = { en: 'Message sent.', es: 'Mensaje enviado.', it: 'Messaggio inviato.' };
+    showTitleCard(T[lang] || T.en);
+    showToast({ icon: 'send', tile: 'tile-violet', title: T[lang] || T.en, text: msg.getAttribute('data-' + lang + '-ok') || msg.getAttribute('data-en-ok') });
+  })
+  .catch(() => {
+    showFormMsg(msg, 'err', lang);
+    const T = { en: 'Not sent', es: 'No enviado', it: 'Non inviato' };
+    showToast({ icon: 'alert', tile: 'tile-warm', title: T[lang] || T.en, text: msg.getAttribute('data-' + lang + '-err') || msg.getAttribute('data-en-err') });
+  })
+  .finally(() => { btn.disabled = false; });
+}
+function showFormMsg(el, state, lang) {
+  el.textContent = el.getAttribute('data-' + lang + '-' + state) || el.getAttribute('data-en-' + state);
+  el.style.display = 'block';
+  el.style.background = state === 'ok' ? 'rgba(0,206,209,.1)' : 'rgba(255,61,139,.12)';
+  el.style.border     = state === 'ok' ? '1px solid #00CED1' : '1px solid #FF3D8B';
+  el.style.color      = state === 'ok' ? '#00CED1' : '#FF6EC7';
+}
+
+// ── Listings carousel ──────────────────────────────────────────
+(async function() {
+  const track = document.getElementById('carousel-track');
+  if (!track) return;
+  const PIN = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>';
+  function card(l, i) {
+    const tint = i % 2 === 0 ? 'ov-cool' : 'ov-warm';
+    const parts = (l.address || '').split(',').map(s => s.trim());
+    const city = parts.length >= 3 ? parts[parts.length - 2] : 'Miami';
+    return `<a class="listing-card" href="${l.url || 'https://ivan-resciniti.kw.com/search/'}" target="_blank" rel="noopener">
+      <div class="listing-photo">
+        <div class="img" style="background-image:url('${l.photo}')"></div>
+        <div class="ov-grad"></div><div class="${tint}"></div>
+        <div class="listing-price">${l.price}</div>
+      </div>
+      <div class="listing-info">
+        <div class="listing-address">${l.address}</div>
+        <div class="loc-pills"><span class="loc-pill">${PIN}${city}</span><span class="loc-pill">${l.type}</span></div>
+      </div>
+    </a>`;
+  }
+  try {
+    const listings = await fetch('listings.json').then(r => r.json());
+    if (!listings.length) throw new Error('empty');
+    const html = listings.map(card).join('');
+    const isMobile = window.matchMedia('(max-width: 800px)').matches;
+    track.innerHTML = isMobile ? html : html + html;
+    if (!isMobile && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      track.addEventListener('mouseenter', () => track.style.animationPlayState = 'paused');
+      track.addEventListener('mouseleave', () => track.style.animationPlayState = 'running');
+    }
+  } catch {
+    const sec = document.getElementById('listings');
+    if (sec) sec.style.display = 'none';
+  }
+})();
+
+
+// ════════ v2 · Game-UI patterns (brand §10) ════════
+const ICONS = {
+  globe: '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+  send:  '<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>',
+  alert: '<circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/>',
+  x:     '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>'
+};
+function svgIcon(name, size) {
+  return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+}
+
+// D. Toasts — newest on top, auto-dismiss after 4s
+const toastBox = document.getElementById('toasts');
+function showToast({ icon = 'globe', tile = 'tile-cool', title, text }) {
+  if (!toastBox) return;
+  const t = document.createElement('div');
+  t.className = 'toast' + (nav.classList.contains('is-night') ? ' is-night' : '');
+  t.setAttribute('role', 'status');
+  t.innerHTML = `<span class="ring ${tile}">${svgIcon(icon, 20)}</span>
+    <div class="toast-body"><p class="toast-title"></p><p class="toast-text"></p></div>
+    <button class="toast-close" type="button" aria-label="Close">${svgIcon('x', 16)}</button>`;
+  t.querySelector('.toast-title').textContent = title;
+  t.querySelector('.toast-text').textContent = text;
+  toastBox.prepend(t);
+  requestAnimationFrame(() => requestAnimationFrame(() => t.classList.add('in')));
+  const close = () => {
+    if (t.classList.contains('out')) return;
+    t.classList.add('out');
+    setTimeout(() => t.remove(), 260);
+  };
+  t.querySelector('.toast-close').addEventListener('click', close);
+  setTimeout(close, 4000);
+}
+const LANG_TOAST = {
+  en: { title: 'Language switched', text: 'Now showing the site in English.' },
+  es: { title: 'Idioma cambiado',   text: 'Ahora el sitio está en español.' },
+  it: { title: 'Lingua cambiata',   text: 'Ora il sito è in italiano.' }
+};
+function announceLang(lang) {
+  const m = LANG_TOAST[lang];
+  if (m) showToast({ icon: 'globe', tile: 'tile-cool', title: m.title, text: m.text });
+}
+
+// I. Title card — band wipes in, text lands, holds 1.6s, fades out
+const titleCard = document.getElementById('title-card');
+function showTitleCard(text) {
+  if (!titleCard) return;
+  titleCard.querySelector('.title-text').textContent = text;
+  titleCard.className = 'title-card on';
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    titleCard.classList.add('band-in');
+    setTimeout(() => titleCard.classList.add('text-in'), 350);
+    setTimeout(() => titleCard.classList.add('fade'), 350 + 500 + 1600);
+    setTimeout(() => { titleCard.className = 'title-card'; }, 350 + 500 + 1600 + 450);
+  }));
+}
+
+// E. Contextual CTA bar — hidden over the hero, the contact form and the footer
+const ctaBar = document.getElementById('cta-bar');
+if (ctaBar) {
+  const watched = [
+    document.getElementById('hero') || document.getElementById('page-header'),
+    document.querySelector('#contact form'),
+    document.querySelector('footer')
+  ].filter(Boolean);
+  const visible = new Map(watched.map(el => [el, true]));
+  const ctaObs = new IntersectionObserver(entries => {
+    entries.forEach(e => visible.set(e.target, e.isIntersecting));
+    const show = ![...visible.values()].some(Boolean);
+    ctaBar.classList.toggle('show', show);
+    ctaBar.inert = !show;
+  }, { threshold: 0 });
+  watched.forEach(el => ctaObs.observe(el));
+}
+
+
+// ── Init ───────────────────────────────────────────────────────
+const savedLang = localStorage.getItem('ir_lang') || 'en';
+if (savedLang !== 'en') setLang(savedLang);
+</script>
+
+</body>
+</html>
