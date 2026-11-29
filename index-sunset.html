@@ -335,6 +335,49 @@
     .chip:hover { transform: translateY(-2px); }
     .chip svg { flex-shrink: 0; }
 
+    /* ── About Ivan (day) ── */
+    #about { background: var(--sand); border-top: 4px solid var(--ink); scroll-margin-top: var(--nav-h); }
+    #contact-form { scroll-margin-top: calc(var(--nav-h) + var(--s5)); }
+    .about-grid { display: grid; grid-template-columns: 1fr; gap: var(--s7); align-items: center; }
+    @media (min-width: 900px) { .about-grid { grid-template-columns: 5fr 7fr; gap: var(--s8); } }
+    .about-photo { position: relative; aspect-ratio: 1 / 1; max-width: 520px; margin: 0 auto; width: 100%;
+      border: 4px solid var(--ink); box-shadow: var(--hard); overflow: hidden; background: var(--sand-2); }
+    .about-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .about-photo .ov-grad { background: linear-gradient(to top, rgba(0,0,0,.35), rgba(0,0,0,0) 45%); }
+    .about-photo .ov-warm { opacity: .18; }
+    .about-copy .tag { margin-bottom: var(--s4); }
+    .about-copy .h2 { margin-bottom: var(--s5); }
+    .about-copy > p { max-width: 620px; }
+    .about-copy .chips { justify-content: flex-start; margin-top: var(--s5); }
+    .doc-card { display: flex; align-items: stretch; margin-top: var(--s6); max-width: 560px; text-decoration: none;
+      background: var(--sand-2); border: 3px solid var(--ink); box-shadow: var(--hard-sm); transition: transform .45s var(--spring); }
+    .doc-card:hover { transform: translate(-2px,-2px); }
+    .doc-card:active { transform: translate(2px,2px); }
+    .doc-card:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+    .doc-thumb { position: relative; flex: 0 0 42%; aspect-ratio: 16 / 9; overflow: hidden; border-right: 3px solid var(--ink); background: var(--night); }
+    .doc-thumb .img { position: absolute; inset: -2% -2% -40% -2%; background: url('brand/documentary-thumb.jpg') center top / cover; transition: transform .6s var(--out); }
+    .doc-card:hover .doc-thumb .img { transform: scale(1.06); }
+    .doc-thumb .play { position: absolute; left: 50%; top: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; z-index: 2;
+      display: flex; align-items: center; justify-content: center; background: var(--gold); border: 2px solid var(--ink); }
+    .doc-meta { padding: var(--s3) var(--s4); display: flex; flex-direction: column; justify-content: center; gap: var(--s2); min-width: 0; }
+    .doc-meta .label { font-size: 0.6875rem; color: var(--muted); }
+    .doc-title { font-family: 'Archivo Black', sans-serif; font-size: 1.0625rem; letter-spacing: -0.03em; line-height: 1.15; }
+    .about-ctas { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s5) var(--s6); margin-top: var(--s7); }
+    .text-link { position: relative; display: inline-flex; align-items: center; gap: var(--s2); text-decoration: none;
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.9375rem; color: var(--ink); padding: var(--s1) 0; }
+    .text-link::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: var(--teal);
+      transform: scaleX(.35); transform-origin: left; transition: transform .45s var(--spring); }
+    .text-link .arr { display: inline-block; transition: transform .45s var(--spring); }
+    .text-link:hover::after, .text-link:focus-visible::after { transform: scaleX(1); }
+    .text-link:hover .arr { transform: translateX(4px); }
+    .text-link:active { transform: translateY(1px); }
+    .text-link:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; border-radius: 2px; }
+    @media (max-width: 540px) {
+      .doc-card { flex-direction: column; }
+      .doc-thumb { flex: none; border-right: none; border-bottom: 3px solid var(--ink); }
+      .doc-meta { padding: var(--s4); }
+    }
+
     /* ── Listings ── */
     #listings { background: var(--sand-2); border-top: 4px solid var(--ink); }
     .listings-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s5); flex-wrap: wrap; margin-bottom: var(--s7); }
@@ -636,7 +679,7 @@
     <a class="menu-row" href="#services" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="menu-label" data-en="Services" data-es="Servicios" data-it="Servizi">Services</span></a>
     <a class="menu-row" href="https://ivan-resciniti.kw.com/search/" onclick="toggleMenu()" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="menu-label" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</span></a>
     <a class="menu-row" href="#miami" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="menu-label" data-en="Miami" data-es="Miami" data-it="Miami">Miami</span></a>
-    <a class="menu-row" href="about-sunset.html" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span class="menu-label" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</span></a>
+    <a class="menu-row" href="#about" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span class="menu-label" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</span></a>
     <a class="menu-row" href="#contact" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span class="menu-label" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</span></a>
   </nav>
   <div class="lang" style="margin-top:var(--s4);">
@@ -666,7 +709,7 @@
     <a href="#services" class="nav-link" data-en="Services" data-es="Servicios" data-it="Servizi">Services</a>
     <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="nav-link" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
     <a href="#miami" class="nav-link" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
-    <a href="about-sunset.html" class="nav-link" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
+    <a href="#about" class="nav-link" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
     <a href="#contact" class="nav-link" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</a>
   </div>
 
@@ -817,6 +860,48 @@
 </section>
 
 
+<!-- ── About Ivan ── -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="fi">
+        <div class="about-photo">
+          <img src="brand/ivan-headshot-800.jpg" width="800" height="800" loading="lazy" alt="Portrait of Ivan Resciniti, Broker Associate at Keller Williams Realty Capital in Coral Gables">
+          <div class="ov-grad"></div><div class="ov-warm"></div>
+        </div>
+      </div>
+
+      <div class="about-copy fi" style="transition-delay:.12s;">
+        <span class="label tag" data-en="About Ivan" data-es="Sobre Ivan" data-it="Chi è Ivan">About Ivan</span>
+        <h2 class="h2" data-en="A Partner You Can Trust" data-es="Un Socio de Confianza" data-it="Un Partner di Fiducia">A Partner You Can Trust</h2>
+        <p data-en="Ivan Resciniti is a Broker Associate with Keller Williams Realty — the #1 brokerage company in the world — with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area."
+           data-es="Ivan Resciniti es Broker Asociado de Keller Williams Realty — la correduría #1 a nivel mundial — con oficinas en Coral Gables, FL. Su equipo es uno de los Top Productores en el área de Miami."
+           data-it="Ivan Resciniti è Broker Associate con Keller Williams Realty — la #1 agenzia immobiliare al mondo — con sede a Coral Gables, FL. Il suo team è tra i Top Producer nell'area di Miami.">Ivan Resciniti is a Broker Associate with Keller Williams Realty — the #1 brokerage company in the world — with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area.</p>
+
+        <div class="chips">
+          <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span><span data-en="Broker Associate · KW Capital" data-es="Broker Asociado · KW Capital" data-it="Broker Associate · KW Capital">Broker Associate · KW Capital</span></span>
+          <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg></span><span data-en="Top Producer · Coral Gables" data-es="Top Producer · Coral Gables" data-it="Top Producer · Coral Gables">Top Producer · Coral Gables</span></span>
+          <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg></span><span data-en="EN · ES · IT" data-es="EN · ES · IT" data-it="EN · ES · IT">EN · ES · IT</span></span>
+        </div>
+
+        <a class="doc-card" href="https://www.youtube.com/watch?v=_jtkyWaFIEQ&amp;list=PLGkfgiLIC_WgPg10WOr64AI1hPaPuBnF7" target="_blank" rel="noopener">
+          <span class="doc-thumb"><span class="img"></span><span class="ov-grad"></span><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0B0B12" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"/></svg></span></span>
+          <span class="doc-meta">
+            <span class="label" data-en="As Seen In · Documentary" data-es="Visto En · Documental" data-it="Come Visto In · Documentario">As Seen In · Documentary</span>
+            <span class="doc-title" data-en="The Miami Real Estate Paradise" data-es="El Paraíso Inmobiliario de Miami" data-it="Il Paradiso Immobiliare di Miami">The Miami Real Estate Paradise</span>
+          </span>
+        </a>
+
+        <div class="about-ctas">
+          <a href="#contact-form" class="btn btn-gold" data-en="Work with Ivan" data-es="Trabaja con Ivan" data-it="Lavora con Ivan">Work with Ivan</a>
+          <a href="about-sunset.html" class="text-link"><span data-en="More about Ivan" data-es="Más sobre Ivan" data-it="Scopri di più su Ivan">More about Ivan</span><span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
 <!-- ════════════ ◐ DUSK ════════════ -->
 <section id="miami" class="section dusk">
   <div class="grain"></div>
@@ -923,7 +1008,7 @@
         </div>
 
         <div class="form-box">
-          <form onsubmit="handleSubmit(event)" novalidate>
+          <form id="contact-form" onsubmit="handleSubmit(event)" novalidate>
             <div class="form-stack">
               <div>
                 <label class="label" for="f-name" data-en="Full Name" data-es="Nombre Completo" data-it="Nome Completo">Full Name</label>
@@ -998,7 +1083,7 @@
         <a href="#services" data-en="Services" data-es="Servicios" data-it="Servizi">Services</a>
         <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="hl" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
         <a href="#miami" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
-        <a href="about-sunset.html" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
+        <a href="#about" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
         <a href="#contact" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</a>
       </nav>
 
