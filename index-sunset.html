@@ -294,6 +294,7 @@
     .stat-num.small { font-size: clamp(1.25rem, 2.2vw, 1.75rem); padding-top: var(--s2); }
 
     /* ── Services ── */
+    #services { border-top: 4px solid var(--ink); }
     .section-head { margin-bottom: var(--s7); }
     .section-head .tag { margin-bottom: var(--s4); }
     .svc-grid { display: grid; grid-template-columns: 1fr; border: 4px solid var(--ink); background: var(--ink); gap: 4px; box-shadow: var(--hard); }
@@ -321,8 +322,6 @@
     .ov-cool { position: absolute; inset: 0; background: linear-gradient(135deg, var(--teal), var(--cobalt)); opacity: .35; mix-blend-mode: multiply; pointer-events: none; }
     .ov-warm { position: absolute; inset: 0; background: linear-gradient(135deg, var(--hotpink), var(--orange)); opacity: .35; mix-blend-mode: multiply; pointer-events: none; }
 
-    .cta-row { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s5); margin-top: var(--s8); }
-    .cta-note { color: var(--muted); font-size: 0.9375rem; }
 
     .partners { margin-top: var(--s9); text-align: center; }
     .chips { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: center; margin-top: var(--s5); }
@@ -336,7 +335,8 @@
     .chip svg { flex-shrink: 0; }
 
     /* ── About Ivan (day) ── */
-    #about { background: var(--sand); border-top: 4px solid var(--ink); scroll-margin-top: var(--nav-h); }
+    section[id] { scroll-margin-top: var(--nav-h); }
+    #about { background: var(--sand); border-top: 4px solid var(--ink); }
     #contact-form { scroll-margin-top: calc(var(--nav-h) + var(--s5)); }
     .about-grid { display: grid; grid-template-columns: 1fr; gap: var(--s7); align-items: center; }
     @media (min-width: 900px) { .about-grid { grid-template-columns: 5fr 7fr; gap: var(--s8); } }
@@ -427,10 +427,6 @@
     .miami-img-cap .label { font-size: 0.6875rem; opacity: .85; display: block; margin-bottom: var(--s2); }
     .miami-img-cap p { font-family: 'Archivo Black', sans-serif; font-size: 1.5rem; letter-spacing: -0.03em; line-height: 1; }
 
-    .dusk-stats { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr; gap: var(--s6); margin: var(--s9) 0; text-align: center; }
-    @media (min-width: 700px) { .dusk-stats { grid-template-columns: repeat(3, 1fr); } }
-    .dusk-stats .stat-num { color: #fff; font-size: clamp(3.5rem, 7vw, 5.5rem); -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill; text-shadow: 5px 5px 0 var(--ink); }
-    .dusk-stats .tag { margin-top: var(--s4); font-size: 0.6875rem; }
 
     .palms { position: relative; z-index: 2; display: block; width: 100%; height: auto; min-height: 160px; margin-bottom: -2px; }
 
@@ -676,10 +672,10 @@
   </button>
   <nav class="menu-list" aria-label="Mobile">
     <a class="menu-row" href="#" onclick="toggleMenu()" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="menu-label" data-en="Home" data-es="Inicio" data-it="Home">Home</span></a>
+    <a class="menu-row" href="#listings" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="menu-label" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</span></a>
     <a class="menu-row" href="#services" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="menu-label" data-en="Services" data-es="Servicios" data-it="Servizi">Services</span></a>
-    <a class="menu-row" href="https://ivan-resciniti.kw.com/search/" onclick="toggleMenu()" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="menu-label" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</span></a>
-    <a class="menu-row" href="#miami" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="menu-label" data-en="Miami" data-es="Miami" data-it="Miami">Miami</span></a>
     <a class="menu-row" href="#about" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span class="menu-label" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</span></a>
+    <a class="menu-row" href="#miami" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="menu-label" data-en="Miami" data-es="Miami" data-it="Miami">Miami</span></a>
     <a class="menu-row" href="#contact" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span class="menu-label" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</span></a>
   </nav>
   <div class="lang" style="margin-top:var(--s4);">
@@ -706,10 +702,10 @@
 
   <div class="nav-links">
     <a href="#" class="nav-link" aria-current="page" data-en="Home" data-es="Inicio" data-it="Home">Home</a>
+    <a href="#listings" class="nav-link" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
     <a href="#services" class="nav-link" data-en="Services" data-es="Servicios" data-it="Servizi">Services</a>
-    <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="nav-link" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
-    <a href="#miami" class="nav-link" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
     <a href="#about" class="nav-link" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
+    <a href="#miami" class="nav-link" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
     <a href="#contact" class="nav-link" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</a>
   </div>
 
@@ -746,7 +742,7 @@
         <p class="hero-sub" data-en="Keller Williams Realty Capital · Coral Gables, Miami" data-es="Keller Williams Realty Capital · Coral Gables, Miami" data-it="Keller Williams Realty Capital · Coral Gables, Miami">Keller Williams Realty Capital · Coral Gables, Miami</p>
         <div class="hero-btns">
           <a href="#contact" class="btn btn-gold" data-en="Contact Me" data-es="Contáctame" data-it="Contattami">Contact Me</a>
-          <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="btn btn-ghost" data-en="View Listings" data-es="Ver Listados" data-it="Vedi Annunci">View Listings</a>
+          <a href="#listings" class="btn btn-ghost" data-en="View Listings" data-es="Ver Listados" data-it="Vedi Annunci">View Listings</a>
         </div>
       </div>
     </div>
@@ -771,6 +767,23 @@
         <span class="label" data-en="Multilingual Service" data-es="Servicio Multilingüe" data-it="Servizio Multilingue">Multilingual Service</span>
       </div>
     </div>
+  </div>
+</section>
+
+
+<!-- ── Featured Listings ── -->
+<section id="listings" class="section">
+  <div class="container">
+    <div class="listings-head fi">
+      <div>
+        <span class="label tag" style="margin-bottom:var(--s4);" data-en="Featured Listings" data-es="Listados Destacados" data-it="Annunci in Evidenza">Featured Listings</span>
+        <h2 class="h2" data-en="Current Properties" data-es="Propiedades Actuales" data-it="Proprietà Disponibili">Current Properties</h2>
+      </div>
+      <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="btn btn-gold" data-en="View All Listings" data-es="Ver Todos los Listados" data-it="Vedi Tutti gli Annunci">View All Listings</a>
+    </div>
+  </div>
+  <div class="carousel-viewport fi" style="transition-delay:.1s;">
+    <div class="carousel-track" id="carousel-track"></div>
   </div>
 </section>
 
@@ -822,10 +835,6 @@
       </article>
     </div>
 
-    <div class="cta-row fi" style="transition-delay:.15s;">
-      <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="btn btn-gold" data-en="Browse All Listings" data-es="Ver Todos los Listados" data-it="Sfoglia Tutti gli Annunci">Browse All Listings</a>
-      <span class="cta-note" data-en="Explore available properties on the KW platform →" data-es="Explora las propiedades disponibles en la plataforma KW →" data-it="Esplora gli immobili disponibili sulla piattaforma KW →">Explore available properties on the KW platform →</span>
-    </div>
 
     <div class="partners fi" style="transition-delay:.2s;">
       <span class="label tag" data-en="Our Partner Network" data-es="Nuestra Red de Socios" data-it="La Nostra Rete di Partner">Our Partner Network</span>
@@ -839,23 +848,6 @@
         <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span data-en="Handymen &amp; Repairs" data-es="Mantenimiento y Reparaciones" data-it="Manutenzione e Riparazioni">Handymen &amp; Repairs</span></span>
       </div>
     </div>
-  </div>
-</section>
-
-
-<!-- ── Featured Listings ── -->
-<section id="listings" class="section">
-  <div class="container">
-    <div class="listings-head fi">
-      <div>
-        <span class="label tag" style="margin-bottom:var(--s4);" data-en="Featured Listings" data-es="Listados Destacados" data-it="Annunci in Evidenza">Featured Listings</span>
-        <h2 class="h2" data-en="Current Properties" data-es="Propiedades Actuales" data-it="Proprietà Disponibili">Current Properties</h2>
-      </div>
-      <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="btn btn-gold" data-en="View All Listings" data-es="Ver Todos los Listados" data-it="Vedi Tutti gli Annunci">View All Listings</a>
-    </div>
-  </div>
-  <div class="carousel-viewport fi" style="transition-delay:.1s;">
-    <div class="carousel-track" id="carousel-track"></div>
   </div>
 </section>
 
@@ -927,20 +919,6 @@
       </div>
     </div>
 
-    <div class="dusk-stats fi">
-      <div>
-        <div class="stat-num">#1</div>
-        <span class="label tag" data-en="Global Real Estate Market" data-es="Mercado Inmobiliario Global" data-it="Mercato Immobiliare Globale">Global Real Estate Market</span>
-      </div>
-      <div>
-        <div class="stat-num">150+</div>
-        <span class="label tag" data-en="Nationalities Investing" data-es="Nacionalidades Invirtiendo" data-it="Nazionalità che Investono">Nationalities Investing</span>
-      </div>
-      <div>
-        <div class="stat-num">∞</div>
-        <span class="label tag" data-en="Opportunities Await" data-es="Oportunidades Te Esperan" data-it="Opportunità Ti Aspettano">Opportunities Await</span>
-      </div>
-    </div>
   </div>
 
   <!-- Original palm silhouettes -->
@@ -1080,10 +1058,10 @@
 
       <nav class="footer-nav" aria-label="Footer">
         <a href="#" data-en="Home" data-es="Inicio" data-it="Home">Home</a>
+        <a href="#listings" class="hl" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
         <a href="#services" data-en="Services" data-es="Servicios" data-it="Servizi">Services</a>
-        <a href="https://ivan-resciniti.kw.com/search/" target="_blank" rel="noopener" class="hl" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
-        <a href="#miami" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
         <a href="#about" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
+        <a href="#miami" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
         <a href="#contact" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</a>
       </nav>
 
@@ -1170,6 +1148,26 @@ function toggleMenu() {
   const open = m.classList.toggle('open');
   m.setAttribute('aria-hidden', open ? 'false' : 'true');
 }
+
+// ── Active nav link follows the section in view ───────────────
+const NAV_SECTIONS = ['hero', 'listings', 'services', 'about', 'miami', 'contact']
+  .map(id => document.getElementById(id)).filter(Boolean);
+const navTargets = el => document.querySelectorAll(
+  `.nav-link[href="${el.id === 'hero' ? '#' : '#' + el.id}"], .menu-row[href="${el.id === 'hero' ? '#' : '#' + el.id}"]`);
+let activeSection = null, navTick = false;
+function updateActiveNav() {
+  navTick = false;
+  const line = window.innerHeight * 0.35;
+  let current = NAV_SECTIONS[0];
+  NAV_SECTIONS.forEach(s => { if (s.getBoundingClientRect().top <= line) current = s; });
+  if (current === activeSection) return;
+  activeSection = current;
+  document.querySelectorAll('.nav-link[aria-current], .menu-row[aria-current]').forEach(a => a.removeAttribute('aria-current'));
+  navTargets(current).forEach(a => a.setAttribute('aria-current', 'page'));
+}
+window.addEventListener('scroll', () => { if (!navTick) { navTick = true; requestAnimationFrame(updateActiveNav); } }, { passive: true });
+window.addEventListener('resize', updateActiveNav);
+updateActiveNav();
 
 // ── Nav day → night crossfade (when the night half reaches the nav) ──
 const nav = document.getElementById('nav');
