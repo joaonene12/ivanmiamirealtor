@@ -378,6 +378,83 @@
       .doc-meta { padding: var(--s4); }
     }
 
+    /* ── Client reviews (day) ── */
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    #reviews { background: var(--sand); border-top: 4px solid var(--ink); }
+    #reviews[hidden], #reviews [hidden] { display: none !important; }
+    .reviews-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s5); flex-wrap: wrap; margin-bottom: var(--s7); }
+    .reviews-head .tag { margin-bottom: var(--s4); }
+    .reviews-summary { display: flex; align-items: center; gap: var(--s3); padding: var(--s3) var(--s4); background: var(--sand-2);
+      border: 3px solid var(--ink); box-shadow: var(--hard-sm); }
+    .reviews-avg { font-family: 'Archivo Black', sans-serif; font-size: 1.75rem; letter-spacing: -0.03em; line-height: 1; }
+    .reviews-count { font-weight: 600; font-size: 0.875rem; color: var(--muted); }
+    .stars { position: relative; display: inline-flex; gap: 2px; line-height: 0; }
+    .stars svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .stars .s-off path { fill: transparent; stroke: var(--ink); }
+    .stars .s-on path { fill: var(--gold); stroke: var(--ink); }
+    .stars-avg .stars-fill { position: absolute; inset: 0 auto 0 0; overflow: hidden; display: inline-flex; gap: 2px; }
+    .stars-avg svg { width: 22px; height: 22px; }
+    .reviews-grid { display: grid; grid-template-columns: 1fr; gap: var(--s5); }
+    @media (min-width: 700px) { .reviews-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1100px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+    .review-card { display: flex; flex-direction: column; gap: var(--s4); padding: var(--s5); background: var(--sand-2);
+      border: 3px solid var(--ink); box-shadow: var(--hard-sm); }
+    .review-text { flex: 1; white-space: pre-line; overflow-wrap: anywhere; }
+    .review-meta { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s2) var(--s3); padding-top: var(--s4); border-top: 2px solid rgba(11,11,18,.12); }
+    .review-name { font-family: 'Archivo Black', sans-serif; letter-spacing: -0.02em; }
+    .review-date { margin-left: auto; font-size: 0.8125rem; color: var(--muted); }
+    .review-card.skeleton { min-height: 220px; }
+    .skel { background: rgba(11,11,18,.1); border-radius: 6px; height: 14px; animation: skel 1.2s ease-in-out infinite alternate; }
+    @keyframes skel { from { opacity: .45; } to { opacity: 1; } }
+    .reviews-empty { font-size: 1.125rem; font-weight: 600; margin-bottom: var(--s5); }
+    .reviews-actions { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s4); margin-top: var(--s7); }
+    .btn-outline { background: transparent; color: var(--ink); border: 3px solid var(--ink); }
+    .btn-outline:hover { transform: translateY(-2px); }
+    .btn-outline:active { transform: translateY(1px); }
+
+    /* Review modal */
+    .review-modal { margin: auto; padding: 0; border: none; background: transparent; width: min(560px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); overflow: visible; }
+    .review-modal::backdrop { background: rgba(11,11,18,.6); }
+    .rm-panel { position: relative; max-height: calc(100dvh - 32px); overflow-y: auto; padding: var(--s6) var(--s5) var(--s5);
+      background: var(--sand); color: var(--ink); border: 4px solid var(--ink); box-shadow: var(--hard), var(--float);
+      opacity: 0; transform: translateY(16px) scale(.98); transition: transform .45s var(--spring), opacity .3s var(--out); }
+    .review-modal.in .rm-panel { opacity: 1; transform: none; }
+    .rm-panel .tag { margin-bottom: var(--s3); }
+    .rm-panel .h3 { margin-bottom: var(--s5); padding-right: var(--s7); }
+    .rm-close { position: absolute; top: var(--s4); right: var(--s4); width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;
+      background: var(--sand-2); color: var(--ink); border: 2px solid var(--ink); cursor: pointer; transition: transform .45s var(--spring); }
+    .rm-close:hover { transform: rotate(90deg); }
+    .rm-close:active { transform: scale(.9); }
+    .rm-form { display: flex; flex-direction: column; gap: var(--s5); }
+    .rm-form .label { display: block; margin-bottom: var(--s2); font-size: 0.6875rem; }
+    .rm-form .field { background: #fff; color: var(--ink); border: 2px solid var(--ink); border-radius: 8px; }
+    .rm-form .field::placeholder { color: rgba(107,100,120,.75); }
+    .rm-form .field:hover { border-color: var(--violet); }
+    .rm-form .field:focus, .rm-form .field:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-color: var(--ink); }
+    .rm-form .field option { background: #fff; color: var(--ink); }
+    .rm-hint { display: flex; justify-content: space-between; gap: var(--s3); margin-top: var(--s2); font-size: 0.8125rem; color: var(--muted); }
+    .rm-form fieldset { border: none; padding: 0; margin: 0; }
+    .star-picker { display: flex; gap: var(--s1); }
+    .star-picker label { cursor: pointer; padding: 2px; line-height: 0; transition: transform .35s var(--spring); }
+    .star-picker label:hover { transform: scale(1.12); }
+    .star-picker label:active { transform: scale(.94); }
+    .star-picker svg { width: 36px; height: 36px; }
+    .star-picker svg path { fill: transparent; stroke: var(--ink); stroke-width: 1.5; }
+    .star-picker label.on svg path { fill: var(--gold); }
+    .star-picker input:focus-visible + svg { outline: 3px solid var(--teal); outline-offset: 2px; border-radius: 4px; }
+    .rm-check { display: flex; align-items: flex-start; gap: var(--s3); cursor: pointer; font-size: 0.9375rem; line-height: 1.5; }
+    .rm-check input { width: 20px; height: 20px; margin-top: 2px; flex-shrink: 0; accent-color: var(--hotpink); cursor: pointer; }
+    .rm-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+    .rm-error { display: none; padding: var(--s3) var(--s4); border: 2px solid var(--hotpink); background: rgba(255,61,139,.1); color: #A3125C; font-weight: 600; font-size: 0.875rem; border-radius: 8px; }
+    .rm-error.show { display: block; }
+    body:has(.review-modal[open]) { overflow: hidden; }
+    @media (max-width: 540px) {
+      .review-modal { width: 100vw; max-height: 94dvh; margin: auto 0 0; }
+      .rm-panel { max-height: 94dvh; border-left: none; border-right: none; border-bottom: none; box-shadow: var(--float); padding: var(--s6) var(--s4) var(--s5); }
+      .reviews-summary { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) { .skel { animation: none; } .rm-panel { transition: none; } }
+
     /* ── Listings ── */
     #listings { background: var(--sand-2); border-top: 4px solid var(--ink); }
     .listings-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s5); flex-wrap: wrap; margin-bottom: var(--s7); }
@@ -894,6 +971,34 @@
 </section>
 
 
+<!-- ── Client Reviews ── -->
+<section id="reviews" class="section" aria-labelledby="reviews-title">
+  <div class="container">
+    <div class="reviews-head fi">
+      <div>
+        <span class="label tag" data-en="Client Reviews" data-es="Reseñas de Clientes" data-it="Recensioni dei Clienti">Client Reviews</span>
+        <h2 class="h2" id="reviews-title" data-en="What Clients Say" data-es="Lo que Dicen los Clientes" data-it="Cosa Dicono i Clienti">What Clients Say</h2>
+      </div>
+      <div class="reviews-summary" id="reviews-summary" hidden>
+        <span class="reviews-avg" id="reviews-avg"></span>
+        <span class="stars stars-avg" id="reviews-avg-stars" role="img"></span>
+        <span class="reviews-count" id="reviews-count"></span>
+      </div>
+    </div>
+    <p class="reviews-empty" id="reviews-empty" hidden data-en="Worked with Ivan? Share your experience." data-es="¿Trabajaste con Ivan? Comparte tu experiencia." data-it="Hai lavorato con Ivan? Condividi la tua esperienza.">Worked with Ivan? Share your experience.</p>
+    <div class="reviews-grid fi" id="reviews-grid" aria-busy="true">
+      <div class="review-card skeleton" aria-hidden="true"><div class="skel" style="width:40%"></div><div class="skel"></div><div class="skel"></div><div class="skel" style="width:70%"></div></div>
+      <div class="review-card skeleton" aria-hidden="true"><div class="skel" style="width:40%"></div><div class="skel"></div><div class="skel"></div><div class="skel" style="width:60%"></div></div>
+      <div class="review-card skeleton" aria-hidden="true"><div class="skel" style="width:40%"></div><div class="skel"></div><div class="skel"></div><div class="skel" style="width:75%"></div></div>
+    </div>
+    <div class="reviews-actions">
+      <button type="button" class="btn btn-outline" id="reviews-more" hidden data-en="Show more" data-es="Ver más" data-it="Mostra altre">Show more</button>
+      <button type="button" class="btn btn-gold" id="reviews-leave" data-en="Leave a review" data-es="Deja una reseña" data-it="Lascia una recensione">Leave a review</button>
+    </div>
+  </div>
+</section>
+
+
 <!-- ════════════ ◐ DUSK ════════════ -->
 <section id="miami" class="section dusk">
   <div class="grain"></div>
@@ -1081,6 +1186,52 @@
   <a href="tel:+17864820342" class="ring-btn" aria-label="Call +1 786.482.0342"><span class="ring tile-warm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="ring-label" data-en="Call" data-es="Llamar" data-it="Chiama">Call</span></a>
   <a href="https://wa.me/17864820342" target="_blank" rel="noopener" class="ring-btn" aria-label="WhatsApp"><span class="ring tile-cool"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span><span class="ring-label">WhatsApp</span></a>
 </div>
+<!-- Review modal -->
+<dialog class="review-modal" id="review-modal" aria-labelledby="rm-title">
+  <div class="rm-panel">
+    <button type="button" class="rm-close" id="rm-close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span class="sr-only" data-en="Close" data-es="Cerrar" data-it="Chiudi">Close</span></button>
+    <span class="label tag" data-en="Leave a Review" data-es="Deja una Reseña" data-it="Lascia una Recensione">Leave a Review</span>
+    <h3 class="h3" id="rm-title" data-en="Share Your Experience" data-es="Comparte tu Experiencia" data-it="Condividi la tua Esperienza">Share Your Experience</h3>
+    <form class="rm-form" id="review-form" novalidate>
+      <div>
+        <label class="label" for="rv-name" data-en="Your Name" data-es="Tu Nombre" data-it="Il tuo Nome">Your Name</label>
+        <input class="field" id="rv-name" name="name" type="text" maxlength="60" autocomplete="name" autofocus>
+        <p class="rm-hint"><span data-en="Only your first name and last initial will be shown." data-es="Solo se mostrará tu nombre y la inicial de tu apellido." data-it="Verranno mostrati solo il tuo nome e l'iniziale del cognome.">Only your first name and last initial will be shown.</span></p>
+      </div>
+      <fieldset>
+        <legend class="label" data-en="Your Rating" data-es="Tu Valoración" data-it="La tua Valutazione">Your Rating</legend>
+        <div class="star-picker" id="star-picker">
+              <label><input class="sr-only" type="radio" name="rating" value="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><span class="sr-only" data-en="1 star" data-es="1 estrella" data-it="1 stella">1 star</span></label>
+              <label><input class="sr-only" type="radio" name="rating" value="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><span class="sr-only" data-en="2 stars" data-es="2 estrellas" data-it="2 stelle">2 stars</span></label>
+              <label><input class="sr-only" type="radio" name="rating" value="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><span class="sr-only" data-en="3 stars" data-es="3 estrellas" data-it="3 stelle">3 stars</span></label>
+              <label><input class="sr-only" type="radio" name="rating" value="4"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><span class="sr-only" data-en="4 stars" data-es="4 estrellas" data-it="4 stelle">4 stars</span></label>
+              <label><input class="sr-only" type="radio" name="rating" value="5"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><span class="sr-only" data-en="5 stars" data-es="5 estrellas" data-it="5 stelle">5 stars</span></label>
+        </div>
+      </fieldset>
+      <div>
+        <label class="label" for="rv-text" data-en="Your Review" data-es="Tu Reseña" data-it="La tua Recensione">Your Review</label>
+        <textarea class="field" id="rv-text" name="review" rows="5" maxlength="1000" style="resize:vertical;"
+          data-ph-en="What was it like working with Ivan?" data-ph-es="¿Cómo fue trabajar con Ivan?" data-ph-it="Com'è stato lavorare con Ivan?"
+          placeholder="What was it like working with Ivan?"></textarea>
+        <p class="rm-hint"><span data-en="Minimum 20 characters" data-es="Mínimo 20 caracteres" data-it="Minimo 20 caratteri">Minimum 20 characters</span><span id="rv-count" aria-live="polite">0 / 1000</span></p>
+      </div>
+      <div>
+        <label class="label" for="rv-deal" data-en="Type of Deal" data-es="Tipo de Operación" data-it="Tipo di Operazione">Type of Deal</label>
+        <select class="field" id="rv-deal" name="dealType" style="cursor:pointer;">
+          <option value="" data-en="Select one" data-es="Selecciona una" data-it="Seleziona">Select one</option>
+          <option value="bought" data-en="Bought" data-es="Compra" data-it="Acquisto">Bought</option>
+          <option value="sold" data-en="Sold" data-es="Venta" data-it="Vendita">Sold</option>
+          <option value="rented" data-en="Rented" data-es="Alquiler" data-it="Affitto">Rented</option>
+          <option value="invested" data-en="Invested" data-es="Inversión" data-it="Investimento">Invested</option>
+        </select>
+      </div>
+      <label class="rm-check"><input type="checkbox" id="rv-perm" name="permission" required><span data-en="I agree that my review and first name may be shown on this website" data-es="Acepto que mi reseña y mi nombre de pila puedan mostrarse en este sitio web" data-it="Accetto che la mia recensione e il mio nome possano essere mostrati su questo sito web">I agree that my review and first name may be shown on this website</span></label>
+      <div class="rm-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="rm-error" id="rv-error" role="alert"></p>
+      <button type="submit" class="btn btn-gold" id="rv-submit" data-en="Submit Review" data-es="Enviar Reseña" data-it="Invia Recensione">Submit Review</button>
+    </form>
+  </div>
+</dialog>
 <!-- D. Toasts -->
 <div class="toasts" id="toasts" aria-live="polite"></div>
 <div class="title-card" id="title-card" aria-hidden="true"><div class="title-band"></div><p class="title-text"></p></div>
@@ -1111,6 +1262,9 @@ function watchLoop(player) {
 </script>
 
 <script>
+// Client reviews API (Google Apps Script web app URL — see apps-script/SETUP.md)
+const REVIEWS_API_URL = 'PASTE_URL_HERE';
+
 // ── Language switcher ──────────────────────────────────────────
 const LANG_IDS = ['lang-en','lang-es','lang-it','f-lang-en','f-lang-es','f-lang-it','m-lang-en','m-lang-es','m-lang-it'];
 function setLang(lang, announce) {
@@ -1126,6 +1280,7 @@ function setLang(lang, announce) {
     if (btn) btn.classList.toggle('active', id.endsWith('-' + lang));
   });
   updateWhatsApp(lang);
+  if (typeof renderReviews === 'function') renderReviews();
   if (announce) announceLang(lang);
 }
 const WA_TEXT = {
@@ -1371,6 +1526,186 @@ document.getElementById('cta-book')?.addEventListener('click', e => {
   document.getElementById('f-name').focus({ preventScroll: true });
 });
 
+
+// ── Client reviews ─────────────────────────────────────────────
+const REVIEW_T = {
+  en: { count: n => n === 1 ? '1 review' : n + ' reviews', avg: a => 'Average rating ' + a + ' out of 5', stars: n => n + ' out of 5 stars',
+        deal: { bought: 'Bought', sold: 'Sold', rented: 'Rented', invested: 'Invested' },
+        sending: 'Sending…', okTitle: 'Thank you!', okText: 'Your review has been received.', errTitle: 'Not sent',
+        err: { name: 'Please enter your name (2–60 characters).', rating: 'Please choose a star rating.', review: 'Please write between 20 and 1000 characters.',
+               deal_type: 'Please choose the type of deal.', permission: 'Please tick the box to give permission.',
+               rate_limited: 'Too many reviews right now. Please try again in an hour.', network: 'Could not connect. Please try again.',
+               other: 'Something went wrong. Please try again.' } },
+  es: { count: n => n === 1 ? '1 reseña' : n + ' reseñas', avg: a => 'Valoración media ' + a + ' de 5', stars: n => n + ' de 5 estrellas',
+        deal: { bought: 'Compra', sold: 'Venta', rented: 'Alquiler', invested: 'Inversión' },
+        sending: 'Enviando…', okTitle: '¡Gracias!', okText: 'Hemos recibido tu reseña.', errTitle: 'No enviado',
+        err: { name: 'Introduce tu nombre (2–60 caracteres).', rating: 'Elige una valoración con estrellas.', review: 'Escribe entre 20 y 1000 caracteres.',
+               deal_type: 'Elige el tipo de operación.', permission: 'Marca la casilla para dar tu permiso.',
+               rate_limited: 'Demasiadas reseñas en este momento. Inténtalo de nuevo en una hora.', network: 'No se pudo conectar. Inténtalo de nuevo.',
+               other: 'Algo salió mal. Inténtalo de nuevo.' } },
+  it: { count: n => n === 1 ? '1 recensione' : n + ' recensioni', avg: a => 'Valutazione media ' + a + ' su 5', stars: n => n + ' stelle su 5',
+        deal: { bought: 'Acquisto', sold: 'Vendita', rented: 'Affitto', invested: 'Investimento' },
+        sending: 'Invio in corso…', okTitle: 'Grazie!', okText: 'Abbiamo ricevuto la tua recensione.', errTitle: 'Non inviato',
+        err: { name: 'Inserisci il tuo nome (2–60 caratteri).', rating: 'Scegli una valutazione in stelle.', review: 'Scrivi tra 20 e 1000 caratteri.',
+               deal_type: 'Scegli il tipo di operazione.', permission: 'Spunta la casella per dare il permesso.',
+               rate_limited: 'Troppe recensioni in questo momento. Riprova tra un\'ora.', network: 'Impossibile connettersi. Riprova.',
+               other: 'Qualcosa è andato storto. Riprova.' } }
+};
+const reviewsOn = /^https:\/\/script\.google\.com\//.test(REVIEWS_API_URL);
+const reviewsSection = document.getElementById('reviews');
+const reviewModal = document.getElementById('review-modal');
+const reviewForm = document.getElementById('review-form');
+let reviewsData = null, reviewsShown = 6, reviewOpenedAt = 0;
+const curLang = () => (localStorage.getItem('ir_lang') || 'en');
+const RT = () => REVIEW_T[curLang()] || REVIEW_T.en;
+const STAR_PATH = 'M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z';
+
+function starRow(on, total) {
+  const wrap = document.createElement('span');
+  wrap.className = 'stars';
+  for (let i = 1; i <= total; i++) {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('class', i <= on ? 's-on' : 's-off');
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.setAttribute('d', STAR_PATH); path.setAttribute('stroke-width', '1.5'); path.setAttribute('stroke-linejoin', 'round');
+    svg.appendChild(path); wrap.appendChild(svg);
+  }
+  return wrap;
+}
+
+function reviewCard(r) {
+  const t = RT();
+  const card = document.createElement('article');
+  card.className = 'review-card';
+  const stars = starRow(r.rating, 5);
+  stars.setAttribute('role', 'img'); stars.setAttribute('aria-label', t.stars(r.rating));
+  const text = document.createElement('p');
+  text.className = 'review-text'; text.lang = r.lang; text.textContent = r.review;
+  const meta = document.createElement('div'); meta.className = 'review-meta';
+  const name = document.createElement('span'); name.className = 'review-name'; name.textContent = r.name;
+  meta.appendChild(name);
+  if (t.deal[r.dealType]) { const pill = document.createElement('span'); pill.className = 'loc-pill'; pill.textContent = t.deal[r.dealType]; meta.appendChild(pill); }
+  const date = document.createElement('span'); date.className = 'review-date';
+  try { date.textContent = new Intl.DateTimeFormat(curLang(), { month: 'long', year: 'numeric' }).format(new Date(r.year, r.month - 1, 1)); } catch (e) {}
+  meta.appendChild(date);
+  card.append(stars, text, meta);
+  return card;
+}
+
+function renderReviews() {
+  if (!reviewsData || !reviewsSection) return;
+  const t = RT(), list = reviewsData.reviews || [];
+  const grid = document.getElementById('reviews-grid');
+  const enough = list.length >= 3;
+  grid.removeAttribute('aria-busy');
+  grid.hidden = !enough;
+  document.getElementById('reviews-empty').hidden = enough;
+  document.getElementById('reviews-summary').hidden = !enough;
+  const more = document.getElementById('reviews-more');
+  more.hidden = !enough || reviewsShown >= list.length;
+  if (!enough) { grid.replaceChildren(); return; }
+  const avg = Number(reviewsData.average) || 0;
+  document.getElementById('reviews-avg').textContent = avg.toFixed(1);
+  document.getElementById('reviews-count').textContent = t.count(list.length);
+  const avgStars = document.getElementById('reviews-avg-stars');
+  const fill = starRow(5, 5); fill.className = 'stars-fill'; fill.style.width = Math.max(0, Math.min(100, avg / 5 * 100)) + '%';
+  avgStars.replaceChildren(...starRow(0, 5).childNodes, fill);
+  avgStars.setAttribute('aria-label', t.avg(avg.toFixed(1)));
+  grid.replaceChildren(...list.slice(0, reviewsShown).map(reviewCard));
+}
+
+async function loadReviews() {
+  if (!reviewsSection) return;
+  if (!reviewsOn) { reviewsSection.hidden = true; return; }
+  try {
+    const res = await fetch(REVIEWS_API_URL, { method: 'GET' });
+    const data = await res.json();
+    if (!data || !data.ok || !Array.isArray(data.reviews)) throw new Error('bad');
+    reviewsData = data;
+    reviewsSection.hidden = false;
+    renderReviews();
+  } catch (e) {
+    if (!reviewsData) reviewsSection.hidden = true;
+  }
+}
+
+document.getElementById('reviews-more')?.addEventListener('click', () => { reviewsShown += 6; renderReviews(); });
+
+// Modal
+const starPicker = document.getElementById('star-picker');
+function paintStars(n) { starPicker.querySelectorAll('label').forEach((l, i) => l.classList.toggle('on', i < n)); }
+const pickedRating = () => Number(reviewForm.querySelector('input[name="rating"]:checked')?.value || 0);
+starPicker.addEventListener('change', () => paintStars(pickedRating()));
+starPicker.querySelectorAll('label').forEach((l, i) => l.addEventListener('mouseenter', () => paintStars(i + 1)));
+starPicker.addEventListener('mouseleave', () => paintStars(pickedRating()));
+const rvText = document.getElementById('rv-text'), rvCount = document.getElementById('rv-count'), rvError = document.getElementById('rv-error');
+rvText.addEventListener('input', () => { rvCount.textContent = rvText.value.length + ' / 1000'; });
+reviewForm.addEventListener('input', () => rvError.classList.remove('show'));
+reviewForm.addEventListener('change', () => rvError.classList.remove('show'));
+
+function openReviewModal() {
+  if (!reviewsOn || !reviewModal || reviewModal.open) return;
+  reviewModal.showModal();
+  reviewModal.appendChild(toastBox);            // toasts must sit above the modal's top layer
+  reviewOpenedAt = Date.now();
+  requestAnimationFrame(() => reviewModal.classList.add('in'));
+}
+function closeReviewModal() { if (reviewModal.open) reviewModal.close(); }
+reviewModal.addEventListener('close', () => {
+  reviewModal.classList.remove('in');
+  document.body.appendChild(toastBox);
+  if (location.hash === '#leave-review') history.replaceState(null, '', location.pathname + location.search);
+});
+reviewModal.addEventListener('click', e => { if (e.target === reviewModal) closeReviewModal(); });   // backdrop click
+document.getElementById('rm-close').addEventListener('click', closeReviewModal);
+document.getElementById('reviews-leave')?.addEventListener('click', openReviewModal);
+function checkReviewHash() { if (location.hash === '#leave-review') openReviewModal(); }
+window.addEventListener('hashchange', checkReviewHash);
+
+function showReviewError(code) {
+  rvError.textContent = RT().err[code] || RT().err.other;
+  rvError.classList.add('show');
+}
+reviewForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  rvError.classList.remove('show');
+  const f = reviewForm;
+  const name = f.name.value.trim(), review = f.review.value.trim(), rating = pickedRating();
+  const fields = { name: f.name, rating: starPicker.querySelector('input'), review: f.review, deal_type: f.dealType, permission: f.permission };
+  const code = (name.length < 2 || name.length > 60) ? 'name' : !rating ? 'rating' : (review.length < 20 || review.length > 1000) ? 'review'
+    : !f.dealType.value ? 'deal_type' : !f.permission.checked ? 'permission' : null;
+  if (code) { showReviewError(code); fields[code].focus(); return; }
+
+  const btn = document.getElementById('rv-submit');
+  const label = btn.textContent;
+  btn.disabled = true; btn.textContent = RT().sending;
+  const wait = 4000 - (Date.now() - reviewOpenedAt);
+  if (wait > 0) await new Promise(r => setTimeout(r, wait));   // server rejects forms sent in under 4s
+  const t = RT();
+  try {
+    const res = await fetch(REVIEWS_API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ name, rating, review, dealType: f.dealType.value, lang: curLang(), permission: true,
+        website: f.website.value, elapsedMs: Date.now() - reviewOpenedAt })
+    });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.error || 'other');
+    closeReviewModal();
+    f.reset(); paintStars(0); rvCount.textContent = '0 / 1000';
+    showToast({ icon: 'send', tile: 'tile-violet', title: t.okTitle, text: t.okText });
+    reviewsShown = 6; loadReviews();
+  } catch (err) {
+    const c = err instanceof TypeError ? 'network' : err.message;
+    showToast({ icon: 'alert', tile: 'tile-warm', title: t.errTitle, text: t.err[c] || t.err.other });
+  } finally {
+    btn.disabled = false; btn.textContent = label;
+  }
+});
+
+loadReviews();
+checkReviewHash();
 
 // ── Init ───────────────────────────────────────────────────────
 const savedLang = localStorage.getItem('ir_lang') || 'en';
