@@ -1597,11 +1597,11 @@ function renderReviews() {
   if (!reviewsData || !reviewsSection) return;
   const t = RT(), list = reviewsData.reviews || [];
   const grid = document.getElementById('reviews-grid');
-  const enough = list.length >= 3;
+  const enough = list.length >= 1;                 // show cards from the first review
   grid.removeAttribute('aria-busy');
   grid.hidden = !enough;
   document.getElementById('reviews-empty').hidden = enough;
-  document.getElementById('reviews-summary').hidden = !enough;
+  document.getElementById('reviews-summary').hidden = list.length < 3;   // average badge only once it's meaningful
   const more = document.getElementById('reviews-more');
   more.hidden = !enough || reviewsShown >= list.length;
   if (!enough) { grid.replaceChildren(); return; }
