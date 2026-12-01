@@ -563,18 +563,13 @@
     #contact .h2 { color: var(--linen); max-width: 720px; margin: var(--s4) 0 var(--s8); }
     .contact-grid { display: grid; grid-template-columns: 1fr; gap: var(--s7); position: relative; z-index: 2; }
     @media (min-width: 900px) { .contact-grid { grid-template-columns: 5fr 6fr; gap: var(--s8); } }
-    .ci { display: flex; gap: var(--s4); align-items: flex-start; padding: var(--s5) 0; border-bottom: 1px solid var(--night-3); }
-    .ci:first-child { border-top: 1px solid var(--night-3); }
-    .ci-icon { width: 44px; height: 44px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; border: 1px solid var(--night-3); border-radius: 999px; background: var(--night-2); }
-    .ci .label { font-size: 0.6875rem; display: block; margin-bottom: var(--s2); }
-    .ci-val { font-size: 1.125rem; color: var(--linen); line-height: 1.5; }
     .glow-link { position: relative; text-decoration: none; display: inline-block; transition: transform .45s var(--spring); }
     .glow-link::after { content:''; position:absolute; left:0; right:0; bottom:-4px; height:2px; background: var(--neonpink); box-shadow: var(--glow-pink); opacity: 0; transition: opacity .3s var(--out); }
     .glow-link:hover { transform: translateX(2px); }
     .glow-link:hover::after { opacity: 1; }
     .glow-link:active { transform: translateX(0); }
     /* ── Business card: loading-screen poster style ── */
-    .ir-card { margin-top: var(--s6); border: 4px solid var(--ink); box-shadow: 8px 8px 0 var(--ink), 0 24px 60px -16px rgba(224,33,138,.45);
+    .ir-card { border: 4px solid var(--ink); box-shadow: 8px 8px 0 var(--ink), 0 24px 60px -16px rgba(224,33,138,.45);
       background: var(--night); container-type: inline-size; overflow: hidden; }
     .ir-card-poster { position: relative; overflow: hidden; display: grid; grid-template-columns: 38% 1fr; align-items: center; gap: var(--s5);
       padding: var(--s6) var(--s5) var(--s6) var(--s6);
@@ -757,15 +752,6 @@
     .loc-pill svg { width: 14px; height: 14px; }
     .night .loc-pill { background: var(--night-3); color: var(--neonteal); border-color: var(--night-3); }
 
-    /* G. Glass panels (night half only) */
-    .glass { background: rgba(36,17,70,.55); -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%);
-      border: 1px solid rgba(255,255,255,.08); border-radius: 12px; padding: 0 var(--s5); }
-    .glass .ci { border-color: rgba(255,255,255,.08); }
-    .glass .ci:first-child { border-top: none; }
-    .glass .ci:last-child { border-bottom: none; }
-    .ci-link { text-decoration: none; color: inherit; border-radius: 8px; }
-    .ci-link:hover .glow-link::after, .ci-link:focus-visible .glow-link::after { opacity: 1; }
-    .ci .ring { margin-top: 2px; }
 
     /* A. Highlight-bar menu (mobile menu) */
     #mobile-menu { gap: var(--s5); padding: var(--s9) var(--s5) var(--s7); }
@@ -1198,24 +1184,6 @@
 
       <div class="contact-grid fi" style="transition-delay:.1s;">
         <div class="contact-side">
-          <div class="glass">
-            <a class="ci ci-link ring-btn" href="tel:+17864820342">
-              <span class="ring tile-warm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-              <div><span class="label" data-en="Phone" data-es="Teléfono" data-it="Telefono">Phone</span><span class="ci-val glow-link">+1 786.482.0342</span></div>
-            </a>
-            <a class="ci ci-link ring-btn" href="mailto:ivan.resciniti@kw.com">
-              <span class="ring tile-cool"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
-              <div><span class="label" data-en="Email" data-es="Correo Electrónico" data-it="Email">Email</span><span class="ci-val glow-link">ivan.resciniti@kw.com</span></div>
-            </a>
-            <div class="ci">
-              <span class="ring tile-violet"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
-              <div><span class="label" data-en="Office" data-es="Oficina" data-it="Ufficio">Office</span><p class="ci-val">550 Biltmore Way, PH2<br>Coral Gables, FL 33134</p></div>
-            </div>
-            <a class="ci ci-link ring-btn" href="http://www.ivanmiamirealtor.com" target="_blank" rel="noopener">
-              <span class="ring tile-cool"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
-              <div><span class="label" data-en="Website" data-es="Sitio Web" data-it="Sito Web">Website</span><span class="ci-val glow-link">ivanmiamirealtor.com</span></div>
-            </a>
-          </div>
           <div class="ir-card">
             <div class="ir-card-poster">
               <div class="ir-card-sun" aria-hidden="true"></div>
