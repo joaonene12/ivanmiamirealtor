@@ -1482,7 +1482,9 @@ document.querySelectorAll('.fi').forEach(el => io.observe(el));
 const signoff = document.getElementById('signoff');
 const flickerObs = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) { signoff.classList.add('lit'); flickerObs.disconnect(); } });
-}, { threshold: 0.6 });
+  // Fire only once the whole line is in the top 60% of the screen, so on phones it isn't
+  // spent under the browser toolbar before the visitor actually sees it
+}, { threshold: 1, rootMargin: '0px 0px -40% 0px' });
 flickerObs.observe(signoff);
 
 // ── Contact form (EmailJS) ─────────────────────────────────────
