@@ -108,8 +108,8 @@
     }
     .nightsky {
       background:
-        radial-gradient(40% 30% at 85% 10%, rgba(255,110,199,.18) 0%, rgba(255,110,199,0) 70%),
-        radial-gradient(50% 40% at 10% 90%, rgba(0,206,209,.14) 0%, rgba(0,206,209,0) 70%),
+        radial-gradient(40% 22% at 85% 26%, rgba(255,110,199,.18) 0%, rgba(255,110,199,0) 70%),
+        radial-gradient(50% 30% at 10% 68%, rgba(0,206,209,.14) 0%, rgba(0,206,209,0) 70%),
         linear-gradient(180deg,#0D0A1F 0%,#241146 100%);
     }
 
@@ -280,7 +280,22 @@
     .hero-eyebrow { display: inline-flex; align-items: center; gap: var(--s3); color: #fff; font-size: 0.8125rem; text-shadow: 0 1px 10px rgba(11,11,18,.55), 0 0 24px rgba(11,11,18,.35); }
     .hero-eyebrow::before { content: ''; width: 40px; height: 3px; background: var(--gold); box-shadow: 2px 2px 0 var(--ink); }
     .hero-sub { color: #fff; font-size: 1.125rem; font-weight: 600; margin: var(--s5) 0 var(--s6); max-width: 520px; text-shadow: 0 1px 12px rgba(11,11,18,.35); }
-    .hero-btns { display: flex; flex-wrap: wrap; gap: var(--s4); }
+    .hero-path-label { display: block; color: #fff; font-size: 0.8125rem; margin-bottom: var(--s3); text-shadow: 0 1px 10px rgba(11,11,18,.55); }
+    .path-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); max-width: 640px; }
+    .path-chip { font-family: 'Archivo Black', sans-serif; font-size: 1.25rem; letter-spacing: -0.02em; line-height: 1;
+      padding: var(--s4) var(--s3); background: var(--gold); color: var(--ink); border: 3px solid var(--ink); box-shadow: var(--hard);
+      cursor: pointer; transition: transform .45s var(--spring), box-shadow .45s var(--spring); }
+    .path-chip:hover { transform: translate(3px,3px); box-shadow: var(--hard-sm); }
+    .path-chip:active { transform: translate(6px,6px); box-shadow: none; }
+    .path-chip:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    .hero-listings-link { display: inline-flex; align-items: center; gap: var(--s2); margin-top: var(--s5); color: #fff; text-decoration: none;
+      font-weight: 700; font-size: 0.9375rem; text-shadow: 0 1px 10px rgba(11,11,18,.55); position: relative; padding: var(--s1) 0; }
+    .hero-listings-link::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: #fff; transform: scaleX(.3); transform-origin: left; transition: transform .45s var(--spring); }
+    .hero-listings-link .arr { transition: transform .45s var(--spring); }
+    .hero-listings-link:hover::after, .hero-listings-link:focus-visible::after { transform: scaleX(1); }
+    .hero-listings-link:hover .arr { transform: translateX(4px); }
+    .hero-listings-link:active { transform: translateY(1px); }
+    @media (max-width: 700px) { .path-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); } .path-chip { font-size: 1.125rem; } }
 
     .hero-stats { position: relative; z-index: 2; border-top: 3px solid var(--gold); background: var(--ink); box-shadow: var(--float); }
     .hero-stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); }
@@ -294,7 +309,7 @@
     .stat-num.small { font-size: clamp(1.25rem, 2.2vw, 1.75rem); padding-top: var(--s2); }
 
     /* ── Services ── */
-    #services { border-top: 4px solid var(--ink); }
+    /* Sections blend into each other: no divider lines */
     .section-head { margin-bottom: var(--s7); }
     .section-head .tag { margin-bottom: var(--s4); }
     .svc-grid { display: grid; grid-template-columns: 1fr; border: 4px solid var(--ink); background: var(--ink); gap: 4px; box-shadow: var(--hard); }
@@ -336,7 +351,7 @@
 
     /* ── About Ivan (day) ── */
     section[id] { scroll-margin-top: var(--nav-h); }
-    #about { background: var(--sand); border-top: 4px solid var(--ink); }
+    #about { background: var(--sand); }
     #contact-form { scroll-margin-top: calc(var(--nav-h) + var(--s5)); }
     .about-grid { display: grid; grid-template-columns: 1fr; gap: var(--s7); align-items: center; }
     @media (min-width: 900px) { .about-grid { grid-template-columns: 5fr 7fr; gap: var(--s8); } }
@@ -380,7 +395,7 @@
 
     /* ── Client reviews (day) ── */
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-    #reviews { background: var(--sand); border-top: 4px solid var(--ink); }
+    #reviews { background: var(--sand); }
     #reviews[hidden], #reviews [hidden] { display: none !important; }
     .reviews-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s5); flex-wrap: wrap; margin-bottom: var(--s7); }
     .reviews-head .tag { margin-bottom: var(--s4); }
@@ -456,7 +471,7 @@
     @media (prefers-reduced-motion: reduce) { .skel { animation: none; } .rm-panel { transition: none; } }
 
     /* ── Listings ── */
-    #listings { background: var(--sand-2); border-top: 4px solid var(--ink); }
+    #listings { background: linear-gradient(180deg, var(--sand-2) 0%, var(--sand-2) 55%, var(--sand) 100%); }
     .listings-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s5); flex-wrap: wrap; margin-bottom: var(--s7); }
     .carousel-viewport { position: relative; overflow: hidden; }
     .carousel-viewport::before, .carousel-viewport::after { content:''; position:absolute; top:0; bottom:0; width: 120px; z-index: 3; pointer-events: none; }
@@ -538,6 +553,16 @@
     .field:focus, .field:focus-visible { outline: 2px solid var(--neonteal); outline-offset: 0; border-color: transparent; }
     .field option { background: var(--night); color: var(--linen); }
     .form-stack { display: flex; flex-direction: column; gap: var(--s5); }
+    .pick { border: none; padding: 0; margin: 0; }
+    .pick-chips { display: flex; flex-wrap: wrap; gap: var(--s2); }
+    .pick-chip { position: relative; cursor: pointer; }
+    .pick-chip span { display: inline-flex; align-items: center; min-height: 40px; padding: var(--s2) var(--s4); border-radius: 999px;
+      border: 1px solid var(--night-3); background: var(--night); color: var(--linen); font-size: 0.875rem; font-weight: 600; line-height: 1.3;
+      transition: transform .35s var(--spring); }
+    .pick-chip:hover span { transform: translateY(-2px); border-color: var(--muted-night); }
+    .pick-chip:active span { transform: scale(.97); }
+    .pick-chip input:checked + span { background: var(--neonpink); color: var(--night); border-color: var(--neonpink); box-shadow: var(--glow-pink); }
+    .pick-chip input:focus-visible + span { outline: 3px solid var(--neonteal); outline-offset: 3px; }
     #form-msg { display: none; margin-top: var(--s4); padding: var(--s3) var(--s4); border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-align: center; }
 
     /* ── Footer ── */
@@ -817,10 +842,14 @@
         <div><span class="label hero-eyebrow" data-en="Real Estate Specialist" data-es="Especialista en Bienes Raíces" data-it="Specialista Immobiliare">Real Estate Specialist</span></div>
         <h1 class="h1" style="margin-top:var(--s5);">Ivan<br>Resciniti</h1>
         <p class="hero-sub" data-en="Keller Williams Realty Capital · Coral Gables, Miami" data-es="Keller Williams Realty Capital · Coral Gables, Miami" data-it="Keller Williams Realty Capital · Coral Gables, Miami">Keller Williams Realty Capital · Coral Gables, Miami</p>
-        <div class="hero-btns">
-          <a href="#contact" class="btn btn-gold" data-en="Contact Me" data-es="Contáctame" data-it="Contattami">Contact Me</a>
-          <a href="#listings" class="btn btn-ghost" data-en="View Listings" data-es="Ver Listados" data-it="Vedi Annunci">View Listings</a>
+        <span class="label hero-path-label" id="path-label" data-en="I want to…" data-es="Quiero…" data-it="Voglio…">I want to…</span>
+        <div class="path-chips" role="group" aria-labelledby="path-label">
+          <button type="button" class="path-chip" data-path="buy" data-en="Buy" data-es="Comprar" data-it="Comprare">Buy</button>
+          <button type="button" class="path-chip" data-path="sell" data-en="Sell" data-es="Vender" data-it="Vendere">Sell</button>
+          <button type="button" class="path-chip" data-path="rent" data-en="Rent" data-es="Alquilar" data-it="Affittare">Rent</button>
+          <button type="button" class="path-chip" data-path="invest" data-en="Invest" data-es="Invertir" data-it="Investire">Invest</button>
         </div>
+        <a href="#listings" class="hero-listings-link"><span data-en="View listings" data-es="Ver listados" data-it="Vedi annunci">View listings</span><span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
@@ -1029,6 +1058,10 @@
   <!-- Original palm silhouettes -->
   <svg class="palms" viewBox="0 -90 1440 310" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <defs>
+      <linearGradient id="palm-ground" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" style="stop-color:var(--night);stop-opacity:0"/>
+        <stop offset=".7" style="stop-color:var(--night);stop-opacity:1"/>
+      </linearGradient>
       <g id="palm">
         <path d="M0 220 C 4 160, 14 100, 30 40 L 38 42 C 24 102, 16 160, 14 220 Z" fill="#0B0B12"/>
         <g transform="translate(34 40)" fill="#0B0B12">
@@ -1050,7 +1083,7 @@
     <use href="#palm" transform="translate(470 30) scale(.85)"/>
     <use href="#palm" transform="translate(960 20) translate(40 0) scale(-.9 .9)"/>
     <use href="#palm" transform="translate(1040 90) scale(.55)"/>
-    <rect x="0" y="200" width="1440" height="20" fill="#0B0B12"/>
+    <rect x="0" y="150" width="1440" height="70" fill="url(#palm-ground)"/>
   </svg>
 </section>
 
@@ -1063,8 +1096,8 @@
     <div class="grain"></div>
     <div class="container" style="position:relative;z-index:2;">
       <div class="fi">
-        <span class="label" data-en="Get in Touch" data-es="Contáctame" data-it="Contattami">Get in Touch</span>
-        <h2 class="h2" data-en="Let's Find Your Perfect Property" data-es="Encontremos Tu Propiedad Perfecta" data-it="Troviamo la Tua Proprietà Perfetta">Let's Find Your Perfect Property</h2>
+        <span class="label" data-en="Book a Meeting" data-es="Agenda una Reunión" data-it="Prenota un Incontro">Book a Meeting</span>
+        <h2 class="h2" data-en="Meet Ivan — In Person or a Quick Call" data-es="Conoce a Ivan — En Persona o con una Llamada Rápida" data-it="Incontra Ivan — Di Persona o con una Breve Chiamata">Meet Ivan — In Person or a Quick Call</h2>
       </div>
 
       <div class="contact-grid fi" style="transition-delay:.1s;">
@@ -1118,17 +1151,33 @@
                   <svg style="position:absolute;right:var(--s4);top:50%;transform:translateY(-50%);pointer-events:none;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00CED1" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
                 </div>
               </div>
+              <fieldset class="pick">
+                <legend class="label" data-en="How would you like to meet?" data-es="¿Cómo prefieres reunirte?" data-it="Come preferisci incontrare Ivan?">How would you like to meet?</legend>
+                <div class="pick-chips">
+                  <label class="pick-chip"><input class="sr-only" type="radio" name="meeting" value="office" checked><span data-en="In person · Coral Gables office" data-es="En persona · Oficina de Coral Gables" data-it="Di persona · Ufficio di Coral Gables">In person · Coral Gables office</span></label>
+                  <label class="pick-chip"><input class="sr-only" type="radio" name="meeting" value="phone"><span data-en="15-min phone call" data-es="Llamada de 15 min" data-it="Chiamata di 15 min">15-min phone call</span></label>
+                  <label class="pick-chip"><input class="sr-only" type="radio" name="meeting" value="video"><span data-en="Video call" data-es="Videollamada" data-it="Videochiamata">Video call</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="pick">
+                <legend class="label" data-en="Best time to reach you" data-es="Mejor momento para contactarte" data-it="Momento migliore per contattarti">Best time to reach you</legend>
+                <div class="pick-chips">
+                  <label class="pick-chip"><input class="sr-only" type="radio" name="besttime" value="morning"><span data-en="Morning" data-es="Mañana" data-it="Mattina">Morning</span></label>
+                  <label class="pick-chip"><input class="sr-only" type="radio" name="besttime" value="afternoon"><span data-en="Afternoon" data-es="Tarde" data-it="Pomeriggio">Afternoon</span></label>
+                  <label class="pick-chip"><input class="sr-only" type="radio" name="besttime" value="evening"><span data-en="Evening" data-es="Noche" data-it="Sera">Evening</span></label>
+                </div>
+              </fieldset>
               <div>
                 <label class="label" for="f-msg" data-en="Message" data-es="Mensaje" data-it="Messaggio">Message</label>
                 <textarea id="f-msg" class="field" name="message" rows="4" style="resize:none;"
                   data-ph-en="Tell me about what you're looking for..." data-ph-es="Cuéntame lo que estás buscando..." data-ph-it="Dimmi cosa stai cercando..."
                   placeholder="Tell me about what you're looking for..."></textarea>
               </div>
-              <button type="submit" class="btn btn-neon" style="width:100%;margin-top:var(--s2);" data-en="Send Message" data-es="Enviar Mensaje" data-it="Invia Messaggio">Send Message</button>
+              <button type="submit" class="btn btn-neon" style="width:100%;margin-top:var(--s2);" data-en="Request my meeting" data-es="Solicitar mi reunión" data-it="Richiedi il mio incontro">Request my meeting</button>
             </div>
           </form>
           <div id="form-msg" role="status"
-            data-en-ok="Message sent. Ivan will be in touch soon." data-es-ok="Mensaje enviado. Ivan te contactará pronto." data-it-ok="Messaggio inviato. Ivan ti contatterà presto."
+            data-en-ok="Thanks! Ivan will contact you within 24 hours to confirm your meeting." data-es-ok="¡Gracias! Ivan te contactará en un plazo de 24 horas para confirmar tu reunión." data-it-ok="Grazie! Ivan ti contatterà entro 24 ore per confermare il tuo incontro."
             data-en-err="Something went wrong. Please try again or email directly." data-es-err="Algo salió mal. Por favor intenta de nuevo o escribe directamente." data-it-err="Qualcosa è andato storto. Riprova o scrivi direttamente."
             data-en-contact="Please enter an email or a phone number so Ivan can reach you." data-es-contact="Introduce un correo electrónico o un número de teléfono para que Ivan pueda contactarte." data-it-contact="Inserisci un'email o un numero di telefono così Ivan può contattarti."
             data-en-emailfmt="Please enter a valid email address." data-es-emailfmt="Introduce un correo electrónico válido." data-it-emailfmt="Inserisci un indirizzo email valido."></div>
@@ -1380,7 +1429,7 @@ function handleSubmit(e) {
     reply_to:  f.email.value,
     phone:     f.phone.value || '—',
     interest:  interestLabels[f.interest.value] || f.interest.value || '—',
-    message:   f.message.value || '—',
+    message:   meetingSummary(f) + (f.message.value || '—'),
   })
   .then(() => {
     f.reset(); showFormMsg(msg, 'ok', lang);
@@ -1394,6 +1443,14 @@ function handleSubmit(e) {
     showToast({ icon: 'alert', tile: 'tile-warm', title: T[lang] || T.en, text: msg.getAttribute('data-' + lang + '-err') || msg.getAttribute('data-en-err') });
   })
   .finally(() => { btn.disabled = false; });
+}
+// Meeting choice for Ivan's email — always English so his inbox reads consistently
+const MEETING_EN = { office: 'In person (Coral Gables office)', phone: '15-min phone call', video: 'Video call' };
+const BESTTIME_EN = { morning: 'Morning', afternoon: 'Afternoon', evening: 'Evening' };
+function meetingSummary(f) {
+  const m = f.querySelector('input[name="meeting"]:checked')?.value;
+  const b = f.querySelector('input[name="besttime"]:checked')?.value;
+  return 'Meeting: ' + (MEETING_EN[m] || MEETING_EN.office) + ' · Best time: ' + (BESTTIME_EN[b] || 'Any') + '\n\n';
 }
 function showFormMsg(el, state, lang) {
   el.textContent = el.getAttribute('data-' + lang + '-' + state) || el.getAttribute('data-en-' + state);
@@ -1515,16 +1572,26 @@ if (ctaBar) {
   }, { threshold: 0 });
   watched.forEach(el => ctaObs.observe(el));
 }
-document.getElementById('cta-book')?.addEventListener('click', e => {
-  e.preventDefault();
+function scrollToForm() {
   const form = document.querySelector('#contact form');
-  const interest = document.getElementById('f-interest');
-  if (!interest.value) interest.value = 'buy';
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const top = form.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 24;
   window.scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' });
+}
+document.getElementById('cta-book')?.addEventListener('click', e => {
+  e.preventDefault();
+  const interest = document.getElementById('f-interest');
+  if (!interest.value) interest.value = 'buy';
+  scrollToForm();
   document.getElementById('f-name').focus({ preventScroll: true });
 });
+// Hero "I want to…" chips → preselect interest, remember the path, go to the form
+document.querySelectorAll('.path-chip').forEach(btn => btn.addEventListener('click', () => {
+  const path = btn.dataset.path;
+  document.getElementById('f-interest').value = path;
+  try { sessionStorage.setItem('ir_path', path); } catch (e) {}
+  scrollToForm();
+}));
 
 
 // ── Client reviews ─────────────────────────────────────────────
