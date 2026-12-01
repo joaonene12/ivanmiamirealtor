@@ -150,7 +150,7 @@
       padding: var(--s4) var(--s5); position: relative;
       transition: transform .45s var(--spring), opacity .3s var(--out);
     }
-    .btn-gold { background: var(--gold); color: var(--ink); border: 3px solid var(--ink); box-shadow: var(--hard); }
+    .btn-gold { background: var(--neonpink); color: var(--ink); border: 3px solid var(--ink); box-shadow: var(--hard); }
     .btn-gold:hover { transform: translate(3px,3px); box-shadow: var(--hard-sm); }
     .btn-gold:active { transform: translate(6px,6px); box-shadow: none; }
     .btn-ghost { background: transparent; color: #fff; border: 3px solid #fff; }
@@ -229,7 +229,7 @@
     }
     .lang-btn:hover { color: #fff; transform: translateY(-1px); }
     .lang-btn:active { transform: translateY(0); }
-    .lang-btn.active { color: var(--gold); }
+    .lang-btn.active { color: #fff; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
     #nav.is-night .lang-btn.active, .night .lang-btn.active { color: var(--neonpink); }
     .lang-sep { color: rgba(255,255,255,.25); font-size: 0.75rem; }
 
@@ -279,7 +279,7 @@
     .hero-sub { color: #fff; font-size: 1.125rem; font-weight: 600; margin: var(--s5) 0 var(--s6); max-width: 520px; text-shadow: 0 1px 12px rgba(11,11,18,.35); }
     .hero-btns { display: flex; flex-wrap: wrap; gap: var(--s4); }
 
-    .hero-stats { position: relative; z-index: 2; border-top: 3px solid var(--gold); background: var(--ink); box-shadow: var(--float); }
+    .hero-stats { position: relative; z-index: 2; border-top: 3px solid var(--neonpink); background: var(--ink); box-shadow: var(--float); }
     .hero-stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); }
     @media (min-width: 900px) { .hero-stats-grid { grid-template-columns: repeat(4, 1fr); } }
     .hero-stat { padding: var(--s5) var(--s4); color: #fff; border-right: 1px solid rgba(255,255,255,.14); }
@@ -287,7 +287,7 @@
     @media (min-width: 900px) { .hero-stat:nth-child(2n) { border-right: 1px solid rgba(255,255,255,.14); } .hero-stat:last-child { border-right: none; } }
     @media (max-width: 899px) { .hero-stat:nth-child(-n+2) { border-bottom: 1px solid rgba(255,255,255,.14); } }
     .hero-stat .label { display: block; margin-top: var(--s2); font-size: 0.6875rem; color: rgba(255,255,255,.7); }
-    .hero-stat .stat-num { color: var(--gold); }
+    .hero-stat .stat-num { color: #fff; }
     .stat-num.small { font-size: clamp(1.25rem, 2.2vw, 1.75rem); padding-top: var(--s2); }
 
     /* ── Services ── */
@@ -548,7 +548,7 @@
     .doc-play-btn { position: absolute; inset: 0; z-index: 3; width: 100%; border: 0; background: none; cursor: pointer;
       display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--s5); }
     .doc-play { width: 112px; height: 112px; display: flex; align-items: center; justify-content: center;
-      background: var(--gold); border: 4px solid var(--ink); box-shadow: var(--hard); transition: transform .45s var(--spring); }
+      background: var(--neonpink); border: 4px solid var(--ink); box-shadow: var(--hard); transition: transform .45s var(--spring); }
     .doc-play-btn:hover .doc-play, .doc-play-btn:focus-visible .doc-play { transform: translate(3px,3px); box-shadow: var(--hard-sm); }
     .doc-play-btn:active .doc-play { transform: translate(6px,6px); box-shadow: none; }
     .doc-play-btn:focus-visible { outline: 3px solid var(--teal); outline-offset: -10px; }
@@ -652,7 +652,7 @@
       transform: translate(-50%, calc(120% + var(--s5))); transition: transform .55s var(--spring);
     }
     .cta-bar.show { transform: translate(-50%, 0); }
-    .cta-bar .btn-gold { border-radius: 999px; border-color: var(--gold); box-shadow: none; padding: var(--s3) var(--s5); white-space: nowrap; }
+    .cta-bar .btn-gold { border-radius: 999px; border-color: var(--neonpink); box-shadow: none; padding: var(--s3) var(--s5); white-space: nowrap; }
     .cta-bar .btn-gold:hover { transform: translateY(-2px); box-shadow: none; }
     .cta-bar .btn-gold:active { transform: scale(.97); }
     .cta-bar .ring { width: 44px; height: 44px; }
@@ -699,9 +699,17 @@
       .title-band { height: 160px; margin-top: -80px; }
     }
 
-    /* Header bars: sunset cobalt → violet instead of ink */
-    #nav::before { background: linear-gradient(90deg, var(--cobalt) 0%, var(--violet) 100%); }
-    .hero-stats { background: linear-gradient(90deg, var(--cobalt) 0%, var(--violet) 100%); }
+    /* Header bars: dark purple → violet → the site's neon pink (same pink as buttons / name) */
+    #nav::before { background: linear-gradient(90deg, var(--night-3) 0%, var(--violet) 45%, var(--neonpink) 100%); }
+    /* Keep EN/ES/IT readable where the banner turns pink: brighter text + hard ink shadow (site style) */
+    #nav:not(.is-night) .lang-btn { text-shadow: 1px 1px 0 var(--ink); }
+    #nav:not(.is-night) .lang-btn:not(.active) { color: rgba(255,255,255,.9); }
+    #nav:not(.is-night) .lang-btn:not(.active):hover { color: #fff; }
+    #nav:not(.is-night) .lang-sep { color: rgba(255,255,255,.6); }
+    .hero-stats { background: linear-gradient(90deg, var(--night-3) 0%, var(--violet) 45%, var(--neonpink) 100%); }
+    /* "About Ivan" title in neon pink, same treatment as Ivan's name on the home page */
+    #page-header .h1 { color: var(--neonpink); text-shadow: 6px 6px 0 var(--ink), 0 0 16px rgba(255,110,199,.3), 0 0 36px rgba(224,33,138,.2); }
+    @media (max-width: 540px) { #page-header .h1 { text-shadow: 4px 4px 0 var(--ink), 0 0 12px rgba(255,110,199,.3), 0 0 28px rgba(224,33,138,.2); } }
     /* KW logo always sits on a solid night chip, never on the gradient (brand §0) */
     .nav-kw { border-left: none; padding: 6px 10px; background: var(--night); border-radius: 6px; }
     @media (max-width: 540px) { .nav-kw { padding: 4px 8px; } }
@@ -800,12 +808,12 @@
       <div class="bio fi" style="transition-delay:.12s;">
         <span class="label tag" data-en="About Ivan" data-es="Sobre Ivan" data-it="Chi è Ivan">About Ivan</span>
         <h2 class="h2" data-en="A Partner You Can Trust" data-es="Un Socio de Confianza" data-it="Un Partner di Fiducia">A Partner You Can Trust</h2>
-        <p data-en="Ivan Resciniti is a Broker Associate with Keller Williams Realty — the #1 brokerage company in the world — with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area."
-           data-es="Ivan Resciniti es Broker Asociado de Keller Williams Realty — la correduría #1 a nivel mundial — con oficinas en Coral Gables, FL. Su equipo es uno de los Top Productores en el área de Miami."
-           data-it="Ivan Resciniti è Broker Associate con Keller Williams Realty — la #1 agenzia immobiliare al mondo — con sede a Coral Gables, FL. Il suo team è tra i Top Producer nell'area di Miami.">Ivan Resciniti is a Broker Associate with Keller Williams Realty — the #1 brokerage company in the world — with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area.</p>
-        <p data-en="He brings personal relationships, unwavering professionalism, and full confidentiality to every negotiation — handling residential, commercial, and rental investments with care and precision across the Miami market."
+        <p data-en="Ivan Resciniti is a Broker Associate with Keller Williams Realty, the #1 brokerage company in the world, with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area."
+           data-es="Ivan Resciniti es Broker Asociado de Keller Williams Realty, la correduría #1 a nivel mundial, con oficinas en Coral Gables, FL. Su equipo es uno de los Top Productores en el área de Miami."
+           data-it="Ivan Resciniti è Broker Associate con Keller Williams Realty, la #1 agenzia immobiliare al mondo, con sede a Coral Gables, FL. Il suo team è tra i Top Producer nell'area di Miami.">Ivan Resciniti is a Broker Associate with Keller Williams Realty, the #1 brokerage company in the world, with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area.</p>
+        <p data-en="He brings personal relationships, unwavering professionalism, and full confidentiality to every negotiation, handling residential, commercial, and rental investments with care and precision across the Miami market."
            data-es="Aporta relaciones personales, profesionalismo inquebrantable y plena confidencialidad a cada negociación, gestionando inversiones residenciales, comerciales y en alquileres con cuidado y precisión en todo el mercado de Miami."
-           data-it="Porta relazioni personali, professionalità assoluta e piena riservatezza in ogni trattativa, gestendo investimenti residenziali, commerciali e in affitto con cura e precisione in tutto il mercato di Miami.">He brings personal relationships, unwavering professionalism, and full confidentiality to every negotiation — handling residential, commercial, and rental investments with care and precision across the Miami market.</p>
+           data-it="Porta relazioni personali, professionalità assoluta e piena riservatezza in ogni trattativa, gestendo investimenti residenziali, commerciali e in affitto con cura e precisione in tutto il mercato di Miami.">He brings personal relationships, unwavering professionalism, and full confidentiality to every negotiation, handling residential, commercial, and rental investments with care and precision across the Miami market.</p>
         <div class="chips">
           <span class="chip" data-en="Top Producer · Coral Gables" data-es="Top Producer · Coral Gables" data-it="Top Producer · Coral Gables">Top Producer · Coral Gables</span>
           <span class="chip" data-en="KW Capital · #1 Worldwide" data-es="KW Capital · #1 Mundial" data-it="KW Capital · #1 nel Mondo">KW Capital · #1 Worldwide</span>
@@ -834,7 +842,7 @@
       <article class="pillar">
         <div class="pillar-num tile-cool">02</div>
         <h3 class="h3" data-en="Knowledge &amp; Professionalism" data-es="Conocimiento y Profesionalismo" data-it="Conoscenza e Professionalità">Knowledge &amp; Professionalism</h3>
-        <p data-en="Always available, professional, cordial, and confidential — his team guides clients through every stage of the negotiation with genuine expertise." data-es="Siempre disponible, profesional, cordial y confidencial — su equipo guía a los clientes en cada etapa de la negociación." data-it="Sempre disponibile, professionale, cordiale e riservato — il suo team guida i clienti in ogni fase della trattativa.">Always available, professional, cordial, and confidential — his team guides clients through every stage of the negotiation with genuine expertise.</p>
+        <p data-en="Always available, professional, cordial, and confidential. His team guides clients through every stage of the negotiation with genuine expertise." data-es="Siempre disponible, profesional, cordial y confidencial. Su equipo guía a los clientes en cada etapa de la negociación." data-it="Sempre disponibile, professionale, cordiale e riservato. Il suo team guida i clienti in ogni fase della trattativa.">Always available, professional, cordial, and confidential. His team guides clients through every stage of the negotiation with genuine expertise.</p>
       </article>
       <article class="pillar">
         <div class="pillar-num tile-violet">03</div>
@@ -849,7 +857,7 @@
       <article class="pillar">
         <div class="pillar-num tile-warm">05</div>
         <h3 class="h3" data-en="Full Industry Network" data-es="Red Completa del Sector" data-it="Rete Completa del Settore">Full Industry Network</h3>
-        <p data-en="Direct access to lenders, title companies, inspectors, contractors, architects, property managers, and more — everything under one roof." data-es="Acceso directo a prestamistas, compañías de títulos, inspectores, contratistas, arquitectos, administradores de propiedades y más." data-it="Accesso diretto a istituti di credito, compagnie di titoli, ispettori, appaltatori, architetti, gestori immobiliari e altro ancora.">Direct access to lenders, title companies, inspectors, contractors, architects, property managers, and more — everything under one roof.</p>
+        <p data-en="Direct access to lenders, title companies, inspectors, contractors, architects, property managers, and more, all under one roof." data-es="Acceso directo a prestamistas, compañías de títulos, inspectores, contratistas, arquitectos, administradores de propiedades y más." data-it="Accesso diretto a istituti di credito, compagnie di titoli, ispettori, appaltatori, architetti, gestori immobiliari e altro ancora.">Direct access to lenders, title companies, inspectors, contractors, architects, property managers, and more, all under one roof.</p>
       </article>
     </div>
   </div>
@@ -863,9 +871,9 @@
     <div class="doc-head fi">
       <span class="label tag" data-en="As Seen In" data-es="Visto En" data-it="Come Visto In">As Seen In</span>
       <h2 class="h2" data-en="The Miami Real Estate Paradise" data-es="El Paraíso Inmobiliario de Miami" data-it="Il Paradiso Immobiliare di Miami">The Miami Real Estate Paradise</h2>
-      <p data-en="Ivan Resciniti is featured in this documentary exploring Miami's extraordinary real estate market — a city that has become the world's premier destination for luxury property investment."
+      <p data-en="Ivan Resciniti is featured in this documentary exploring Miami's extraordinary real estate market, a city that has become the world's premier destination for luxury property investment."
          data-es="Ivan Resciniti aparece en este documental que explora el extraordinario mercado inmobiliario de Miami, una ciudad convertida en el principal destino mundial para la inversión en propiedades de lujo."
-         data-it="Ivan Resciniti è protagonista di questo documentario che esplora lo straordinario mercato immobiliare di Miami — città diventata la destinazione principale al mondo per gli investimenti in immobili di lusso.">Ivan Resciniti is featured in this documentary exploring Miami's extraordinary real estate market — a city that has become the world's premier destination for luxury property investment.</p>
+         data-it="Ivan Resciniti è protagonista di questo documentario che esplora lo straordinario mercato immobiliare di Miami, città diventata la destinazione principale al mondo per gli investimenti in immobili di lusso.">Ivan Resciniti is featured in this documentary exploring Miami's extraordinary real estate market, a city that has become the world's premier destination for luxury property investment.</p>
     </div>
 
     <div class="doc-window fi" style="transition-delay:.1s;">

@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" href="brand/logotransparent.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Abril+Fatface&family=Archivo+Black&family=Montserrat:wght@700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Mr+Dafoe&family=Abril+Fatface&family=Archivo+Black&family=Montserrat:wght@700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
   tailwind.config = {
@@ -51,7 +51,7 @@
       --cobalt:#1B2A8F; --violet:#5B2BB5; --magenta:#C2188F; --hotpink:#FF3D8B;
       --orange:#FF7A3D; --gold:#FFB547; --teal:#19C3C3; --sand:#FFF3E6; --sand-2:#FFE6CF;
       --ink:#0B0B12; --muted:#6B6478; --neonpink:#FF6EC7; --neonmag:#E0218A; --neonteal:#00CED1;
-      --night:#0D0A1F; --night-2:#241146; --night-3:#3B1E6B; --linen:#F7F3EE; --muted-night:#A99FC4;
+      --night:#0D0A1F; --night-2:#241146; --night-3:#3B1E6B; --linen:#F7F3EE; --muted-night:#A99FC4; --peach:#FFC8A8;
 
       --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px; --s9:96px; --s10:128px;
 
@@ -152,7 +152,7 @@
       padding: var(--s4) var(--s5); position: relative;
       transition: transform .45s var(--spring), opacity .3s var(--out);
     }
-    .btn-gold { background: var(--gold); color: var(--ink); border: 3px solid var(--ink); box-shadow: var(--hard); }
+    .btn-gold { background: var(--neonpink); color: var(--ink); border: 3px solid var(--ink); box-shadow: var(--hard); }
     .btn-gold:hover { transform: translate(3px,3px); box-shadow: var(--hard-sm); }
     .btn-gold:active { transform: translate(6px,6px); box-shadow: none; }
     .btn-ghost { background: transparent; color: #fff; border: 3px solid #fff; }
@@ -232,7 +232,7 @@
     }
     .lang-btn:hover { color: #fff; transform: translateY(-1px); }
     .lang-btn:active { transform: translateY(0); }
-    .lang-btn.active { color: var(--gold); }
+    .lang-btn.active { color: #fff; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
     #nav.is-night .lang-btn.active, .night .lang-btn.active { color: var(--neonpink); }
     .lang-sep { color: rgba(255,255,255,.25); font-size: 0.75rem; }
 
@@ -271,9 +271,25 @@
       transform: translate(-50%, -50%) scale(1.38); border: 0; pointer-events: none;
     }
     .hero-mark {
-      position: absolute; z-index: 0; right: -2vw; bottom: var(--s6);
+      position: absolute; z-index: 0; right: var(--s5); bottom: var(--s6);
       font-family: 'Abril Fatface', serif; font-size: min(40vw, 27.5rem); line-height: .8; letter-spacing: -0.03em;
       color: rgba(255,255,255,.2); user-select: none; pointer-events: none;
+    }
+    /* Neon "Miami" script written across the IR monogram */
+    .hero-mark-script {
+      position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-8deg);
+      font-family: 'Mr Dafoe', cursive; font-size: .3em; line-height: 1; letter-spacing: 0; white-space: nowrap;
+      color: var(--neonpink);
+      /* Black outline + hard drop shadow (matches the business card script), then the neon glow */
+      -webkit-text-stroke: .04em var(--ink); paint-order: stroke fill;
+      text-shadow: .05em .05em 0 var(--ink), 0 0 18px rgba(255,110,199,.6), 0 0 42px rgba(224,33,138,.45);
+      text-align: center;
+    }
+    /* Two stacked lines: "Miami" on top, "Vice City" below */
+    .hero-mark-script > span { display: block; line-height: .95; }
+    #hero .h1 {
+      color: var(--neonpink);
+      text-shadow: 6px 6px 0 var(--ink), 0 0 16px rgba(255,110,199,.3), 0 0 36px rgba(224,33,138,.2);
     }
     .hero-inner { position: relative; z-index: 2; flex: 1; display: flex; align-items: center; }
     .hero-content { position: relative; z-index: 1; padding: var(--s8) 0 var(--s7); max-width: 900px; }
@@ -283,7 +299,7 @@
     .hero-path-label { display: block; color: #fff; font-size: 0.8125rem; margin-bottom: var(--s3); text-shadow: 0 1px 10px rgba(11,11,18,.55); }
     .path-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); max-width: 640px; }
     .path-chip { font-family: 'Archivo Black', sans-serif; font-size: 1.25rem; letter-spacing: -0.02em; line-height: 1;
-      padding: var(--s4) var(--s3); background: var(--gold); color: var(--ink); border: 3px solid var(--ink); box-shadow: var(--hard);
+      padding: var(--s4) var(--s3); background: var(--neonpink); color: var(--ink); border: 3px solid var(--ink); box-shadow: var(--hard);
       cursor: pointer; transition: transform .45s var(--spring), box-shadow .45s var(--spring); }
     .path-chip:hover { transform: translate(3px,3px); box-shadow: var(--hard-sm); }
     .path-chip:active { transform: translate(6px,6px); box-shadow: none; }
@@ -297,15 +313,15 @@
     .hero-listings-link:active { transform: translateY(1px); }
     @media (max-width: 700px) { .path-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); } .path-chip { font-size: 1.125rem; } }
 
-    .hero-stats { position: relative; z-index: 2; border-top: 3px solid var(--gold); background: var(--ink); box-shadow: var(--float); }
+    .hero-stats { position: relative; z-index: 2; border-top: 3px solid var(--neonpink); background: var(--ink); box-shadow: var(--float); }
     .hero-stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); }
     @media (min-width: 900px) { .hero-stats-grid { grid-template-columns: repeat(4, 1fr); } }
     .hero-stat { padding: var(--s5) var(--s4); color: #fff; border-right: 1px solid rgba(255,255,255,.14); }
     .hero-stat:nth-child(2n) { border-right: none; }
     @media (min-width: 900px) { .hero-stat:nth-child(2n) { border-right: 1px solid rgba(255,255,255,.14); } .hero-stat:last-child { border-right: none; } }
     @media (max-width: 899px) { .hero-stat:nth-child(-n+2) { border-bottom: 1px solid rgba(255,255,255,.14); } }
-    .hero-stat .label { display: block; margin-top: var(--s2); font-size: 0.6875rem; color: rgba(255,255,255,.7); }
-    .hero-stat .stat-num { color: var(--gold); }
+    .hero-stat .label { display: block; margin-top: var(--s2); font-size: 0.6875rem; color: rgba(255,255,255,.92); }
+    .hero-stat .stat-num { color: #fff; }
     .stat-num.small { font-size: clamp(1.25rem, 2.2vw, 1.75rem); padding-top: var(--s2); }
 
     /* ── Services ── */
@@ -338,7 +354,6 @@
     .ov-warm { position: absolute; inset: 0; background: linear-gradient(135deg, var(--hotpink), var(--orange)); opacity: .35; mix-blend-mode: multiply; pointer-events: none; }
 
 
-    .partners { margin-top: var(--s9); text-align: center; }
     .chips { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: center; margin-top: var(--s5); }
     .chip {
       display: inline-flex; align-items: center; gap: var(--s2);
@@ -353,30 +368,56 @@
     section[id] { scroll-margin-top: var(--nav-h); }
     #about { background: var(--sand); }
     #contact-form { scroll-margin-top: calc(var(--nav-h) + var(--s5)); }
-    .about-grid { display: grid; grid-template-columns: 1fr; gap: var(--s7); align-items: center; }
-    @media (min-width: 900px) { .about-grid { grid-template-columns: 5fr 7fr; gap: var(--s8); } }
-    .about-photo { position: relative; aspect-ratio: 1 / 1; max-width: 520px; margin: 0 auto; width: 100%;
-      border: 4px solid var(--ink); box-shadow: var(--hard); overflow: hidden; background: var(--sand-2); }
-    .about-photo img { width: 100%; height: 100%; object-fit: cover; }
-    .about-photo .ov-grad { background: linear-gradient(to top, rgba(0,0,0,.35), rgba(0,0,0,0) 45%); }
-    .about-photo .ov-warm { opacity: .18; }
+    /* Magazine layout: full-bleed photo on the gradient, copy card beside it */
+    #about { padding-bottom: 0; overflow: hidden; }
+    .mag { display: grid; grid-template-columns: 1fr; gap: var(--s6); align-items: center; }
+    .mag-photo { position: relative; aspect-ratio: 1 / 1; max-height: 560px; overflow: hidden;
+      border-top: 4px solid var(--ink); border-bottom: 4px solid var(--ink);
+      background: var(--peach); }
+    /* Same treatment as the business card photo: peach backdrop, white studio background blended away */
+    .mag-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; mix-blend-mode: darken; }
+    .doc-pill { position: absolute; left: var(--s4); bottom: var(--s4); z-index: 2; display: inline-flex; align-items: center; gap: var(--s3);
+      background: var(--ink); color: #fff; text-decoration: none; border-radius: 999px; padding: var(--s2) 18px var(--s2) var(--s2);
+      font-weight: 700; font-size: 0.875rem; box-shadow: 4px 4px 0 var(--neonpink); transition: transform .45s var(--spring); }
+    .doc-pill:hover { transform: translate(-2px,-2px); }
+    .doc-pill:active { transform: translate(2px,2px); }
+    .doc-pill:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+    .doc-pill .pp { width: 32px; height: 32px; border-radius: 50%; background: var(--neonpink); display: grid; place-items: center; flex: none; }
+    .about-copy { margin: 0 var(--s4); background: var(--sand-2); border: 3px solid var(--ink); box-shadow: var(--hard); padding: var(--s6) var(--s5); }
     .about-copy .tag { margin-bottom: var(--s4); }
-    .about-copy .h2 { margin-bottom: var(--s5); }
-    .about-copy > p { max-width: 620px; }
+    .about-copy .h2 { margin-bottom: var(--s4); }
     .about-copy .chips { justify-content: flex-start; margin-top: var(--s5); }
-    .doc-card { display: flex; align-items: stretch; margin-top: var(--s6); max-width: 560px; text-decoration: none;
-      background: var(--sand-2); border: 3px solid var(--ink); box-shadow: var(--hard-sm); transition: transform .45s var(--spring); }
-    .doc-card:hover { transform: translate(-2px,-2px); }
-    .doc-card:active { transform: translate(2px,2px); }
-    .doc-card:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
-    .doc-thumb { position: relative; flex: 0 0 42%; aspect-ratio: 16 / 9; overflow: hidden; border-right: 3px solid var(--ink); background: var(--night); }
-    .doc-thumb .img { position: absolute; inset: -2% -2% -40% -2%; background: url('brand/documentary-thumb.jpg') center top / cover; transition: transform .6s var(--out); }
-    .doc-card:hover .doc-thumb .img { transform: scale(1.06); }
-    .doc-thumb .play { position: absolute; left: 50%; top: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; z-index: 2;
-      display: flex; align-items: center; justify-content: center; background: var(--gold); border: 2px solid var(--ink); }
-    .doc-meta { padding: var(--s3) var(--s4); display: flex; flex-direction: column; justify-content: center; gap: var(--s2); min-width: 0; }
-    .doc-meta .label { font-size: 0.6875rem; color: var(--muted); }
-    .doc-title { font-family: 'Archivo Black', sans-serif; font-size: 1.0625rem; letter-spacing: -0.03em; line-height: 1.15; }
+    .about-copy .chip { background: var(--sand); }
+    @media (min-width: 900px) {
+      .mag { grid-template-columns: 1fr 1fr; gap: var(--s8); }
+      .mag-photo { aspect-ratio: auto; height: 620px; max-height: none; border-right: 4px solid var(--ink); box-shadow: 8px 8px 0 var(--ink); }
+      .doc-pill { left: var(--s8); bottom: var(--s6); }
+      .about-copy { margin: 0 var(--s7) 0 0; padding: var(--s7); }
+      .about-copy > * { max-width: 640px; }
+    }
+
+    /* Partner network: gradient strip that matches the stats bar, slow marquee */
+    .partner-strip { margin-top: var(--s8); border-top: 3px solid var(--neonpink);
+      background: linear-gradient(90deg, var(--night-3) 0%, var(--violet) 45%, var(--neonpink) 100%);
+      display: flex; align-items: center; gap: var(--s5); padding: var(--s5) 0 var(--s5) var(--s5); }
+    @media (min-width: 900px) { .partner-strip { padding-left: var(--s8); } }
+    .partner-strip > .tag { flex: none; }
+    .ps-viewport { flex: 1; min-width: 0; overflow: hidden;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+    .ps-track { display: flex; width: max-content; animation: ps-move 40s linear infinite; }
+    .ps-viewport:hover .ps-track { animation-play-state: paused; }
+    .ps-group { display: flex; gap: var(--s6); padding-right: var(--s6); }
+    @keyframes ps-move { to { transform: translateX(-50%); } }
+    .ps-group .chip { background: transparent; border: none; padding: 0; color: #fff; font-size: 0.9375rem; white-space: nowrap; text-shadow: 1px 1px 0 rgba(11,11,18,.6); }
+    .ps-group .chip:hover { transform: none; }
+    .ps-group .chip-tile { box-shadow: 2px 2px 0 var(--ink); }
+    @media (max-width: 899px) { .partner-strip { flex-direction: column; align-items: flex-start; } .ps-viewport { width: 100%; } }
+    @media (prefers-reduced-motion: reduce) {
+      .ps-viewport { -webkit-mask-image: none; mask-image: none; padding-right: var(--s5); }
+      .ps-track { animation: none; width: auto; }
+      .ps-group { flex-wrap: wrap; gap: var(--s3) var(--s5); padding-right: 0; }
+      .ps-group[aria-hidden="true"] { display: none; }
+    }
     .about-ctas { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s5) var(--s6); margin-top: var(--s7); }
     .text-link { position: relative; display: inline-flex; align-items: center; gap: var(--s2); text-decoration: none;
       font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.9375rem; color: var(--ink); padding: var(--s1) 0; }
@@ -387,11 +428,6 @@
     .text-link:hover .arr { transform: translateX(4px); }
     .text-link:active { transform: translateY(1px); }
     .text-link:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; border-radius: 2px; }
-    @media (max-width: 540px) {
-      .doc-card { flex-direction: column; }
-      .doc-thumb { flex: none; border-right: none; border-bottom: 3px solid var(--ink); }
-      .doc-meta { padding: var(--s4); }
-    }
 
     /* ── Client reviews (day) ── */
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -537,8 +573,58 @@
     .glow-link:hover { transform: translateX(2px); }
     .glow-link:hover::after { opacity: 1; }
     .glow-link:active { transform: translateX(0); }
-    .kw-sig { margin-top: var(--s6); background: var(--night); padding: var(--s4); border: 1px solid var(--night-3); }
-    .kw-sig img { width: 100%; }
+    /* ── Business card: loading-screen poster style ── */
+    .ir-card { margin-top: var(--s6); border: 4px solid var(--ink); box-shadow: 8px 8px 0 var(--ink), 0 24px 60px -16px rgba(224,33,138,.45);
+      background: var(--night); container-type: inline-size; overflow: hidden; }
+    .ir-card-poster { position: relative; overflow: hidden; display: grid; grid-template-columns: 38% 1fr; align-items: center; gap: var(--s5);
+      padding: var(--s6) var(--s5) var(--s6) var(--s6);
+      background: linear-gradient(180deg, var(--cobalt) 0%, var(--violet) 30%, var(--magenta) 62%, var(--hotpink) 82%, var(--orange) 100%); }
+    /* Retro striped sun sitting behind the name */
+    .ir-card-sun { position: absolute; right: -14%; bottom: -38%; width: 72%; aspect-ratio: 1; border-radius: 50%; pointer-events: none;
+      background: linear-gradient(180deg, var(--gold) 0%, var(--orange) 55%, var(--hotpink) 100%);
+      -webkit-mask: repeating-linear-gradient(180deg, #000 0 14px, transparent 14px 20px); mask: repeating-linear-gradient(180deg, #000 0 14px, transparent 14px 20px);
+      opacity: .55; }
+    .ir-card-photo { position: relative; z-index: 1; aspect-ratio: 4 / 5; border: 4px solid var(--ink); box-shadow: 6px 6px 0 var(--ink);
+      background: var(--peach); overflow: hidden; }
+    .ir-card-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; mix-blend-mode: darken; transform: scale(1.12); transform-origin: 50% 20%; }
+    .ir-card-id { position: relative; z-index: 1; min-width: 0; }
+    .ir-card-name { font-family: 'Archivo Black', sans-serif; font-size: clamp(1.75rem, 10.5cqi, 3.25rem); line-height: .92; letter-spacing: -0.03em;
+      color: #fff; -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill; text-shadow: 5px 5px 0 var(--ink); }
+    .ir-card-name span { display: block; }
+    .ir-card-script { display: block; margin: var(--s3) 0 var(--s4) var(--s2); font-family: 'Mr Dafoe', 'Yellowtail', cursive; font-size: clamp(2rem, 11cqi, 3.25rem); line-height: 1;
+      color: var(--neonpink); transform: rotate(-6deg); transform-origin: left center;
+      -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; text-shadow: 4px 4px 0 var(--ink), 0 0 18px rgba(255,110,199,.55); }
+    /* Desktop: left column stretches to the form's height; the card's poster grows so both boxes end on the same line */
+    @media (min-width: 900px) {
+      .contact-side { display: flex; flex-direction: column; }
+      /* margin-bottom = the 8px hard shadow, so the card's visible bottom (shadow edge) meets the form's bottom */
+      .contact-side .ir-card { flex: 1; display: flex; flex-direction: column; margin-bottom: 8px; }
+      .contact-side .ir-card-poster { flex: 1; }
+    }
+    .ir-card-tag { display: inline-block; background: var(--ink); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700;
+      font-size: 0.6875rem; letter-spacing: .2em; text-transform: uppercase; padding: var(--s2) var(--s3); }
+    .ir-card-info { border-top: 4px solid var(--ink); background: var(--night); padding: var(--s5) var(--s6);
+      display: grid; grid-template-columns: 1fr auto; gap: var(--s4) var(--s5); align-items: center; }
+    .ir-card-lines { display: flex; flex-direction: column; gap: var(--s2); min-width: 0; font-size: 0.9375rem; color: var(--linen); }
+    .ir-card-lines a { color: var(--linen); text-decoration: none; display: inline-flex; align-items: center; gap: var(--s3); width: fit-content; max-width: 100%;
+      position: relative; transition: transform .45s var(--spring); }
+    .ir-card-lines a::after { content:''; position:absolute; left:28px; right:0; bottom:-3px; height:2px; background: var(--neonpink); box-shadow: var(--glow-pink); opacity: 0; transition: opacity .3s var(--out); }
+    .ir-card-lines a:hover { transform: translateX(2px); }
+    .ir-card-lines a:hover::after { opacity: 1; }
+    .ir-card-lines a:active { transform: translateX(0); }
+    .ir-card-lines a:focus-visible { outline: 3px solid var(--neonteal); outline-offset: 4px; }
+    .ir-card-lines svg { flex: none; color: var(--neonteal); }
+    .ir-card-lines .addr { display: flex; gap: var(--s3); color: var(--muted-night); }
+    .ir-card-lines span { overflow-wrap: anywhere; }
+    .ir-card-kw { background: var(--night); padding: var(--s2); }
+    .ir-card-kw img { display: block; width: 120px; height: auto; }
+    .ir-card-legal { grid-column: 1 / -1; border-top: 1px solid var(--night-3); padding-top: var(--s3); font-size: 0.6875rem; letter-spacing: .08em; color: var(--muted-night); }
+    @container (max-width: 400px) {
+      .ir-card-poster { padding: var(--s5) var(--s4) var(--s5) var(--s5); gap: var(--s4); }
+      .ir-card-info { grid-template-columns: 1fr; padding: var(--s5); }
+      .ir-card-tag { letter-spacing: .14em; font-size: 0.625rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { .ir-card-lines a, .ir-card-lines a::after { transition: none; } }
 
     .form-box { background: var(--night-2); border: 1px solid var(--night-3); box-shadow: var(--float); border-radius: 12px; padding: var(--s6) var(--s5); }
     @media (min-width: 900px) { .form-box { padding: var(--s7); } }
@@ -607,6 +693,9 @@
     @media (max-width: 540px) {
       .hero-video-wrap iframe { width: 177.78vh; height: 100vh; min-height: 0; min-width: 0; transform: translate(-50%, -50%) scale(1.5); }
       .h1 { -webkit-text-stroke-width: 2px; text-shadow: 4px 4px 0 var(--ink); }
+      #hero .h1 { text-shadow: 4px 4px 0 var(--ink), 0 0 12px rgba(255,110,199,.3), 0 0 28px rgba(224,33,138,.2); }
+      /* IR monogram sits lower and a bit smaller so it clears the Invest button and stays above the stats bar */
+      .hero-mark { font-size: 32vw; bottom: var(--s2); }
       .wordmark { display: none; }
     }
 
@@ -708,7 +797,7 @@
       transform: translate(-50%, calc(120% + var(--s5))); transition: transform .55s var(--spring);
     }
     .cta-bar.show { transform: translate(-50%, 0); }
-    .cta-bar .btn-gold { border-radius: 999px; border-color: var(--gold); box-shadow: none; padding: var(--s3) var(--s5); white-space: nowrap; }
+    .cta-bar .btn-gold { border-radius: 999px; border-color: var(--neonpink); box-shadow: none; padding: var(--s3) var(--s5); white-space: nowrap; }
     .cta-bar .btn-gold:hover { transform: translateY(-2px); box-shadow: none; }
     .cta-bar .btn-gold:active { transform: scale(.97); }
     .cta-bar .ring { width: 44px; height: 44px; }
@@ -757,9 +846,16 @@
       .title-band { height: 160px; margin-top: -80px; }
     }
 
-    /* Header bars: sunset cobalt → violet instead of ink */
-    #nav::before { background: linear-gradient(90deg, var(--cobalt) 0%, var(--violet) 100%); }
-    .hero-stats { background: linear-gradient(90deg, var(--cobalt) 0%, var(--violet) 100%); }
+    /* Header bars: dark purple → violet → the site's neon pink (same pink as buttons / name) */
+    #nav::before { background: linear-gradient(90deg, var(--night-3) 0%, var(--violet) 45%, var(--neonpink) 100%); }
+    /* Keep EN/ES/IT readable where the banner turns pink: brighter text + hard ink shadow (site style) */
+    #nav:not(.is-night) .lang-btn { text-shadow: 1px 1px 0 var(--ink); }
+    #nav:not(.is-night) .lang-btn:not(.active) { color: rgba(255,255,255,.9); }
+    #nav:not(.is-night) .lang-btn:not(.active):hover { color: #fff; }
+    #nav:not(.is-night) .lang-sep { color: rgba(255,255,255,.6); }
+    .hero-stats { background: linear-gradient(90deg, var(--night-3) 0%, var(--violet) 45%, var(--neonpink) 100%); }
+    .hero-stat .stat-num { text-shadow: 3px 3px 0 var(--ink); }
+    .hero-stat .label { text-shadow: 1px 1px 0 rgba(11,11,18,.6); }
     /* KW logo always sits on a solid night chip, never on the gradient (brand §0) */
     .nav-kw { border-left: none; padding: 6px 10px; background: var(--night); border-radius: 6px; }
     @media (max-width: 540px) { .nav-kw { padding: 4px 8px; } }
@@ -776,7 +872,7 @@
     <a class="menu-row" href="#" onclick="toggleMenu()" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="menu-label" data-en="Home" data-es="Inicio" data-it="Home">Home</span></a>
     <a class="menu-row" href="#listings" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="menu-label" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</span></a>
     <a class="menu-row" href="#services" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="menu-label" data-en="Services" data-es="Servicios" data-it="Servizi">Services</span></a>
-    <a class="menu-row" href="#about" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span class="menu-label" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</span></a>
+    <a class="menu-row" href="about-sunset.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span class="menu-label" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</span></a>
     <a class="menu-row" href="#miami" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="menu-label" data-en="Miami" data-es="Miami" data-it="Miami">Miami</span></a>
     <a class="menu-row" href="#contact" onclick="toggleMenu()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span class="menu-label" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</span></a>
   </nav>
@@ -806,7 +902,7 @@
     <a href="#" class="nav-link" aria-current="page" data-en="Home" data-es="Inicio" data-it="Home">Home</a>
     <a href="#listings" class="nav-link" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
     <a href="#services" class="nav-link" data-en="Services" data-es="Servicios" data-it="Servizi">Services</a>
-    <a href="#about" class="nav-link" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
+    <a href="about-sunset.html" class="nav-link" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
     <a href="#miami" class="nav-link" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
     <a href="#contact" class="nav-link" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</a>
   </div>
@@ -836,7 +932,7 @@
   <div class="hero-tint sky"></div>
   <div class="grain"></div>
   <div class="hero-inner">
-    <div class="hero-mark" aria-hidden="true">IR</div>
+    <div class="hero-mark" aria-hidden="true">IR<span class="hero-mark-script"><span data-en="Miami" data-es="Miami" data-it="Miami">Miami</span><span data-en="Vice City" data-es="Vice City" data-it="Vice City">Vice City</span></span></div>
     <div class="container" style="width:100%;">
       <div class="hero-content">
         <div><span class="label hero-eyebrow" data-en="Real Estate Specialist" data-es="Especialista en Bienes Raíces" data-it="Specialista Immobiliare">Real Estate Specialist</span></div>
@@ -910,9 +1006,9 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
           </div>
           <h3 class="h3" data-en="Residential" data-es="Residencial" data-it="Residenziale">Residential</h3>
-          <p data-en="Find your dream home in Miami's most prestigious neighborhoods — from Coral Gables to Brickell, Coconut Grove, and beyond."
-             data-es="Encuentre la casa de sus sueños en los barrios más prestigiosos de Miami — de Coral Gables a Brickell, Coconut Grove y más allá."
-             data-it="Trova la casa dei tuoi sogni nei quartieri più prestigiosi di Miami — da Coral Gables a Brickell, Coconut Grove e oltre.">Find your dream home in Miami's most prestigious neighborhoods — from Coral Gables to Brickell, Coconut Grove, and beyond.</p>
+          <p data-en="Find your dream home in Miami's most prestigious neighborhoods, from Coral Gables to Brickell, Coconut Grove, and beyond."
+             data-es="Encuentre la casa de sus sueños en los barrios más prestigiosos de Miami, de Coral Gables a Brickell, Coconut Grove y más allá."
+             data-it="Trova la casa dei tuoi sogni nei quartieri più prestigiosi di Miami, da Coral Gables a Brickell, Coconut Grove e oltre.">Find your dream home in Miami's most prestigious neighborhoods, from Coral Gables to Brickell, Coconut Grove, and beyond.</p>
         </div>
       </article>
       <article class="svc">
@@ -934,25 +1030,11 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
           </div>
           <h3 class="h3" data-en="Rentals" data-es="Alquileres" data-it="Affitti">Rentals</h3>
-          <p data-en="Short and long-term rentals managed with care — from finding the ideal tenant to full property management support."
-             data-es="Alquileres a corto y largo plazo gestionados con esmero — desde encontrar al inquilino ideal hasta el soporte completo de gestión."
-             data-it="Affitti a breve e lungo termine gestiti con cura — dalla ricerca dell'inquilino ideale al supporto completo alla gestione immobiliare.">Short and long-term rentals managed with care — from finding the ideal tenant to full property management support.</p>
+          <p data-en="Short and long-term rentals managed with care, from finding the ideal tenant to full property management support."
+             data-es="Alquileres a corto y largo plazo gestionados con esmero, desde encontrar al inquilino ideal hasta el soporte completo de gestión."
+             data-it="Affitti a breve e lungo termine gestiti con cura, dalla ricerca dell'inquilino ideale al supporto completo alla gestione immobiliare.">Short and long-term rentals managed with care, from finding the ideal tenant to full property management support.</p>
         </div>
       </article>
-    </div>
-
-
-    <div class="partners fi" style="transition-delay:.2s;">
-      <span class="label tag" data-en="Our Partner Network" data-es="Nuestra Red de Socios" data-it="La Nostra Rete di Partner">Our Partner Network</span>
-      <div class="chips">
-        <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><span data-en="Lenders &amp; Banks" data-es="Prestamistas y Bancos" data-it="Istituti di Credito">Lenders &amp; Banks</span></span>
-        <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span><span data-en="Title Companies" data-es="Compañías de Títulos" data-it="Compagnie di Titoli">Title Companies</span></span>
-        <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span><span data-en="Inspection Companies" data-es="Empresas de Inspección" data-it="Società di Ispezione">Inspection Companies</span></span>
-        <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a8 8 0 0 1 16 0v3"/></svg></span><span data-en="General Contractors" data-es="Contratistas Generales" data-it="Appaltatori Generali">General Contractors</span></span>
-        <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"/><path d="m7.5 10.5 2 2"/><path d="m10.5 7.5 2 2"/><path d="m13.5 4.5 2 2"/></svg></span><span data-en="Architects &amp; Designers" data-es="Arquitectos y Diseñadores" data-it="Architetti e Designer">Architects &amp; Designers</span></span>
-        <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span><span data-en="Property Management" data-es="Gestión de Propiedades" data-it="Gestione Immobiliare">Property Management</span></span>
-        <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span data-en="Handymen &amp; Repairs" data-es="Mantenimiento y Reparaciones" data-it="Manutenzione e Riparazioni">Handymen &amp; Repairs</span></span>
-      </div>
     </div>
   </div>
 </section>
@@ -960,21 +1042,18 @@
 
 <!-- ── About Ivan ── -->
 <section id="about" class="section">
-  <div class="container">
-    <div class="about-grid">
-      <div class="fi">
-        <div class="about-photo">
-          <img src="brand/ivan-headshot-800.jpg" width="800" height="800" loading="lazy" alt="Portrait of Ivan Resciniti, Broker Associate at Keller Williams Realty Capital in Coral Gables">
-          <div class="ov-grad"></div><div class="ov-warm"></div>
-        </div>
-      </div>
+  <div class="mag">
+    <div class="mag-photo fi">
+      <img src="brand/ivan-headshot-1400.jpg" width="1400" height="1400" loading="lazy" alt="Portrait of Ivan Resciniti, Broker Associate at Keller Williams Realty Capital in Coral Gables">
+      <a class="doc-pill" href="https://www.youtube.com/watch?v=_jtkyWaFIEQ&amp;list=PLGkfgiLIC_WgPg10WOr64AI1hPaPuBnF7" target="_blank" rel="noopener"><span class="pp" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#0B0B12" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"/></svg></span><span data-en="Watch the documentary" data-es="Ver el documental" data-it="Guarda il documentario">Watch the documentary</span></a>
+    </div>
 
-      <div class="about-copy fi" style="transition-delay:.12s;">
-        <span class="label tag" data-en="About Ivan" data-es="Sobre Ivan" data-it="Chi è Ivan">About Ivan</span>
+    <div class="about-copy fi" style="transition-delay:.12s;">
+      <span class="label tag" data-en="About Ivan" data-es="Sobre Ivan" data-it="Chi è Ivan">About Ivan</span>
         <h2 class="h2" data-en="A Partner You Can Trust" data-es="Un Socio de Confianza" data-it="Un Partner di Fiducia">A Partner You Can Trust</h2>
-        <p data-en="Ivan Resciniti is a Broker Associate with Keller Williams Realty — the #1 brokerage company in the world — with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area."
-           data-es="Ivan Resciniti es Broker Asociado de Keller Williams Realty — la correduría #1 a nivel mundial — con oficinas en Coral Gables, FL. Su equipo es uno de los Top Productores en el área de Miami."
-           data-it="Ivan Resciniti è Broker Associate con Keller Williams Realty — la #1 agenzia immobiliare al mondo — con sede a Coral Gables, FL. Il suo team è tra i Top Producer nell'area di Miami.">Ivan Resciniti is a Broker Associate with Keller Williams Realty — the #1 brokerage company in the world — with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area.</p>
+        <p data-en="Ivan Resciniti is a Broker Associate with Keller Williams Realty, the #1 brokerage company in the world, with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area."
+           data-es="Ivan Resciniti es Broker Asociado de Keller Williams Realty, la correduría #1 a nivel mundial, con oficinas en Coral Gables, FL. Su equipo es uno de los Top Productores en el área de Miami."
+           data-it="Ivan Resciniti è Broker Associate con Keller Williams Realty, la #1 agenzia immobiliare al mondo, con sede a Coral Gables, FL. Il suo team è tra i Top Producer nell'area di Miami.">Ivan Resciniti is a Broker Associate with Keller Williams Realty, the #1 brokerage company in the world, with offices in Coral Gables, FL. His team ranks among the Top Producers in the Miami area.</p>
 
         <div class="chips">
           <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span><span data-en="Broker Associate · KW Capital" data-es="Broker Asociado · KW Capital" data-it="Broker Associate · KW Capital">Broker Associate · KW Capital</span></span>
@@ -982,18 +1061,35 @@
           <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg></span><span data-en="EN · ES · IT" data-es="EN · ES · IT" data-it="EN · ES · IT">EN · ES · IT</span></span>
         </div>
 
-        <a class="doc-card" href="https://www.youtube.com/watch?v=_jtkyWaFIEQ&amp;list=PLGkfgiLIC_WgPg10WOr64AI1hPaPuBnF7" target="_blank" rel="noopener">
-          <span class="doc-thumb"><span class="img"></span><span class="ov-grad"></span><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0B0B12" style="margin-left:2px;"><polygon points="5 3 19 12 5 21 5 3"/></svg></span></span>
-          <span class="doc-meta">
-            <span class="label" data-en="As Seen In · Documentary" data-es="Visto En · Documental" data-it="Come Visto In · Documentario">As Seen In · Documentary</span>
-            <span class="doc-title" data-en="The Miami Real Estate Paradise" data-es="El Paraíso Inmobiliario de Miami" data-it="Il Paradiso Immobiliare di Miami">The Miami Real Estate Paradise</span>
-          </span>
-        </a>
-
-        <div class="about-ctas">
+      <div class="about-ctas">
           <a href="#contact-form" class="btn btn-gold" data-en="Work with Ivan" data-es="Trabaja con Ivan" data-it="Lavora con Ivan">Work with Ivan</a>
           <a href="about-sunset.html" class="text-link"><span data-en="More about Ivan" data-es="Más sobre Ivan" data-it="Scopri di più su Ivan">More about Ivan</span><span class="arr" aria-hidden="true">→</span></a>
         </div>
+    </div>
+  </div>
+
+  <div class="partner-strip fi" style="transition-delay:.2s;">
+    <span class="label tag" data-en="Our Partner Network" data-es="Nuestra Red de Socios" data-it="La Nostra Rete di Partner">Our Partner Network</span>
+    <div class="ps-viewport">
+      <div class="ps-track">
+          <div class="ps-group">
+            <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><span data-en="Lenders &amp; Banks" data-es="Prestamistas y Bancos" data-it="Istituti di Credito">Lenders &amp; Banks</span></span>
+            <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span><span data-en="Title Companies" data-es="Compañías de Títulos" data-it="Compagnie di Titoli">Title Companies</span></span>
+            <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span><span data-en="Inspection Companies" data-es="Empresas de Inspección" data-it="Società di Ispezione">Inspection Companies</span></span>
+            <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a8 8 0 0 1 16 0v3"/></svg></span><span data-en="General Contractors" data-es="Contratistas Generales" data-it="Appaltatori Generali">General Contractors</span></span>
+            <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"/><path d="m7.5 10.5 2 2"/><path d="m10.5 7.5 2 2"/><path d="m13.5 4.5 2 2"/></svg></span><span data-en="Architects &amp; Designers" data-es="Arquitectos y Diseñadores" data-it="Architetti e Designer">Architects &amp; Designers</span></span>
+            <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span><span data-en="Property Management" data-es="Gestión de Propiedades" data-it="Gestione Immobiliare">Property Management</span></span>
+            <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span data-en="Handymen &amp; Repairs" data-es="Mantenimiento y Reparaciones" data-it="Manutenzione e Riparazioni">Handymen &amp; Repairs</span></span>
+          </div>
+          <div class="ps-group" aria-hidden="true">
+            <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><span data-en="Lenders &amp; Banks" data-es="Prestamistas y Bancos" data-it="Istituti di Credito">Lenders &amp; Banks</span></span>
+            <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span><span data-en="Title Companies" data-es="Compañías de Títulos" data-it="Compagnie di Titoli">Title Companies</span></span>
+            <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span><span data-en="Inspection Companies" data-es="Empresas de Inspección" data-it="Società di Ispezione">Inspection Companies</span></span>
+            <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a8 8 0 0 1 16 0v3"/></svg></span><span data-en="General Contractors" data-es="Contratistas Generales" data-it="Appaltatori Generali">General Contractors</span></span>
+            <span class="chip"><span class="chip-tile tile-cool"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3c-1 1-2.5 1-3.4 0l-2.6-2.6c-1-1-1-2.5 0-3.4L15.3 2.7c1-1 2.5-1 3.4 0l2.6 2.6c1 1 1 2.5 0 3.4Z"/><path d="m7.5 10.5 2 2"/><path d="m10.5 7.5 2 2"/><path d="m13.5 4.5 2 2"/></svg></span><span data-en="Architects &amp; Designers" data-es="Arquitectos y Diseñadores" data-it="Architetti e Designer">Architects &amp; Designers</span></span>
+            <span class="chip"><span class="chip-tile tile-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span><span data-en="Property Management" data-es="Gestión de Propiedades" data-it="Gestione Immobiliare">Property Management</span></span>
+            <span class="chip"><span class="chip-tile tile-warm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span data-en="Handymen &amp; Repairs" data-es="Mantenimiento y Reparaciones" data-it="Manutenzione e Riparazioni">Handymen &amp; Repairs</span></span>
+          </div>
       </div>
     </div>
   </div>
@@ -1040,9 +1136,9 @@
         <p data-en="Miami is one of the most desired cities on earth for buying your dream home or finalizing real estate investments with excellent returns. A constant flow of buyers and investors from every corner of the globe confirms its unmatched appeal."
            data-es="Miami es una de las ciudades más deseadas del mundo para comprar la casa de sus sueños o finalizar inversiones inmobiliarias con excelentes retornos. Un flujo constante de compradores e inversores de todo el mundo confirma su atractivo incomparable."
            data-it="Miami è una delle città più ambite al mondo per acquistare la casa dei sogni o finalizzare investimenti immobiliari con ottimi rendimenti. Un flusso costante di acquirenti e investitori da tutto il mondo ne conferma l'appeal senza pari.">Miami is one of the most desired cities on earth for buying your dream home or finalizing real estate investments with excellent returns. A constant flow of buyers and investors from every corner of the globe confirms its unmatched appeal.</p>
-        <p data-en="While many assume Miami is out of reach, Ivan's expertise consistently reveals surprising opportunities for affordable properties that generate strong, steady income — accessible to first-time buyers and seasoned investors alike."
+        <p data-en="While many assume Miami is out of reach, Ivan's expertise consistently reveals surprising opportunities for affordable properties that generate strong, steady income, accessible to first-time buyers and seasoned investors alike."
            data-es="Aunque muchos creen que Miami está fuera de su alcance, la experiencia de Ivan revela constantemente oportunidades de propiedades asequibles que generan ingresos sólidos, tanto para compradores primerizos como para inversores experimentados."
-           data-it="Sebbene molti ritengano Miami irraggiungibile, l'esperienza di Ivan rivela costantemente opportunità di immobili accessibili che generano reddito solido — a portata sia dei primi acquirenti che degli investitori esperti.">While many assume Miami is out of reach, Ivan's expertise consistently reveals surprising opportunities for affordable properties that generate strong, steady income — accessible to first-time buyers and seasoned investors alike.</p>
+           data-it="Sebbene molti ritengano Miami irraggiungibile, l'esperienza di Ivan rivela costantemente opportunità di immobili accessibili che generano reddito solido, a portata sia dei primi acquirenti che degli investitori esperti.">While many assume Miami is out of reach, Ivan's expertise consistently reveals surprising opportunities for affordable properties that generate strong, steady income, accessible to first-time buyers and seasoned investors alike.</p>
       </div>
       <div class="miami-img">
         <div class="img"></div><div class="ov-grad"></div><div class="ov-warm"></div>
@@ -1097,11 +1193,11 @@
     <div class="container" style="position:relative;z-index:2;">
       <div class="fi">
         <span class="label" data-en="Book a Meeting" data-es="Agenda una Reunión" data-it="Prenota un Incontro">Book a Meeting</span>
-        <h2 class="h2" data-en="Meet Ivan — In Person or a Quick Call" data-es="Conoce a Ivan — En Persona o con una Llamada Rápida" data-it="Incontra Ivan — Di Persona o con una Breve Chiamata">Meet Ivan — In Person or a Quick Call</h2>
+        <h2 class="h2" data-en="Meet Ivan in Person or on a Quick Call" data-es="Conoce a Ivan en Persona o con una Llamada Rápida" data-it="Incontra Ivan di Persona o con una Breve Chiamata">Meet Ivan in Person or on a Quick Call</h2>
       </div>
 
       <div class="contact-grid fi" style="transition-delay:.1s;">
-        <div>
+        <div class="contact-side">
           <div class="glass">
             <a class="ci ci-link ring-btn" href="tel:+17864820342">
               <span class="ring tile-warm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
@@ -1120,7 +1216,27 @@
               <div><span class="label" data-en="Website" data-es="Sitio Web" data-it="Sito Web">Website</span><span class="ci-val glow-link">ivanmiamirealtor.com</span></div>
             </a>
           </div>
-          <div class="kw-sig"><img src="brand/KWSignature.jpg" alt="Ivan Resciniti — KW Capital"></div>
+          <div class="ir-card">
+            <div class="ir-card-poster">
+              <div class="ir-card-sun" aria-hidden="true"></div>
+              <div class="ir-card-photo"><img src="brand/ivan-headshot-800.jpg" alt="Ivan Resciniti" loading="lazy"></div>
+              <div class="ir-card-id">
+                <p class="ir-card-name"><span>Ivan</span><span>Resciniti</span></p>
+                <span class="ir-card-script" aria-hidden="true" data-en="Miami" data-es="Miami" data-it="Miami">Miami</span>
+                <span class="ir-card-tag" data-en="Real Estate Specialist" data-es="Especialista en Bienes Raíces" data-it="Specialista Immobiliare">Real Estate Specialist</span>
+              </div>
+            </div>
+            <div class="ir-card-info">
+              <div class="ir-card-lines">
+                <a href="tel:+17864820342"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>786.482.0342</span></a>
+                <a href="mailto:ivan.resciniti@kw.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>ivan.resciniti@kw.com</span></a>
+                <a href="http://www.ivanmiamirealtor.com" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>ivanmiamirealtor.com</span></a>
+                <p class="addr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:var(--neonteal);margin-top:3px"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>550 Biltmore Way, PH2<br>Coral Gables, FL 33134</span></p>
+              </div>
+              <div class="ir-card-kw"><img src="brand/kw-logo-rev.png" alt="Keller Williams Realty Capital"></div>
+              <p class="ir-card-legal">REALTOR® · Equal Housing Opportunity</p>
+            </div>
+          </div>
         </div>
 
         <div class="form-box">
@@ -1214,7 +1330,7 @@
         <a href="#" data-en="Home" data-es="Inicio" data-it="Home">Home</a>
         <a href="#listings" class="hl" data-en="Listings" data-es="Listados" data-it="Annunci">Listings</a>
         <a href="#services" data-en="Services" data-es="Servicios" data-it="Servizi">Services</a>
-        <a href="#about" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
+        <a href="about-sunset.html" data-en="About" data-es="Sobre mí" data-it="Chi sono">About</a>
         <a href="#miami" data-en="Miami" data-es="Miami" data-it="Miami">Miami</a>
         <a href="#contact" data-en="Contact" data-es="Contacto" data-it="Contatti">Contact</a>
       </nav>
@@ -1558,19 +1674,21 @@ function showTitleCard(text) {
 // E. Contextual CTA bar — hidden over the hero, the contact form and the footer
 const ctaBar = document.getElementById('cta-bar');
 if (ctaBar) {
+  // The hero only counts while it still reaches into the bottom 40% of the screen,
+  // so the bar appears as soon as the listings section scrolls into that area.
   const watched = [
-    document.getElementById('hero') || document.getElementById('page-header'),
-    document.querySelector('#contact form'),
-    document.querySelector('footer')
-  ].filter(Boolean);
-  const visible = new Map(watched.map(el => [el, true]));
-  const ctaObs = new IntersectionObserver(entries => {
+    [document.getElementById('hero') || document.getElementById('page-header'), '-60% 0px 0px 0px'],
+    [document.querySelector('#contact form'), '0px'],
+    [document.querySelector('footer'), '0px']
+  ].filter(([el]) => el);
+  const visible = new Map(watched.map(([el]) => [el, true]));
+  const update = entries => {
     entries.forEach(e => visible.set(e.target, e.isIntersecting));
     const show = ![...visible.values()].some(Boolean);
     ctaBar.classList.toggle('show', show);
     ctaBar.inert = !show;
-  }, { threshold: 0 });
-  watched.forEach(el => ctaObs.observe(el));
+  };
+  watched.forEach(([el, rootMargin]) => new IntersectionObserver(update, { threshold: 0, rootMargin }).observe(el));
 }
 function scrollToForm() {
   const form = document.querySelector('#contact form');
