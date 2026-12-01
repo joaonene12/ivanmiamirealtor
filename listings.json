@@ -1,660 +1,695 @@
 [
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26008871/photo/media/1_4300516969355476608.jpg",
-    "price": "$8,999,950",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12108448/photo/media/1_4455821791796558720.jpg",
+    "price": "$724,900",
     "type": "Residential",
-    "address": "2130 S Miami Avenue, Miami, FL 33129",
-    "url": "https://ivan-resciniti.kw.com/property/2130-S-Miami-Avenue-Miami-FL-33129/2099618448421858"
+    "address": "30 SW 116th Ave, Sweetwater, FL 33174",
+    "url": "https://ivan-resciniti.kw.com/property/30-SW-116th-Ave-Sweetwater-FL-33174/2175694166521944"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26018137/photo/media/1_4315630155079426944.jpg",
-    "price": "$2,375,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116055/photo/media/1_4456355223488295296.jpg",
+    "price": "$1,050,000",
     "type": "Residential",
-    "address": "1125 NE 80th Street, Miami, FL 33138",
-    "url": "https://ivan-resciniti.kw.com/property/1125-NE-80th-Street-Miami-FL-33138/2107119010468998"
+    "address": "77 SE 5th Street #2914, Miami, FL 33131",
+    "url": "https://ivan-resciniti.kw.com/property/77-SE-5th-Street-2914-Miami-FL-33131/2175954686567694"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/R11170031/photo/media/1_4284709473185466496.jpg",
-    "price": "$169,999",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12033069/photo/media/1_4353582532918912768.jpg",
+    "price": "$799,000",
     "type": "Residential",
-    "address": "206 NW 84th Street #206, Miami, FL 33150",
-    "url": "https://ivan-resciniti.kw.com/property/206-NW-84th-Street-206-Miami-FL-33150/2092108055456204"
+    "address": "5501 NW 2nd Ave, Miami, FL 33127",
+    "url": "https://ivan-resciniti.kw.com/property/5501-NW-2nd-Ave-Miami-FL-33127/2124325414239440"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11952293/photo/media/1_4317540701823538432.jpg",
-    "price": "$725,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12106244/photo/media/1_4456247189667748096.jpg",
+    "price": "$289,500",
     "type": "Residential",
-    "address": "15626 SW 100th Ter, Miami, FL 33196",
-    "url": "https://ivan-resciniti.kw.com/property/15626-SW-100th-Ter-Miami-FL-33196/2079842903065530"
+    "address": "1221 SW 122nd Ave #308, Miami, FL 33184",
+    "url": "https://ivan-resciniti.kw.com/property/1221-SW-122nd-Ave-308-Miami-FL-33184/2175901947004406"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/R11122020/photo/media/1_4284914094956942336.jpg",
-    "price": "$850,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12115991/photo/media/1_4456264569907135488.jpg",
+    "price": "$314,999",
     "type": "Residential",
-    "address": "5225 Collins Avenue #1408, Miami Beach, FL 33140",
-    "url": "https://ivan-resciniti.kw.com/property/5225-Collins-Avenue-1408-Miami-Beach-FL-33140/2027696695429596"
+    "address": "1455 N Treasure Dr #7A, North Bay Village, FL 33141",
+    "url": "https://ivan-resciniti.kw.com/property/1455-N-Treasure-Dr-7A-North-Bay-Village-FL-33141/2175910433765876"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/F10539644/photo/media/1_4250986289680751744.jpg",
-    "price": "$2,000,000",
-    "type": "Residential",
-    "address": "1935 SW 10th Street, Miami, FL 33135",
-    "url": "https://ivan-resciniti.kw.com/property/1935-SW-10th-Street-Miami-FL-33135/2058537166730748"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26009562/photo/media/1_4303582109550285440.jpg",
-    "price": "$629,000",
-    "type": "Residential",
-    "address": "999 SW 1st Avenue #1914, Miami, FL 33130",
-    "url": "https://ivan-resciniti.kw.com/property/999-SW-1st-Avenue-1914-Miami-FL-33130/2100220536285078"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/R11009646/photo/media/1_4271940635448682112.jpg",
-    "price": "$524,000",
-    "type": "Residential",
-    "address": "601 NE 1st Avenue #2809, Miami, FL 33132",
-    "url": "https://ivan-resciniti.kw.com/property/601-NE-1st-Avenue-2809-Miami-FL-33132/1885893292793344"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26016712/photo/media/1_4312958473894336256.jpg",
-    "price": "$725,000",
-    "type": "Residential",
-    "address": "7700 NE 1st Court, Miami, FL 33138",
-    "url": "https://ivan-resciniti.kw.com/property/7700-NE-1st-Court-Miami-FL-33138/2105877939648222"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26014363/photo/media/1_4313820413180977920.jpg",
-    "price": "$749,900",
-    "type": "Residential",
-    "address": "14209 SW 117th Terrace, Miami, FL 33186",
-    "url": "https://ivan-resciniti.kw.com/property/14209-SW-117th-Terrace-Miami-FL-33186/2103933973811800"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12002981/photo/media/1_4317288969201624192.jpg",
-    "price": "$849,000",
-    "type": "Residential",
-    "address": "55 SW 9th St #3106, Miami, FL 33130",
-    "url": "https://ivan-resciniti.kw.com/property/55-SW-9th-St-3106-Miami-FL-33130/2106399682236366"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11961035/photo/media/1_4262437536099051136.jpg",
-    "price": "$95,000",
-    "type": "Residential",
-    "address": "4111 NW 37th Ave  H707, Miami, FL 33142",
-    "url": "https://ivan-resciniti.kw.com/property/4111-NW-37th-Ave-H707-Miami-FL-33142/2081263354591344"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11999418/photo/media/1_4317530484549174016.jpg",
-    "price": "$345,000",
-    "type": "Residential",
-    "address": "900 Bay Dr #311, Miami Beach, FL 33141",
-    "url": "https://ivan-resciniti.kw.com/property/900-Bay-Dr-311-Miami-Beach-FL-33141/2105292965026960"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006976/photo/media/1_4317530443260437376.jpg",
-    "price": "$50,000",
-    "type": "Residential",
-    "address": "4200 SW 157 avenue, Miami, FL 33185",
-    "url": "https://ivan-resciniti.kw.com/property/4200-SW-157-avenue-Miami-FL-33185/2108164300849102"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11998734/photo/media/1_4317530486017206400.jpg",
-    "price": "$719,900",
-    "type": "Residential",
-    "address": "5100 SW 116th Ave, Miami, FL 33165",
-    "url": "https://ivan-resciniti.kw.com/property/5100-SW-116th-Ave-Miami-FL-33165/2103489916200424"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11973595/photo/media/1_4278473229552219520.jpg",
-    "price": "$965,000",
-    "type": "Residential",
-    "address": "2725 SW 82nd Ave, Miami, FL 33155",
-    "url": "https://ivan-resciniti.kw.com/property/2725-SW-82nd-Ave-Miami-FL-33155/2088621422019096"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11977107/photo/media/1_4287583219135055360.jpg",
-    "price": "$50,000",
-    "type": "Residential",
-    "address": "4200 SW 157 avenue, Miami, FL 33185",
-    "url": "https://ivan-resciniti.kw.com/property/4200-SW-157-avenue-Miami-FL-33185/2093541546735582"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11955916/photo/media/1_4289713378244064256.jpg",
-    "price": "$825,000",
-    "type": "Residential",
-    "address": "13505 SW 104th Ter, Miami, FL 33186",
-    "url": "https://ivan-resciniti.kw.com/property/13505-SW-104th-Ter-Miami-FL-33186/2083145836410362"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12001173/photo/media/1_4310957148880872192.jpg",
-    "price": "$415,000",
-    "type": "Residential",
-    "address": "1205 Meridian Ave #3, Miami Beach, FL 33139",
-    "url": "https://ivan-resciniti.kw.com/property/1205-Meridian-Ave-3-Miami-Beach-FL-33139/2104954641972828"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11954365/photo/media/1_4260887338730235520.jpg",
-    "price": "$595,000",
-    "type": "Residential",
-    "address": "121 NE 5th St #1608, Miami, FL 33143",
-    "url": "https://ivan-resciniti.kw.com/property/121-NE-5th-St-1608-Miami-FL-33143/2080244619428872"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26014383/photo/media/1_4317509440140583808.jpg",
-    "price": "$280,000",
-    "type": "Residential",
-    "address": "1004 Pennsylvania Avenue #3, Miami Beach, FL 33139",
-    "url": "https://ivan-resciniti.kw.com/property/1004-Pennsylvania-Avenue-3-Miami-Beach-FL-33139/2103978195363132"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11981397/photo/media/1_4317145142767853952.jpg",
-    "price": "$3,299,999",
-    "type": "Residential",
-    "address": "2111 Alhambra Cir, Coral Gables, FL 33134",
-    "url": "https://ivan-resciniti.kw.com/property/2111-Alhambra-Cir-Coral-Gables-FL-33134/2097247576607144"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11849350/photo/media/1_4291811032100846336.jpg",
-    "price": "$4,600,000",
-    "type": "Residential",
-    "address": "2152 Prairie Ave, Miami Beach, FL 33139",
-    "url": "https://ivan-resciniti.kw.com/property/2152-Prairie-Ave-Miami-Beach-FL-33139/2024699242879360"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11892358/photo/media/1_4178738681181009792.jpg",
-    "price": "$719,000",
-    "type": "Residential",
-    "address": "650 NE 32nd St #3108, Miami, FL 33137",
-    "url": "https://ivan-resciniti.kw.com/property/650-NE-32nd-St-3108-Miami-FL-33137/2040398546974320"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11948169/photo/media/1_4257364254039612800.jpg",
-    "price": "$6,795,000",
-    "type": "Residential",
-    "address": "6175 SW 128th Street, Pinecrest, FL 33156",
-    "url": "https://ivan-resciniti.kw.com/property/6175-SW-128th-Street-Pinecrest-FL-33156/2078791056967162"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11921364/photo/media/1_4218971130640789504.jpg",
-    "price": "$2,699,000",
-    "type": "Residential",
-    "address": "2130 NE 122nd Rd, North Miami, FL 33181",
-    "url": "https://ivan-resciniti.kw.com/property/2130-NE-122nd-Rd-North-Miami-FL-33181/2055753464595702"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11933000/photo/media/1_4240573711183881984.jpg",
-    "price": "$4,850,000",
-    "type": "Residential",
-    "address": "2124 Fisher Island Dr #2124, Miami Beach, FL 33109",
-    "url": "https://ivan-resciniti.kw.com/property/2124-Fisher-Island-Dr-2124-Miami-Beach-FL-33109/2063535699650670"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11950675/photo/media/1_4257837470793211264.jpg",
-    "price": "$870,000",
-    "type": "Residential",
-    "address": "25 NW 104th St, Miami Shores, FL 33150",
-    "url": "https://ivan-resciniti.kw.com/property/25-NW-104th-St-Miami-Shores-FL-33150/2075827190285324"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11922447/photo/media/1_4315980663090652032.jpg",
-    "price": "$975,000",
-    "type": "Residential",
-    "address": "15144 SW 20th St, Miami, FL 33185",
-    "url": "https://ivan-resciniti.kw.com/property/15144-SW-20th-St-Miami-FL-33185/2061708671481974"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11892025/photo/media/1_4175998558467062272.jpg",
-    "price": "$310,000",
-    "type": "Residential",
-    "address": "9310 Fontainebleau Blvd #201, Miami, FL 33172",
-    "url": "https://ivan-resciniti.kw.com/property/9310-Fontainebleau-Blvd-201-Miami-FL-33172/2039056573330636"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11893123/photo/media/1_4312126129121614720.jpg",
-    "price": "$5,999,999",
-    "type": "Residential",
-    "address": "7837 SW 117th St, Pinecrest, FL 33156",
-    "url": "https://ivan-resciniti.kw.com/property/7837-SW-117th-St-Pinecrest-FL-33156/2046286758036728"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006697/photo/media/1_4317359412747118592.jpg",
-    "price": "$3,279,000",
-    "type": "Residential",
-    "address": "700 NE 24th ST #5407, Miami, FL 33137",
-    "url": "https://ivan-resciniti.kw.com/property/700-NE-24th-ST-5407-Miami-FL-33137/2108070871389948"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11648147/photo/media/1_4194764098513818624.jpg",
-    "price": "$6,550,000",
-    "type": "Residential",
-    "address": "300 Biscayne Blvd Way #4604, Miami, FL 33131",
-    "url": "https://ivan-resciniti.kw.com/property/300-Biscayne-Blvd-Way-4604-Miami-FL-33131/1894333731271616"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11906375/photo/media/1_4199885479844856192.jpg",
-    "price": "$5,700,000",
-    "type": "Residential",
-    "address": "2085 Keystone Blvd, North Miami, FL 33181",
-    "url": "https://ivan-resciniti.kw.com/property/2085-Keystone-Blvd-North-Miami-FL-33181/2046607152682878"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11910775/photo/media/1_4315980596988451072.jpg",
-    "price": "$536,680",
-    "type": "Residential",
-    "address": "1820 S Treasure Dr #203D, North Bay Village, FL 33141",
-    "url": "https://ivan-resciniti.kw.com/property/1820-S-Treasure-Dr-203D-North-Bay-Village-FL-33141/2049334599934516"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11951989/photo/media/1_4271015014866492800.jpg",
-    "price": "$319,000",
-    "type": "Residential",
-    "address": "2001 Biscayne Blvd #3213, Miami, FL 33137",
-    "url": "https://ivan-resciniti.kw.com/property/2001-Biscayne-Blvd-3213-Miami-FL-33137/2076309720187912"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11934518/photo/media/1_4256419339684118272.jpg",
-    "price": "$2,200,000",
-    "type": "Residential",
-    "address": "2490 Abaco Ave, Miami, FL 33133",
-    "url": "https://ivan-resciniti.kw.com/property/2490-Abaco-Ave-Miami-FL-33133/2065519966001266"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11839859/photo/media/1_4297609284775654272.jpg",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12055970/photo/media/1_4380565829993467392.jpg",
     "price": "$665,000",
     "type": "Residential",
-    "address": "41 SE 5th St #1901, Miami, FL 33131",
-    "url": "https://ivan-resciniti.kw.com/property/41-SE-5th-St-1901-Miami-FL-33131/2008867342995744"
+    "address": "9424 SW 154th Ct, Miami, FL 33196",
+    "url": "https://ivan-resciniti.kw.com/property/9424-SW-154th-Ct-Miami-FL-33196/2138948150138424"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11935427/photo/media/1_4239178835083008896.jpg",
-    "price": "$850,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12098126/photo/media/1_4433232927043244673.jpg",
+    "price": "$369,000",
     "type": "Residential",
-    "address": "501 NE 31st St #401, Miami, FL 33137",
-    "url": "https://ivan-resciniti.kw.com/property/501-NE-31st-St-401-Miami-FL-33137/2067329455376030"
+    "address": "1000 Quayside Ter #1103, Miami, FL 33138",
+    "url": "https://ivan-resciniti.kw.com/property/1000-Quayside-Ter-1103-Miami-FL-33138/2164664465705270"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11937141/photo/media/1_4237143635452817408.jpg",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12115776/photo/media/1_4455177416804609664.jpg",
+    "price": "$215,000",
+    "type": "Residential",
+    "address": "15231 SW 80th St #113, Miami, FL 33193",
+    "url": "https://ivan-resciniti.kw.com/property/15231-SW-80th-St-113-Miami-FL-33193/2175379586503952"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116054/photo/media/1_4456345272762056192.jpg",
     "price": "$1,300,000",
     "type": "Residential",
-    "address": "254 NW 43rd St, Miami, FL 33127",
-    "url": "https://ivan-resciniti.kw.com/property/254-NW-43rd-St-Miami-FL-33127/2068395420936310"
+    "address": "7630 SW 94th Ave, Miami, FL 33173",
+    "url": "https://ivan-resciniti.kw.com/property/7630-SW-94th-Ave-Miami-FL-33173/2175949753661380"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11983550/photo/media/1_4297940708401644160.jpg",
-    "price": "$3,700,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12104084/photo/media/1_4442594678314482432.jpg",
+    "price": "$469,599",
     "type": "Residential",
-    "address": "941 NE 119th St, Biscayne Park, FL 33161",
-    "url": "https://ivan-resciniti.kw.com/property/941-NE-119th-St-Biscayne-Park-FL-33161/2098594342643374"
+    "address": "12860 SW 64th Ln, Miami, FL 33183",
+    "url": "https://ivan-resciniti.kw.com/property/12860-SW-64th-Ln-Miami-FL-33183/2168203348741336"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11977208/photo/media/1_4308662040990991490.jpg",
-    "price": "$595,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12107778/photo/media/1_4456335127369845888.jpg",
+    "price": "$829,900",
     "type": "Residential",
-    "address": "2655 Collins Ave #1407, Miami Beach, FL 33140",
-    "url": "https://ivan-resciniti.kw.com/property/2655-Collins-Ave-1407-Miami-Beach-FL-33140/2091123723737054"
+    "address": "9261 SW 11th St, Miami, FL 33174",
+    "url": "https://ivan-resciniti.kw.com/property/9261-SW-11th-St-Miami-FL-33174/2170302190311160"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006942/photo/media/1_4317500451151672192.jpg",
-    "price": "$667,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12041809/photo/media/1_4362084222206920448.jpg",
+    "price": "$649,000",
     "type": "Residential",
-    "address": "335 W 60th St, Hialeah, FL 33012",
-    "url": "https://ivan-resciniti.kw.com/property/335-W-60th-St-Hialeah-FL-33012/2108139660535458"
+    "address": "4766 SW 154th Ave, Miami, FL 33185",
+    "url": "https://ivan-resciniti.kw.com/property/4766-SW-154th-Ave-Miami-FL-33185/2129923863067422"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11954794/photo/media/1_4315980704580741248.jpg",
-    "price": "$7,650,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12110140/photo/media/1_4456325014802219648.jpg",
+    "price": "$790,000",
     "type": "Residential",
-    "address": "1000 S Pointe Dr #1501, Miami Beach, FL 33139",
-    "url": "https://ivan-resciniti.kw.com/property/1000-S-Pointe-Dr-1501-Miami-Beach-FL-33139/2078973137537146"
+    "address": "550 NW 43rd place, Miami, FL 33126",
+    "url": "https://ivan-resciniti.kw.com/property/550-NW-43rd-place-Miami-FL-33126/2175625368635340"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11886589/photo/media/1_4200660480973945856.jpg",
-    "price": "$4,200,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12062728/photo/media/1_4392756153973162368.jpg",
+    "price": "$1,719,000",
     "type": "Residential",
-    "address": "9705 Collins Ave #2304N, Bal Harbour, FL 33154",
-    "url": "https://ivan-resciniti.kw.com/property/9705-Collins-Ave-2304N-Bal-Harbour-FL-33154/2035807579264986"
+    "address": "1748 SW 21st Ter #right, Miami, FL 33145",
+    "url": "https://ivan-resciniti.kw.com/property/1748-SW-21st-Ter-right-Miami-FL-33145/2144900445644470"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11935658/photo/media/1_4250720571227788800.jpg",
-    "price": "$659,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12072032/photo/media/1_4400255509706010624.jpg",
+    "price": "$430,315",
     "type": "Residential",
-    "address": "7601 E Treasure Dr #611, North Bay Village, FL 33141",
-    "url": "https://ivan-resciniti.kw.com/property/7601-E-Treasure-Dr-611-North-Bay-Village-FL-33141/2066616078345886"
+    "address": "11424 NW 94th Pl #7, Hialeah Gardens, FL 33018",
+    "url": "https://ivan-resciniti.kw.com/property/11424-NW-94th-Pl-7-Hialeah-Gardens-FL-33018/2148542605057498"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11949910/photo/media/1_4315980626709419264.jpg",
-    "price": "$1,197,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12068739/photo/media/1_4402369751238216576.jpg",
+    "price": "$1,779,000",
     "type": "Residential",
-    "address": "1330 West Ave #3206, Miami Beach, FL 33139",
-    "url": "https://ivan-resciniti.kw.com/property/1330-West-Ave-3206-Miami-Beach-FL-33139/2078781229889650"
+    "address": "2222 SW 14th St #right, Miami, FL 33145",
+    "url": "https://ivan-resciniti.kw.com/property/2222-SW-14th-St-right-Miami-FL-33145/2147284411227200"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11901377/photo/media/1_4311884323360547328.jpg",
-    "price": "$7,250,000",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26080727/photo/media/1_4442281223061699712.jpg",
+    "price": "$325,000",
     "type": "Residential",
-    "address": "1815 Fairhaven Pl, Miami, FL 33133",
-    "url": "https://ivan-resciniti.kw.com/property/1815-Fairhaven-Pl-Miami-FL-33133/2043952110019846"
+    "address": "50 Biscayne Boulevard #4503, Miami, FL 33132",
+    "url": "https://ivan-resciniti.kw.com/property/50-Biscayne-Boulevard-4503-Miami-FL-33132/2162967980023238"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26009064/photo/media/1_4317544280613420032.jpg",
-    "price": "$2,775/mo",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12115953/photo/media/1_4455791520103657856.jpg",
+    "price": "$739,000",
+    "type": "Residential",
+    "address": "1408 Brickell Bay Dr #411, Miami, FL 33131",
+    "url": "https://ivan-resciniti.kw.com/property/1408-Brickell-Bay-Dr-411-Miami-FL-33131/2175674530982414"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12038012/photo/media/1_4427364196631090688.jpg",
+    "price": "$1,449,000",
+    "type": "Residential",
+    "address": "2200 Brickell Ave #219, Miami, FL 33129",
+    "url": "https://ivan-resciniti.kw.com/property/2200-Brickell-Ave-219-Miami-FL-33129/2127171312310616"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12022272/photo/media/1_4353611489387058944.jpg",
+    "price": "$315,000",
+    "type": "Residential",
+    "address": "999 Brickell Bay Dr #209, Miami, FL 33131",
+    "url": "https://ivan-resciniti.kw.com/property/999-Brickell-Bay-Dr-209-Miami-FL-33131/2121941594945250"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11979213/photo/media/1_4437551342495085824.jpg",
+    "price": "$515,000",
+    "type": "Residential",
+    "address": "1300 S Miami Ave #2308, Miami, FL 33130",
+    "url": "https://ivan-resciniti.kw.com/property/1300-S-Miami-Ave-2308-Miami-FL-33130/2092133899986114"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11944482/photo/media/1_4387985507086936320.jpg",
+    "price": "$1,999,000",
+    "type": "Residential",
+    "address": "7761 SW 122nd Ave, Miami, FL 33183",
+    "url": "https://ivan-resciniti.kw.com/property/7761-SW-122nd-Ave-Miami-FL-33183/2072627327563260"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12025237/photo/media/1_4363795514756024960.jpg",
+    "price": "$895,000",
+    "type": "Residential",
+    "address": "1551 SW 154th Ct, Miami, FL 33194",
+    "url": "https://ivan-resciniti.kw.com/property/1551-SW-154th-Ct-Miami-FL-33194/2119754479204066"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11949704/photo/media/1_4433343581590876160.jpg",
+    "price": "$325,000",
+    "type": "Residential",
+    "address": "7441 Wayne Ave #2B, Miami Beach, FL 33141",
+    "url": "https://ivan-resciniti.kw.com/property/7441-Wayne-Ave-2B-Miami-Beach-FL-33141/2075458617247862"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11951092/photo/media/1_4385810786861874944.jpg",
+    "price": "$3,500,000",
+    "type": "Residential",
+    "address": "350 Ocean Dr #205N, Key Biscayne, FL 33149",
+    "url": "https://ivan-resciniti.kw.com/property/350-Ocean-Dr-205N-Key-Biscayne-FL-33149/2077678126553198"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12017546/photo/media/1_4379518922093409920.jpg",
+    "price": "$260,000",
+    "type": "Residential",
+    "address": "685 Miller Dr #E205, Miami Springs, FL 33166",
+    "url": "https://ivan-resciniti.kw.com/property/685-Miller-Dr-E205-Miami-Springs-FL-33166/2115094811437694"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12106586/photo/media/1_4443480511468943104.jpg",
+    "price": "$5,850,000",
+    "type": "Residential",
+    "address": "9325 SW 59th Pl, Pinecrest, FL 33156",
+    "url": "https://ivan-resciniti.kw.com/property/9325-SW-59th-Pl-Pinecrest-FL-33156/2169668215855306"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12094667/photo/media/1_4445514310604144256.jpg",
+    "price": "$1,499,000",
+    "type": "Residential",
+    "address": "1232 NE 88th St, Miami, FL 33138",
+    "url": "https://ivan-resciniti.kw.com/property/1232-NE-88th-St-Miami-FL-33138/2162256033253694"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12102900/photo/media/1_4438479925824599808.jpg",
+    "price": "$960,000",
+    "type": "Residential",
+    "address": "480 NE 31st St #4206, Miami, FL 33137",
+    "url": "https://ivan-resciniti.kw.com/property/480-NE-31st-St-4206-Miami-FL-33137/2167220378310858"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12014631/photo/media/1_4354283138948217856.jpg",
+    "price": "$1,700,000",
+    "type": "Residential",
+    "address": "700 NE 26th Ter #2803, Miami, FL 33137",
+    "url": "https://ivan-resciniti.kw.com/property/700-NE-26th-Ter-2803-Miami-FL-33137/2115532533365856"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11998848/photo/media/1_4383092443935526528.jpg",
+    "price": "$995,000",
+    "type": "Residential",
+    "address": "121 NE 5th ST #2101, Miami, FL 33132",
+    "url": "https://ivan-resciniti.kw.com/property/121-NE-5th-ST-2101-Miami-FL-33132/2103475144627554"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12054635/photo/media/1_4396289413114165888.jpg",
+    "price": "$799,000",
+    "type": "Residential",
+    "address": "11055 SW 129th Ct, Miami, FL 33186",
+    "url": "https://ivan-resciniti.kw.com/property/11055-SW-129th-Ct-Miami-FL-33186/2137719339056516"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12042090/photo/media/1_4363070842909372800.jpg",
+    "price": "$735,000",
+    "type": "Residential",
+    "address": "90 NE 32nd St #706, Miami, FL 33137",
+    "url": "https://ivan-resciniti.kw.com/property/90-NE-32nd-St-706-Miami-FL-33137/2130027040401192"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12009318/photo/media/1_4357000765965526656.jpg",
+    "price": "$419,000",
+    "type": "Residential",
+    "address": "780 NE 69th St #808, Miami, FL 33138",
+    "url": "https://ivan-resciniti.kw.com/property/780-NE-69th-St-808-Miami-FL-33138/2113074526853724"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11912828/photo/media/1_4396853116960136832.jpg",
+    "price": "$1,800,000",
+    "type": "Residential",
+    "address": "2655 S Bayshore Dr #405, Miami, FL 33133",
+    "url": "https://ivan-resciniti.kw.com/property/2655-S-Bayshore-Dr-405-Miami-FL-33133/2055026272805430"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12069079/photo/media/1_4423688337118319360.jpg",
+    "price": "$3,650,000",
+    "type": "Residential",
+    "address": "10295 Collins Ave #402, Bal Harbour, FL 33154",
+    "url": "https://ivan-resciniti.kw.com/property/10295-Collins-Ave-402-Bal-Harbour-FL-33154/2148325011749182"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12092517/photo/media/1_4426136031480991232.jpg",
+    "price": "$599,000",
+    "type": "Residential",
+    "address": "1886 NW 68th St, Miami, FL 33147",
+    "url": "https://ivan-resciniti.kw.com/property/1886-NW-68th-St-Miami-FL-33147/2161199230568272"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11967187/photo/media/1_4388178656908506880.jpg",
+    "price": "$295,000",
+    "type": "Residential",
+    "address": "1750 N Bayshore Dr #4507, Miami, FL 33132",
+    "url": "https://ivan-resciniti.kw.com/property/1750-N-Bayshore-Dr-4507-Miami-FL-33132/2085107283719850"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11972662/photo/media/1_4402843274486385536.jpg",
+    "price": "$504,000",
+    "type": "Residential",
+    "address": "10455 NW 82nd St #4, Doral, FL 33178",
+    "url": "https://ivan-resciniti.kw.com/property/10455-NW-82nd-St-4-Doral-FL-33178/2088252761945166"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12027870/photo/media/1_4403587640964318464.jpg",
+    "price": "$870,000",
+    "type": "Residential",
+    "address": "90 Alton Rd #2207, Miami Beach, FL 33139",
+    "url": "https://ivan-resciniti.kw.com/property/90-Alton-Rd-2207-Miami-Beach-FL-33139/2121066634214608"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12025372/photo/media/1_4353603022555374464.jpg",
+    "price": "$1,300,000",
+    "type": "Residential",
+    "address": "851 NE 1st Ave #3909, Miami, FL 33132",
+    "url": "https://ivan-resciniti.kw.com/property/851-NE-1st-Ave-3909-Miami-FL-33132/2120118023474374"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11963464/photo/media/1_4387169437044297472.jpg",
+    "price": "$449,900",
+    "type": "Residential",
+    "address": "2000 N Bayshore Dr #304, Miami, FL 33137",
+    "url": "https://ivan-resciniti.kw.com/property/2000-N-Bayshore-Dr-304-Miami-FL-33137/2083927395730358"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11964658/photo/media/1_4360856017437419392.jpg",
+    "price": "$925,000",
+    "type": "Residential",
+    "address": "6829 SW 25th St, Miami, FL 33155",
+    "url": "https://ivan-resciniti.kw.com/property/6829-SW-25th-St-Miami-FL-33155/2087895428360652"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12103095/photo/media/1_4439725880653853184.jpg",
+    "price": "$565,000",
+    "type": "Residential",
+    "address": "5252 NW 85th Ave #309, Doral, FL 33166",
+    "url": "https://ivan-resciniti.kw.com/property/5252-NW-85th-Ave-309-Doral-FL-33166/2167829836811238"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12056652/photo/media/1_4381896387222796160.jpg",
+    "price": "$1,475,000",
+    "type": "Residential",
+    "address": "77 SE 5th St #4106, Miami, FL 33131",
+    "url": "https://ivan-resciniti.kw.com/property/77-SE-5th-St-4106-Miami-FL-33131/2139597789706976"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12005355/photo/media/1_4353832168917213056.jpg",
+    "price": "$1,100,000",
+    "type": "Residential",
+    "address": "2180 SW 152nd Pl, Miami, FL 33185",
+    "url": "https://ivan-resciniti.kw.com/property/2180-SW-152nd-Pl-Miami-FL-33185/2109456942358224"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11990157/photo/media/1_4355915017786964992.jpg",
+    "price": "$905,000",
+    "type": "Residential",
+    "address": "200 BISCAYNE BLVD WY #4512, Miami, FL 33131",
+    "url": "https://ivan-resciniti.kw.com/property/200-BISCAYNE-BLVD-WY-4512-Miami-FL-33131/2098530441017428"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12065052/photo/media/1_4391860437729783040.jpg",
+    "price": "$438,000",
+    "type": "Residential",
+    "address": "770 Claughton Island Dr #808, Miami, FL 33131",
+    "url": "https://ivan-resciniti.kw.com/property/770-Claughton-Island-Dr-808-Miami-FL-33131/2144458078689842"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12053816/photo/media/1_4434148903360255104.jpg",
+    "price": "$1,430,000",
+    "type": "Residential",
+    "address": "10873 NW 71st St, Doral, FL 33178",
+    "url": "https://ivan-resciniti.kw.com/property/10873-NW-71st-St-Doral-FL-33178/2137183660615742"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12025301/photo/media/1_4361520425062791936.jpg",
+    "price": "$1,200,000",
+    "type": "Residential",
+    "address": "200 Biscayne Boulevard Way #3102, Miami, FL 33131",
+    "url": "https://ivan-resciniti.kw.com/property/200-Biscayne-Boulevard-Way-3102-Miami-FL-33131/2119808340044116"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26093889/photo/media/1_4453776982294479488.jpg",
+    "price": "$7,500/mo",
     "type": "Rental",
-    "address": "1900 N Bayshore Drive #1810, Miami, FL 33132",
-    "url": "https://ivan-resciniti.kw.com/property/1900-N-Bayshore-Drive-1810-Miami-FL-33132/2099864223789580"
+    "address": "1345 MARSEILLE Drive, Miami Beach, FL 33141",
+    "url": "https://ivan-resciniti.kw.com/property/1345-MARSEILLE-Drive-Miami-Beach-FL-33141/2174695649715466"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26017820/photo/media/1_4315103000784501760.jpg",
-    "price": "$2,400/mo",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11974950/photo/media/1_4372291392038955520.jpg",
+    "price": "$130,000/mo",
     "type": "Rental",
-    "address": "9001 SW 77th Avenue #C803, Miami, FL 33156",
-    "url": "https://ivan-resciniti.kw.com/property/9001-SW-77th-Avenue-C803-Miami-FL-33156/2106983844572756"
+    "address": "2901 E Collins Ave #1602, Miami Beach, FL 33140",
+    "url": "https://ivan-resciniti.kw.com/property/2901-E-Collins-Ave-1602-Miami-Beach-FL-33140/2090685896704612"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11995447/photo/media/1_4305833598943580800.jpg",
-    "price": "$1,390/mo",
-    "type": "Rental",
-    "address": "1420 SW 129 Ct #1, Miami, FL 33184",
-    "url": "https://ivan-resciniti.kw.com/property/1420-SW-129-Ct-1-Miami-FL-33184/2102452764697928"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12003897/photo/media/1_4317530487518747520.jpg",
-    "price": "$6,400/mo",
-    "type": "Rental",
-    "address": "650 NE 32nd St #4505, Miami, FL 33137",
-    "url": "https://ivan-resciniti.kw.com/property/650-NE-32nd-St-4505-Miami-FL-33137/2108169170046556"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006952/photo/media/1_4317540636081857280.jpg",
-    "price": "$2,900/mo",
-    "type": "Rental",
-    "address": "421 NW 32nd Pl #A, Miami, FL 33125",
-    "url": "https://ivan-resciniti.kw.com/property/421-NW-32nd-Pl-A-Miami-FL-33125/2108169158366476"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12003819/photo/media/1_4314570962859825408.jpg",
-    "price": "$40,000/mo",
-    "type": "Rental",
-    "address": "2143 N Bay Rd, Miami Beach, FL 33140",
-    "url": "https://ivan-resciniti.kw.com/property/2143-N-Bay-Rd-Miami-Beach-FL-33140/2106719163160226"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006994/photo/media/1_4317540709381548160.jpg",
-    "price": "$1,500/mo",
-    "type": "Rental",
-    "address": "294 NE 57th St #1, Miami, FL 33137",
-    "url": "https://ivan-resciniti.kw.com/property/294-NE-57th-St-1-Miami-FL-33137/2108169162149460"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11971015/photo/media/1_4274849288996628224.jpg",
-    "price": "$1,400/mo",
-    "type": "Rental",
-    "address": "1751 NW 29th St #H, Miami, FL 33142",
-    "url": "https://ivan-resciniti.kw.com/property/1751-NW-29th-St-H-Miami-FL-33142/2087323823691886"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11985490/photo/media/1_4291327777916431232.jpg",
-    "price": "$1,350/mo",
-    "type": "Rental",
-    "address": "1751 NW 29th St #3, Miami, FL 33142",
-    "url": "https://ivan-resciniti.kw.com/property/1751-NW-29th-St-3-Miami-FL-33142/2095374884438540"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26016522/photo/media/1_4312502888853902592.jpg",
-    "price": "$3,400/mo",
-    "type": "Rental",
-    "address": "133 NE 2nd Avenue, Miami, FL 33132",
-    "url": "https://ivan-resciniti.kw.com/property/133-NE-2nd-Avenue-Miami-FL-33132/2105646914706620"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/F10549641/photo/media/1_4314368117199971072.jpg",
-    "price": "$5,500/mo",
-    "type": "Rental",
-    "address": "9595 Collins Avenue #N-8f, Surfside, FL 33154",
-    "url": "https://ivan-resciniti.kw.com/property/9595-Collins-Avenue-N-8f-Surfside-FL-33154/2079748151776520"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26015663/photo/media/1_4311439249900132224.jpg",
-    "price": "$1,800/mo",
-    "type": "Rental",
-    "address": "9143 SW 77th Avenue, Miami, FL 33156",
-    "url": "https://ivan-resciniti.kw.com/property/9143-SW-77th-Avenue-Miami-FL-33156/2105192261094536"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26016601/photo/media/1_4312652592724002816.jpg",
-    "price": "$2,700/mo",
-    "type": "Rental",
-    "address": "2140 NW 120th Street, Miami, FL 33167",
-    "url": "https://ivan-resciniti.kw.com/property/2140-NW-120th-Street-Miami-FL-33167/2105708535793292"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006764/photo/media/1_4317530490287007872.jpg",
-    "price": "$9,300/mo",
-    "type": "Rental",
-    "address": "1010 Brickell Ave #3205, Miami, FL 33131",
-    "url": "https://ivan-resciniti.kw.com/property/1010-Brickell-Ave-3205-Miami-FL-33131/2108164298145742"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12005376/photo/media/1_4317530488147893120.jpg",
-    "price": "$2,000/mo",
-    "type": "Rental",
-    "address": "8550 SW 109th Ave #5-217, Miami, FL 33173",
-    "url": "https://ivan-resciniti.kw.com/property/8550-SW-109th-Ave-5-217-Miami-FL-33173/2108164299351688"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11993665/photo/media/1_4316464513940159488.jpg",
-    "price": "$2,550/mo",
-    "type": "Rental",
-    "address": "7971 SW 152nd Ave #1505, Miami, FL 33193",
-    "url": "https://ivan-resciniti.kw.com/property/7971-SW-152nd-Ave-1505-Miami-FL-33193/2100447366943326"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006951/photo/media/1_4317520588751708928.jpg",
-    "price": "$4,000/mo",
-    "type": "Rental",
-    "address": "6365 Collins Ave #906, Miami Beach, FL 33141",
-    "url": "https://ivan-resciniti.kw.com/property/6365-Collins-Ave-906-Miami-Beach-FL-33141/2108154410431756"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11972690/photo/media/1_4276691474834945152.jpg",
-    "price": "$2,490/mo",
-    "type": "Rental",
-    "address": "2829 Indian Creek Dr #PH-3, Miami Beach, FL 33140",
-    "url": "https://ivan-resciniti.kw.com/property/2829-Indian-Creek-Dr-PH-3-Miami-Beach-FL-33140/2088221241296858"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11966998/photo/media/1_4317530470087213824.jpg",
-    "price": "$2,200/mo",
-    "type": "Rental",
-    "address": "660 W Park Dr #1-201, Miami, FL 33172",
-    "url": "https://ivan-resciniti.kw.com/property/660-W-Park-Dr-1-201-Miami-FL-33172/2085057998078552"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11999361/photo/media/1_4308813011691851648.jpg",
-    "price": "$2,500/mo",
-    "type": "Rental",
-    "address": "7931 SW 152nd Ave #907-9, Miami, FL 33193",
-    "url": "https://ivan-resciniti.kw.com/property/7931-SW-152nd-Ave-907-9-Miami-FL-33193/2103907685296002"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11949718/photo/media/1_4250549295733337728.jpg",
-    "price": "$2,950/mo",
-    "type": "Rental",
-    "address": "851 NE 1st Ave #305, Miami, FL 33132",
-    "url": "https://ivan-resciniti.kw.com/property/851-NE-1st-Ave-305-Miami-FL-33132/2075458637894576"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11998917/photo/media/1_4317509329176052480.jpg",
-    "price": "$1,600/mo",
-    "type": "Rental",
-    "address": "901 Collins Ave #108, Miami Beach, FL 33139",
-    "url": "https://ivan-resciniti.kw.com/property/901-Collins-Ave-108-Miami-Beach-FL-33139/2108154409725530"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006962/photo/media/1_4317509292979230976.jpg",
-    "price": "$1,900/mo",
-    "type": "Rental",
-    "address": "331 85th St #24, Miami Beach, FL 33141",
-    "url": "https://ivan-resciniti.kw.com/property/331-85th-St-24-Miami-Beach-FL-33141/2108154410880496"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11997597/photo/media/1_4317509504145644416.jpg",
-    "price": "$3,700/mo",
-    "type": "Rental",
-    "address": "2333 Brickell Ave #1109, Miami, FL 33129",
-    "url": "https://ivan-resciniti.kw.com/property/2333-Brickell-Ave-1109-Miami-FL-33129/2107510509328008"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12000417/photo/media/1_4317510397280757888.jpg",
-    "price": "$4,000/mo",
-    "type": "Rental",
-    "address": "867 SW 155th Ct #867, Miami, FL 33194",
-    "url": "https://ivan-resciniti.kw.com/property/867-SW-155th-Ct-867-Miami-FL-33194/2104826946307746"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11986310/photo/media/1_4297770321328026880.jpg",
-    "price": "$3,300/mo",
-    "type": "Rental",
-    "address": "1781 NW 16th St, Miami, FL 33125",
-    "url": "https://ivan-resciniti.kw.com/property/1781-NW-16th-St-Miami-FL-33125/2097439253371308"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11989648/photo/media/1_4317509308019975040.jpg",
-    "price": "$2,400/mo",
-    "type": "Rental",
-    "address": "700 Biltmore Way #1112, Coral Gables, FL 33134",
-    "url": "https://ivan-resciniti.kw.com/property/700-Biltmore-Way-1112-Coral-Gables-FL-33134/2108158825727588"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12000975/photo/media/1_4317509600363094784.jpg",
-    "price": "$27,500/mo",
-    "type": "Rental",
-    "address": "700 NE 26th Ter #3901, Miami, FL 33137",
-    "url": "https://ivan-resciniti.kw.com/property/700-NE-26th-Ter-3901-Miami-FL-33137/2105903299157132"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11996287/photo/media/1_4306377146675838848.jpg",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12110224/photo/media/1_4456184069930697216.jpg",
     "price": "$3,900/mo",
     "type": "Rental",
-    "address": "77 SE 5th Street #3004, Miami, FL 33131",
-    "url": "https://ivan-resciniti.kw.com/property/77-SE-5th-Street-3004-Miami-FL-33131/2102718184192286"
+    "address": "5972 SW 3rd St, Miami, FL 33144",
+    "url": "https://ivan-resciniti.kw.com/property/5972-SW-3rd-St-Miami-FL-33144/2175871126904216"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006787/photo/media/1_4317379539962155008.jpg",
-    "price": "$6,000/mo",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12112481/photo/media/1_4456355219050803072.jpg",
+    "price": "$2,400/mo",
     "type": "Rental",
-    "address": "8760 SW 83rd St, Miami, FL 33173",
-    "url": "https://ivan-resciniti.kw.com/property/8760-SW-83rd-St-Miami-FL-33173/2108090535804038"
+    "address": "814 NW 36th Ave #208, Miami, FL 33125",
+    "url": "https://ivan-resciniti.kw.com/property/814-NW-36th-Ave-208-Miami-FL-33125/2174553858611288"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12003186/photo/media/1_4317349357020740608.jpg",
-    "price": "$5,250/mo",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12033467/photo/media/1_4353578409456670464.jpg",
+    "price": "$2,050/mo",
     "type": "Rental",
-    "address": "650 NE 32nd St #1107, Miami, FL 33137",
-    "url": "https://ivan-resciniti.kw.com/property/650-NE-32nd-St-1107-Miami-FL-33137/2108075767450758"
+    "address": "15630 SW 80th St #I-305, Miami, FL 33193",
+    "url": "https://ivan-resciniti.kw.com/property/15630-SW-80th-St-I-305-Miami-FL-33193/2124408985947690"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006722/photo/media/1_4317349334438454016.jpg",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12098087/photo/media/1_4433232922186207360.jpg",
+    "price": "$4,000/mo",
+    "type": "Rental",
+    "address": "1000 Quayside Ter #1103, Miami, FL 33138",
+    "url": "https://ivan-resciniti.kw.com/property/1000-Quayside-Ter-1103-Miami-FL-33138/2164664465369440"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12080123/photo/media/1_4428058720281973376.jpg",
+    "price": "$5,600/mo",
+    "type": "Rental",
+    "address": "1300 S Miami Ave #PH5209, Miami, FL 33130",
+    "url": "https://ivan-resciniti.kw.com/property/1300-S-Miami-Ave-PH5209-Miami-FL-33130/2153742874348080"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12104734/photo/media/1_4456335117295153792.jpg",
+    "price": "$9,800/mo",
+    "type": "Rental",
+    "address": "2200 Lincoln Ave, Miami, FL 33133",
+    "url": "https://ivan-resciniti.kw.com/property/2200-Lincoln-Ave-Miami-FL-33133/2169068470569176"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12044327/photo/media/1_4379066315554000000.jpg",
+    "price": "$2,650/mo",
+    "type": "Rental",
+    "address": "7035 Rue Granville #3, Miami Beach, FL 33141",
+    "url": "https://ivan-resciniti.kw.com/property/7035-Rue-Granville-3-Miami-Beach-FL-33141/2131029748942934"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116048/photo/media/1_4456316351215649408.jpg",
+    "price": "$3,365/mo",
+    "type": "Rental",
+    "address": "7025 Rue Granville #3, Miami Beach, FL 33141",
+    "url": "https://ivan-resciniti.kw.com/property/7025-Rue-Granville-3-Miami-Beach-FL-33141/2175930135394802"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26095106/photo/media/1_4456308789279846528.jpg",
+    "price": "$3,300/mo",
+    "type": "Rental",
+    "address": "8956 COLLINS Avenue #4, Surfside, FL 33154",
+    "url": "https://ivan-resciniti.kw.com/property/8956-COLLINS-Avenue-4-Surfside-FL-33154/2175931944936696"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26087995/photo/media/1_4443282603637356160.jpg",
+    "price": "$2,275/mo",
+    "type": "Rental",
+    "address": "745 13th Street #10, Miami Beach, FL 33139",
+    "url": "https://ivan-resciniti.kw.com/property/745-13th-Street-10-Miami-Beach-FL-33139/2169389689583436"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26093683/photo/media/1_4454889094660047744.jpg",
     "price": "$7,000/mo",
     "type": "Rental",
-    "address": "825 Cremona Ave, Coral Gables, FL 33146",
-    "url": "https://ivan-resciniti.kw.com/property/825-Cremona-Ave-Coral-Gables-FL-33146/2108075769498764"
+    "address": "1581 Brickell Avenue #PH202, Miami, FL 33129",
+    "url": "https://ivan-resciniti.kw.com/property/1581-Brickell-Avenue-PH202-Miami-FL-33129/2174585070987352"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006949/photo/media/1_4317500409728695296.jpg",
-    "price": "$4,950/mo",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12095206/photo/media/1_4437036368601438464.jpg",
+    "price": "$3,350/mo",
     "type": "Rental",
-    "address": "8805 NW 103rd Pl #1, Doral, FL 33178",
-    "url": "https://ivan-resciniti.kw.com/property/8805-NW-103rd-Pl-1-Doral-FL-33178/2108149514606220"
+    "address": "928 Bird Rd #3, Coral Gables, FL 33146",
+    "url": "https://ivan-resciniti.kw.com/property/928-Bird-Rd-3-Coral-Gables-FL-33146/2162604992465496"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A11915537/photo/media/1_4204173803313028608.jpg",
-    "price": "$5,300/mo",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26016522/photo/media/1_4380539730265863040.jpg",
+    "price": "$2,800/mo",
     "type": "Rental",
-    "address": "1800 Sunset Harbour Dr #803, Miami Beach, FL 33139",
-    "url": "https://ivan-resciniti.kw.com/property/1800-Sunset-Harbour-Dr-803-Miami-Beach-FL-33139/2052819128723322"
+    "address": "133 NE 2nd Avenue #1610, Miami, FL 33132",
+    "url": "https://ivan-resciniti.kw.com/property/133-NE-2nd-Avenue-1610-Miami-FL-33132/2105646914706620"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12004179/photo/media/1_4317429890383734656.jpg",
-    "price": "$28,000/mo",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26061005/photo/media/1_4439019582316542592.jpg",
+    "price": "$10,500/mo",
     "type": "Rental",
-    "address": "101 20th St #2007, Miami Beach, FL 33139",
-    "url": "https://ivan-resciniti.kw.com/property/101-20th-St-2007-Miami-Beach-FL-33139/2108105257315934"
+    "address": "9401 Collins Avenue #402, Surfside, FL 33154",
+    "url": "https://ivan-resciniti.kw.com/property/9401-Collins-Avenue-402-Surfside-FL-33154/2145199533860888"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006747/photo/media/1_4317359357575144192.jpg",
-    "price": "$3,500/mo",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26080005/photo/media/1_4448647924397276416.jpg",
+    "price": "$1,300/mo",
     "type": "Rental",
-    "address": "6365 Collins Ave #910, Miami Beach, FL 33141",
-    "url": "https://ivan-resciniti.kw.com/property/6365-Collins-Ave-910-Miami-Beach-FL-33141/2108080683335258"
+    "address": "1853 NW 5TH Street #2, Miami, FL 33125",
+    "url": "https://ivan-resciniti.kw.com/property/1853-NW-5TH-Street-2-Miami-FL-33125/2162520698418990"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12000809/photo/media/1_4317392354634474240.jpg",
-    "price": "$4,950/mo",
-    "type": "Rental",
-    "address": "650 NE 32th St #706, Miami, FL 33137",
-    "url": "https://ivan-resciniti.kw.com/property/650-NE-32th-St-706-Miami-FL-33137/2108095450750684"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006831/photo/media/1_4317419799861338880.jpg",
-    "price": "$20,500/mo",
-    "type": "Rental",
-    "address": "6801 Collins Ave #PH01/02, Miami Beach, FL 33141",
-    "url": "https://ivan-resciniti.kw.com/property/6801-Collins-Ave-PH01/02-Miami-Beach-FL-33141/2108110172802644"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006852/photo/media/1_4317429921908258816.jpg",
-    "price": "$3,600/mo",
-    "type": "Rental",
-    "address": "950 BRICKELL BAY DR #5402, Miami, FL 33131",
-    "url": "https://ivan-resciniti.kw.com/property/950-BRICKELL-BAY-DR-5402-Miami-FL-33131/2108105258042548"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006832/photo/media/1_4317399604354870016.jpg",
-    "price": "$2,300/mo",
-    "type": "Rental",
-    "address": "8290 LAKE DR #412, Doral, FL 33166",
-    "url": "https://ivan-resciniti.kw.com/property/8290-LAKE-DR-412-Doral-FL-33166/2108100801629320"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006727/photo/media/1_4317379500997055744.jpg",
-    "price": "$1,900/mo",
-    "type": "Rental",
-    "address": "6961 W 14th Ct #107, Hialeah, FL 33014",
-    "url": "https://ivan-resciniti.kw.com/property/6961-W-14th-Ct-107-Hialeah-FL-33014/2108090535380580"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006435/photo/media/1_4317379518789271936.jpg",
-    "price": "$4,800/mo",
-    "type": "Rental",
-    "address": "1717 N Bayshore Dr #A-1733, Miami, FL 33132",
-    "url": "https://ivan-resciniti.kw.com/property/1717-N-Bayshore-Dr-A-1733-Miami-FL-33132/2108090539486344"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006814/photo/media/1_4317429834582806400.jpg",
-    "price": "$2,300/mo",
-    "type": "Rental",
-    "address": "6535 W 26th Dr #11-39, Hialeah, FL 33016",
-    "url": "https://ivan-resciniti.kw.com/property/6535-W-26th-Dr-11-39-Hialeah-FL-33016/2108100614436492"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006839/photo/media/1_4317409657178628992.jpg",
-    "price": "$1,725/mo",
-    "type": "Rental",
-    "address": "1319 NW 60th St #2, Miami, FL 33142",
-    "url": "https://ivan-resciniti.kw.com/property/1319-NW-60th-St-2-Miami-FL-33142/2108105258135466"
-  },
-  {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006527/photo/media/1_4317419717619586944.jpg",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26075940/photo/media/1_4423003111148974720.jpg",
     "price": "$2,200/mo",
     "type": "Rental",
-    "address": "9473 Abbott Ave #1, Surfside, FL 33154",
-    "url": "https://ivan-resciniti.kw.com/property/9473-Abbott-Ave-1-Surfside-FL-33154/2108105257172564"
+    "address": "1805 Sans Souci Boulevard #434, North Miami, FL 33181",
+    "url": "https://ivan-resciniti.kw.com/property/1805-Sans-Souci-Boulevard-434-North-Miami-FL-33181/2159652715165486"
   },
   {
-    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12006819/photo/media/1_4317390683498059648.jpg",
-    "price": "$2,990/mo",
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26077722/photo/media/1_4443328100469160704.jpg",
+    "price": "$4,400/mo",
     "type": "Rental",
-    "address": "600 15th St #4, Miami Beach, FL 33139",
-    "url": "https://ivan-resciniti.kw.com/property/600-15th-St-4-Miami-Beach-FL-33139/2108095453650056"
+    "address": "4901 SW 94th Avenue, Miami, FL 33165",
+    "url": "https://ivan-resciniti.kw.com/property/4901-SW-94th-Avenue-Miami-FL-33165/2160362932345430"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26089074/photo/media/1_4444767296949959552.jpg",
+    "price": "$2,400/mo",
+    "type": "Rental",
+    "address": "6070 W 19 Avenue #207, Hialeah, FL 33012",
+    "url": "https://ivan-resciniti.kw.com/property/6070-W-19-Avenue-207-Hialeah-FL-33012/2170296526432480"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12103312/photo/media/1_4456063287296747008.jpg",
+    "price": "$5,500/mo",
+    "type": "Rental",
+    "address": "601 NE 36th St #2902, Miami, FL 33137",
+    "url": "https://ivan-resciniti.kw.com/property/601-NE-36th-St-2902-Miami-FL-33137/2175812149894552"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12115716/photo/media/1_4456274642628908544.jpg",
+    "price": "$7,495/mo",
+    "type": "Rental",
+    "address": "181 NW 110th St, Miami Shores, FL 33168",
+    "url": "https://ivan-resciniti.kw.com/property/181-NW-110th-St-Miami-Shores-FL-33168/2175915351502014"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26056873/photo/media/1_4386045396480851712.jpg",
+    "price": "$11,950/mo",
+    "type": "Rental",
+    "address": "2571 TIGERTAIL Avenue, Miami, FL 33133",
+    "url": "https://ivan-resciniti.kw.com/property/2571-TIGERTAIL-Avenue-Miami-FL-33133/2141623710993870"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26060173/photo/media/1_4424666650590741760.jpg",
+    "price": "$2,950/mo",
+    "type": "Rental",
+    "address": "601 NE 1st Avenue #2809, Miami, FL 33132",
+    "url": "https://ivan-resciniti.kw.com/property/601-NE-1st-Avenue-2809-Miami-FL-33132/2144521217910452"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26094448/photo/media/1_4454914206805344897.jpg",
+    "price": "$1,750/mo",
+    "type": "Rental",
+    "address": "7910 ABBOTT Avenue #7, Miami Beach, FL 33141",
+    "url": "https://ivan-resciniti.kw.com/property/7910-ABBOTT-Avenue-7-Miami-Beach-FL-33141/2175248605145700"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26093262/photo/media/1_4452850612819325056.jpg",
+    "price": "$1,700/mo",
+    "type": "Rental",
+    "address": "1200 MARSEILLE Drive #5E, Miami Beach, FL 33141",
+    "url": "https://ivan-resciniti.kw.com/property/1200-MARSEILLE-Drive-5E-Miami-Beach-FL-33141/2174240982956644"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12115325/photo/media/1_4454845353530311424.jpg",
+    "price": "$5,000/mo",
+    "type": "Rental",
+    "address": "8067 NW 105th Ct #8067, Doral, FL 33178",
+    "url": "https://ivan-resciniti.kw.com/property/8067-NW-105th-Ct-8067-Doral-FL-33178/2175217437972018"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12111858/photo/media/1_4454845339848536448.jpg",
+    "price": "$2,700/mo",
+    "type": "Rental",
+    "address": "9280 SW 123rd Ct #204, Miami, FL 33186",
+    "url": "https://ivan-resciniti.kw.com/property/9280-SW-123rd-Ct-204-Miami-FL-33186/2175217438262538"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26088463/photo/media/1_4456237974052045568.jpg",
+    "price": "$2,350/mo",
+    "type": "Rental",
+    "address": "4709 NW 7th Street #109-9, Miami, FL 33126",
+    "url": "https://ivan-resciniti.kw.com/property/4709-NW-7th-Street-109-9-Miami-FL-33126/2169733752339656"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12115993/photo/media/1_4456063288177464832.jpg",
+    "price": "$3,100/mo",
+    "type": "Rental",
+    "address": "1301 NW 99th St #A, Miami, FL 33147",
+    "url": "https://ivan-resciniti.kw.com/property/1301-NW-99th-St-A-Miami-FL-33147/2175812149847312"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12105987/photo/media/1_4456063287464461184.jpg",
+    "price": "$4,600/mo",
+    "type": "Rental",
+    "address": "1420 Brickell Bay Dr #1104B, Miami, FL 33131",
+    "url": "https://ivan-resciniti.kw.com/property/1420-Brickell-Bay-Dr-1104B-Miami-FL-33131/2175812150020594"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116029/photo/media/1_4456012933888637952.jpg",
+    "price": "$1,650/mo",
+    "type": "Rental",
+    "address": "1255 W 53rd St #332-3, Hialeah, FL 33012",
+    "url": "https://ivan-resciniti.kw.com/property/1255-W-53rd-St-332-3-Hialeah-FL-33012/2175787557571060"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12105361/photo/media/1_4456063286726226048.jpg",
+    "price": "$2,100/mo",
+    "type": "Rental",
+    "address": "2385 NW 11th St #A24, Miami, FL 33125",
+    "url": "https://ivan-resciniti.kw.com/property/2385-NW-11th-St-A24-Miami-FL-33125/2175812149738684"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116028/photo/media/1_4456002874102197888.jpg",
+    "price": "$1,930/mo",
+    "type": "Rental",
+    "address": "6090 W 18th Ave #128, Hialeah, FL 33012",
+    "url": "https://ivan-resciniti.kw.com/property/6090-W-18th-Ave-128-Hialeah-FL-33012/2175782647911986"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116026/photo/media/1_4456002869572268416.jpg",
+    "price": "$2,100/mo",
+    "type": "Rental",
+    "address": "1154 W 35th St #211, Hialeah, FL 33012",
+    "url": "https://ivan-resciniti.kw.com/property/1154-W-35th-St-211-Hialeah-FL-33012/2175782647937520"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116035/photo/media/1_4456043124161674240.jpg",
+    "price": "$4,500/mo",
+    "type": "Rental",
+    "address": "90 NE 32 St #310, Miami, FL 33137",
+    "url": "https://ivan-resciniti.kw.com/property/90-NE-32-St-310-Miami-FL-33137/2175802305796708"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/136/B26094510/photo/media/1_4454949451399330944.jpg",
+    "price": "$1,450/mo",
+    "type": "Rental",
+    "address": "7945 CARLYLE Avenue #3, Miami Beach, FL 33141",
+    "url": "https://ivan-resciniti.kw.com/property/7945-CARLYLE-Avenue-3-Miami-Beach-FL-33141/2175268273096242"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116017/photo/media/1_4455953414198295680.jpg",
+    "price": "$3,900/mo",
+    "type": "Rental",
+    "address": "253 NE 2nd St #2409, Miami, FL 33132",
+    "url": "https://ivan-resciniti.kw.com/property/253-NE-2nd-St-2409-Miami-FL-33132/2175758087092312"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116024/photo/media/1_4455992835236819072.jpg",
+    "price": "$1,100/mo",
+    "type": "Rental",
+    "address": "2138 SW 6th St #302, Miami, FL 33135",
+    "url": "https://ivan-resciniti.kw.com/property/2138-SW-6th-St-302-Miami-FL-33135/2175777746859276"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12116011/photo/media/1_4455932405709701760.jpg",
+    "price": "$2,800/mo",
+    "type": "Rental",
+    "address": "1155 102nd St #2, Bay Harbor Islands, FL 33154",
+    "url": "https://ivan-resciniti.kw.com/property/1155-102nd-St-2-Bay-Harbor-Islands-FL-33154/2175743329502456"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/MLSGrid/116/C7532797/photo/media/0_4455650280271938176.jpg",
+    "price": "$1,950/mo",
+    "type": "Rental",
+    "address": "9350 FONTAINEBLEAU BOULEVARD #107, MIAMI, FL 33172",
+    "url": "https://ivan-resciniti.kw.com/property/9350-FONTAINEBLEAU-BOULEVARD-107-MIAMI-FL-33172/2175610486721946"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12073581/photo/media/1_4406416218940731520.jpg",
+    "price": "$3,200/mo",
+    "type": "Rental",
+    "address": "999 SW 1st Ave #3001, Miami, FL 33130",
+    "url": "https://ivan-resciniti.kw.com/property/999-SW-1st-Ave-3001-Miami-FL-33130/2151570377865574"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12102158/photo/media/1_4438668656946903680.jpg",
+    "price": "$2,975/mo",
+    "type": "Rental",
+    "address": "36 NW 6th Ave #806, Miami, FL 33128",
+    "url": "https://ivan-resciniti.kw.com/property/36-NW-6th-Ave-806-Miami-FL-33128/2167318655502548"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12074873/photo/media/1_4403557376670191488.jpg",
+    "price": "$2,800/mo",
+    "type": "Rental",
+    "address": "11503 NW 89th St #105, Doral, FL 33178",
+    "url": "https://ivan-resciniti.kw.com/property/11503-NW-89th-St-105-Doral-FL-33178/2150169546372914"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12062277/photo/media/1_4387944468296896128.jpg",
+    "price": "$3,000/mo",
+    "type": "Rental",
+    "address": "600 NE 36th St #1507, Miami, FL 33137",
+    "url": "https://ivan-resciniti.kw.com/property/600-NE-36th-St-1507-Miami-FL-33137/2142550994564920"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12073720/photo/media/1_4402762201450566528.jpg",
+    "price": "$5,500/mo",
+    "type": "Rental",
+    "address": "464 Minola Dr, Miami Springs, FL 33166",
+    "url": "https://ivan-resciniti.kw.com/property/464-Minola-Dr-Miami-Springs-FL-33166/2149786198768216"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12066482/photo/media/1_4393158970776961664.jpg",
+    "price": "$1,800/mo",
+    "type": "Rental",
+    "address": "8255 SW 152nd Ave #E-112, Miami, FL 33193",
+    "url": "https://ivan-resciniti.kw.com/property/8255-SW-152nd-Ave-E-112-Miami-FL-33193/2145097036838578"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12048263/photo/media/1_4375362251049849472.jpg",
+    "price": "$2,600/mo",
+    "type": "Rental",
+    "address": "1140 Venetian Way #2C, Miami Beach, FL 33139",
+    "url": "https://ivan-resciniti.kw.com/property/1140-Venetian-Way-2C-Miami-Beach-FL-33139/2133924823914596"
+  },
+  {
+    "photo": "https://storage.googleapis.com/slp5-stream-listing-media-prod/Trestle/135/A12088275/photo/media/1_4443530697473930112.jpg",
+    "price": "$2,900/mo",
+    "type": "Rental",
+    "address": "XXXX E Le Jeune Road #0, Hialeah, FL 33010",
+    "url": "https://ivan-resciniti.kw.com/property/XXXX-E-Le-Jeune-Road-0-Hialeah-FL-33010/2166197987843524"
   }
 ]
